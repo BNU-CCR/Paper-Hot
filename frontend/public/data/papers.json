@@ -833,6 +833,74 @@
     "issue": ""
   },
   {
+    "id": 2291,
+    "title": "Scripted Intimacy: Constructing Human–AI Intimacy on the Chinese Role-Play Platform XingYe",
+    "title_zh": "脚本化的亲密关系：在中国角色扮演平台“XingYe”上构建人机之间的亲密关系",
+    "authors": [
+      "Yifei Zhao",
+      "Bingrong Yu",
+      "Dan Liu"
+    ],
+    "institutions": [],
+    "journal": "Social Media + Society",
+    "published_date": "2026-10-01",
+    "relevance": "High",
+    "score": null,
+    "abstract": "Generative artificial intelligence (AI) has given rise to new forms of digital intimacy. Existing research has primarily examined general-purpose conversational AI systems and AI companion applications, paying less attention to role-play platforms as a distinctive context for understanding human–AI intimacy. Drawing on a case study of the Chinese AI role-play service XingYe, this study examines how technological arrangements, human–AI collaboration, and community interaction shape digital intimacy. It conceptualizes scripted intimacy as a relational form co-produced through platform-guided relational configuration, collaborative role-play, and the communal reproduction of emotion. This concept highlights how digital intimacy moves beyond dyadic interaction to become a relational practice that can be institutionally organized.",
+    "abstract_zh": "生成式人工智能（AI）催生了新的数字亲密关系形式。现有研究主要集中在通用对话型AI系统和AI伴侣应用程序上，较少关注角色扮演平台作为理解人机亲密关系的独特背景。本文以中国AI角色扮演服务“XingYe”为案例，探讨了技术安排、人机协作以及社区互动如何塑造数字亲密关系。作者将“脚本化亲密关系”定义为一种通过平台引导的关系配置、协作式角色扮演以及情感的集体共鸣共同创造出来的关系形式。这一概念强调了数字亲密关系如何超越单纯的二元互动，发展成为一种可以制度化组织的关系实践。",
+    "summary": "论文以中国AI角色扮演平台星野为案例，探讨技术安排、人机协作与社区互动如何共同建构“脚本化亲密”，将数字亲密理解为可被平台制度化组织的关系实践。",
+    "reason": "研究生成式AI角色扮演平台中的人机亲密关系，属AI社会影响与平台传播议题。",
+    "tags": [
+      "生成式AI",
+      "人机亲密关系",
+      "角色扮演平台",
+      "平台研究"
+    ],
+    "method": "质性分析",
+    "doi": "10.1177/20563051261498067",
+    "source_url": "https://doi.org/10.1177/20563051261498067",
+    "detail_slug": "scripted-intimacy-constructing-human-ai-intimacy-on-the-chinese-role-play-platform-xingye",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Social Media + Society",
+    "volume": "12",
+    "issue": "4"
+  },
+  {
+    "id": 2287,
+    "title": "Correctness Costs Credibility? The Emotional Loop in AI-Powered Fact-Checking",
+    "title_zh": "准确性是否损害了可信度？人工智能驱动的事实核查中的情感因素",
+    "authors": [
+      "Wenbo Zhao",
+      "Jingtai Tang"
+    ],
+    "institutions": [],
+    "journal": "Social Media + Society",
+    "published_date": "2026-10-01",
+    "relevance": "High",
+    "score": null,
+    "abstract": "Large language models (LLMs) are increasingly used for fact-checking, but the role of emotion in this process remains unclear. We propose an Emotional Loop in LLM-based fact-checking, in which the emotional cues in user prompts influence model responses, while the emotional tone of those responses shapes users’ subsequent evaluations. Across three studies, we examine this process in the context of partially false claims. Study 1 audits four widely accessible LLMs across 24,000 responses and shows that emotional prompts—especially negative ones—can improve LLMs’ accuracy in identifying partially false claims while also increasing the emotional intensity of their outputs. Studies 2 and 3 (N = 400 and 299, respectively) examine how users evaluate emotionally framed LLM fact-checks. Across both studies, these evaluations depended on users’ own emotions. In particular, negatively toned replies undermined perceived credibility among users experiencing negative emotion. Together, these findings reveal what we term a “correctness costs credibility” paradox in the Emotional Loop: Emotional input can sharpen fact-checking judgments, while emotional spillover into model output may reduce perceived credibility under certain conditions. The Emotional Loop offers a process account of how emotion operates throughout artificial intelligence (AI)-mediated verification, highlighting the importance of considering both model performance and user reception in LLM-based fact-checking.",
+    "abstract_zh": "大型语言模型（LLMs）越来越多地被用于事实核查，但情感在这一过程中的作用仍不清楚。我们提出了一种基于LLM的事实核查中的“情感循环”机制：用户提示中的情感线索会影响模型的响应，而这些响应的情感基调又会反过来影响用户的后续评价。在三项研究中，我们以部分虚假声明为例探讨了这一过程。研究1对四个广泛使用的大型语言模型进行了分析，共分析了24,000条响应，结果表明，情感提示（尤其是负面提示）可以提高LLMs识别部分虚假声明的准确性，同时也会增加模型输出的情感强度。研究2和3（参与者人数分别为400人和299人）研究了用户如何评价带有情感色彩的LLM事实核查结果。在这两项研究中，用户的评价都受到他们自身情感状态的影响。特别是，带有负面情绪的用户认为，模型给出的负面回复会降低其可信度。这些发现共同揭示了我们所说的“正确性代价可信度”的悖论：情感输入可以增强事实核查的准确性，但在某些情况下，情感因素会渗透到模型输出中，从而降低用户对结果的可信度。这一“情感循环”机制解释了情感在人工智能（AI）介导的验证过程中的作用，强调了在基于LLM的事实核查中同时考虑模型性能和用户接受度的重要性。",
+    "summary": "论文提出LLM事实核查中的“情感回路”，通过审计四个LLM的2.4万条回复及两项用户实验，发现情感提示可提升准确性但负面表达可能降低可信度。",
+    "reason": "研究LLM事实核查中的情感回路，含2.4万条模型回复审计，属AI传播与计算传播议题。",
+    "tags": [
+      "大语言模型",
+      "事实核查",
+      "情感传播",
+      "可信度",
+      "AI审计"
+    ],
+    "method": "计算传播学",
+    "doi": "10.1177/20563051261502615",
+    "source_url": "https://doi.org/10.1177/20563051261502615",
+    "detail_slug": "correctness-costs-credibility-the-emotional-loop-in-ai-powered-fact-checking",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Social Media + Society",
+    "volume": "12",
+    "issue": "4"
+  },
+  {
     "id": 2251,
     "title": "Fandom Rupture in the Movement Society: Reactive Collective Participation Through Affective Practices",
     "title_zh": "运动社会中的粉丝群体分裂：通过情感实践实现反应性集体参与",

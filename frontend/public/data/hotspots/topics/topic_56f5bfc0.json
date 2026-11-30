@@ -1,24 +1,24 @@
 {
   "topic_id": "topic_56f5bfc0",
-  "label": "战时宣传与虚假信息叙事",
-  "description": "考察战争与危机情境下国家媒体宣传、虚假信息叙事建构及受众新闻回避的互动机制。",
-  "why_hot": "近30天日均发表速度较前期上升13%，议题热度稳中有升。",
-  "hot_score": 75,
-  "growth": 0.129,
-  "growth_rate": 0.129,
-  "recent_rate": 0.2333,
-  "baseline_rate": 0.2067,
-  "recent_count": 7,
-  "baseline_count": 31,
+  "label": "战时新闻消费与虚假信息",
+  "description": "研究战争危机下的新闻回避、国家媒体虚假信息与叙事适配对公众信息环境的影响。",
+  "why_hot": "近30天4篇，日均速度较前期下降33%，近期研究有所降温。",
+  "hot_score": 55,
+  "growth": -0.333,
+  "growth_rate": -0.333,
+  "recent_rate": 0.1333,
+  "baseline_rate": 0.2,
+  "recent_count": 4,
+  "baseline_count": 30,
   "journal_count": 6,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
-    "disinformation",
-    "war narratives",
     "news avoidance",
-    "state media",
-    "propaganda"
+    "disinformation",
+    "wartime media",
+    "narrative adaptation",
+    "conflict coverage"
   ],
   "papers": [
     {
@@ -258,13 +258,6 @@
       "journal": "Media War & Conflict",
       "published_date": "2026-06-03",
       "summary": "论文研究2014年加沙战争中以色列国防军的社交媒体数字战略，分析其多平台传播内容，探讨社交媒体作为安全化行为体的功能角色，采用混合方法分析大量帖文与视频。"
-    },
-    {
-      "id": 495,
-      "title": "Uniting the world behind Ukraine: The platformization of United24 Media’s narratives on Instagram and YouTube and the in/visibilization of war",
-      "journal": "Media War & Conflict",
-      "published_date": "2026-05-30",
-      "summary": "研究乌克兰宣传组织United24 Media如何适应Instagram和YouTube的平台特性，通过定性分析2500余条短视频，揭示不同平台叙事策略差异及战争合法化机制。"
     }
   ],
   "paper_edges": []

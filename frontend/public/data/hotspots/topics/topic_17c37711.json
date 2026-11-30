@@ -1,26 +1,33 @@
 {
   "topic_id": "topic_17c37711",
-  "label": "聊天机器人互动与人机关系",
-  "description": "研究用户与AI聊天机器人的互动如何影响人机亲密关系、信任判断与说服效果。",
-  "why_hot": "近30天日均发表速度与前期基本持平，议题持续受关注。",
-  "hot_score": 64,
-  "growth": 0.0,
-  "growth_rate": 0.0,
+  "label": "AI聊天机器人使用与人机关系",
+  "description": "关注AI聊天机器人的信任、使用动机及其对人类亲密关系与印象形成的影响。",
+  "why_hot": "近30天5篇，日均速度较前期上升9%，研究活动保持升温。",
+  "hot_score": 74,
+  "growth": 0.087,
+  "growth_rate": 0.087,
   "recent_rate": 0.1667,
-  "baseline_rate": 0.1667,
+  "baseline_rate": 0.1533,
   "recent_count": 5,
-  "baseline_count": 25,
-  "journal_count": 11,
+  "baseline_count": 23,
+  "journal_count": 8,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
+    "AI chatbots",
     "human-AI relationships",
-    "chatbots",
-    "intimacy",
-    "credibility cues",
-    "persuasion"
+    "trust",
+    "chatbot gratifications",
+    "self-confidence cues"
   ],
   "papers": [
+    {
+      "id": 2292,
+      "title": "Bridging Technology and Humanity: A Trust-Mediated Model of Artificial Intelligence Adoption Across Five Societies",
+      "journal": "Journal of Broadcasting & Electronic Media",
+      "published_date": "2026-11-26",
+      "summary": "研究构建信任中介模型，基于五个社会调查数据，检验AI功能性与可用性评估、以人为本的创新取向如何通过能力型、善意型、诚信型信任影响实际AI使用。"
+    },
     {
       "id": 2247,
       "title": "“I Think of Myself as Other People's AI”: Robotomorphy, Self-Robotization, and AI's Influence on Human–Human Intimacy",
@@ -64,6 +71,13 @@
       "summary": "文章主张在 AI 时代建立“机器行为范式”，将智能机器纳入传播研究对象，从研究对象、研究关系与方法三个维度扩展学科边界，倡导结合文本生成温度、活跃度等计算指标应对 AI 黑箱，并讨论议程设置、沉默螺旋等理论在 AI 环境下的局限，提出个体、集体与人机混合行为的系统框架与伦理规范。"
     },
     {
+      "id": 2193,
+      "title": "Building and Maintaining Trust in AI Chatbots: Introducing Generative Information Retrieval Accountability Assessment Framework (GIRAAF)",
+      "journal": "Journal of Broadcasting & Electronic Media",
+      "published_date": "2026-10-21",
+      "summary": "提出GIRAAF框架，从信息准备度、事实正确性、规范一致性、来源实践、透明度与可解释性、响应适应性六个维度评估大模型与AI聊天机器人的问责性，为学者、开发者与政策制定者提供诊断工具与共享话语。"
+    },
+    {
       "id": 2162,
       "title": "Navigating GenAI in the workplace: skills transformation & tension",
       "journal": "Information Communication & Society",
@@ -78,11 +92,18 @@
       "summary": "通过实验操纵165名美国成年人对算法效能的信任信念，评估同一组在线约会档案，检验信任信念如何影响约会评价与情绪。结果显示高信任组感知约会更成功，进而更自信愉悦、更少焦虑悲伤，提示算法信念存在自我实现预言效应。"
     },
     {
-      "id": 2129,
-      "title": "Seeing Is Believing? Most People Struggle to Detect AI-Generated Images",
+      "id": 2291,
+      "title": "Scripted Intimacy: Constructing Human–AI Intimacy on the Chinese Role-Play Platform XingYe",
       "journal": "Social Media + Society",
       "published_date": "2026-10-01",
-      "summary": "通过预注册调查实验，检验人们辨别AI生成图像与真实照片的能力。发现人们平均仅相当于随机猜测，仅25岁以下年轻人、分析型思维者及AI熟练用户表现较好，且图像情境不影响辨别信心。"
+      "summary": "论文以中国AI角色扮演平台星野为案例，探讨技术安排、人机协作与社区互动如何共同建构“脚本化亲密”，将数字亲密理解为可被平台制度化组织的关系实践。"
+    },
+    {
+      "id": 2110,
+      "title": "How Artificial Intelligence Shapes Human Narratives",
+      "journal": "Journal of Language and Social Psychology",
+      "published_date": "2026-09-30",
+      "summary": "论文提出“叙事能动性”的心理学解释，刻画人类群体在数字情境中如何学习、传播与影响叙事，并据此讨论AI模型（如写作、在线共识形成）如何通过人的叙事能动性影响结果，主张围绕维护叙事能动性来设计人机系统。"
     },
     {
       "id": 2081,
@@ -120,20 +141,6 @@
       "summary": "研究调查398名肯尼亚公关从业者，用PLS-SEM检验生成式AI采纳对组织-公众对话传播（互助性与开放性）的影响，以及AI增强的对话传播在信任与满意度关系中的中介作用，发现所有假设路径显著且呈部分中介。"
     },
     {
-      "id": 1960,
-      "title": "Hold That Thought: Enhancing the Durability of Fact-Checking Effects Through Low-Cost Accuracy Reminders",
-      "journal": "Political Communication",
-      "published_date": "2026-08-21",
-      "summary": "通过大规模纵向实验（N=7188）检验准确性提醒能否增强事实核查效果的持久性，发现提醒可延长信念纠正至四周。"
-    },
-    {
-      "id": 1945,
-      "title": "From Ally – Enemy Conflict to Emotional Communion: Exploring an Attitudinal Ambivalence Toward Emotional Artificial Intelligence",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-08-11",
-      "summary": "基于911名中国用户调查，探究感知情感能力通过自我披露影响对对话AI的态度矛盾，并提出情感共融效应。"
-    },
-    {
       "id": 4,
       "title": "The Anatomy of Resilient Talk: Linguistic Features of Relational and Psychological Health in Couples’ Conversations About Stress",
       "journal": "Journal of Language and Social Psychology",
@@ -155,13 +162,6 @@
       "summary": "通过在线实验比较AI与人类健康信息的说服效果，发现AI来源降低感知相似性、可信度及信息有效性，验证了相似性中介机制。"
     },
     {
-      "id": 400,
-      "title": "Privacy Divide: Digital Competence, Privacy Vulnerability, and Changing Trajectories of Privacy Protection Intention Amid AI Expansion",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-07-02",
-      "summary": "基于保护动机理论，通过三波纵向调查考察AI扩张中数字能力对隐私保护意图的影响及隐私脆弱性的中介作用，发现低能力用户增长更快且中介方向反转。"
-    },
-    {
       "id": 1905,
       "title": "Anthropomorphizing AI: Perceptions, Interpretations, and the Humanization of Generative AI",
       "journal": "Social Media + Society",
@@ -176,18 +176,18 @@
       "summary": "基于关系辩证理论与符号学，考察103名青年与社交机器人的首次互动，揭示在场与缺席等辩证张力，强调机器人作为交流基础设施的作用。"
     },
     {
-      "id": 2087,
-      "title": "Wise Empathy Improves Well-Being on Instagram",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "通过生态瞬时干预训练260名被试在Instagram上运用明智共情，结合5,902次经验取样追踪其共情与幸福感，发现干预提升在线明智共情并改善幸福感，共情变化起中介作用。"
-    },
-    {
       "id": 404,
       "title": "Is Flattery in AI Fact-Checking Helpful or Harmful? Effects on Tool Favorability and Epistemic Verification",
       "journal": "Journal of Broadcasting & Electronic Media",
       "published_date": "2026-06-28",
       "summary": "通过实验考察AI事实核查工具采用奉承语气时，用户虽更偏好使用该工具，但降低了对信息的回忆和核对行为，且不受初始答案正确性影响。"
+    },
+    {
+      "id": 406,
+      "title": "From Mass Media and Social Media to AI: A Multilevel Framework for Understanding Trust in Generative AI",
+      "journal": "Journal of Broadcasting & Electronic Media",
+      "published_date": "2026-06-26",
+      "summary": "论文提出一个多层次框架，从大众媒体、社交媒体到AI，系统理解用户对生成式AI的信任形成机制。"
     },
     {
       "id": 408,
@@ -216,20 +216,6 @@
       "journal": "Journal of Broadcasting & Electronic Media",
       "published_date": "2026-06-07",
       "summary": "通过在线实验探究AI偏见认知对采纳意愿的影响，发现偏见体验、偏见提示与社会规范三重交互影响AI信任，进而影响采纳。"
-    },
-    {
-      "id": 632,
-      "title": "Chatting with confidants or corporations? Privacy management with AI companions",
-      "journal": "Journal of Computer-Mediated Communication",
-      "published_date": "2026-06-02",
-      "summary": "通过访谈15位AI伴侣用户，基于CPM理论分析隐私决策，发现拟人化设计降低披露门槛，用户采用预期性策略如假名，且更担心关系重置而非数据泄露。"
-    },
-    {
-      "id": 175,
-      "title": "What Is Ethical AI Use in Journalism? Stakeholders’ Perceptions of Ethical Generative Artificial Intelligence (GenAI) Usage in Kenyan Newsrooms",
-      "journal": "The International Journal of Press/Politics",
-      "published_date": "2026-05-31",
-      "summary": "通过访谈94名肯尼亚新闻业相关利益者，探讨他们关于GenAI的民俗理论及其伦理认知，揭示不同技术认知框架影响对新闻伦理风险的解读。"
     }
   ],
   "paper_edges": []

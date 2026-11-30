@@ -1,24 +1,24 @@
 {
   "topic_id": "topic_15d0f24a",
-  "label": "生成式AI与事实核查治理",
-  "description": "关注生成式AI对选举信息生态的冲击、事实核查实践及虚假信息治理框架的建构。",
-  "why_hot": "近30天日均发表速度较前期下降33%，但产出仍属稳定。",
-  "hot_score": 49,
-  "growth": -0.333,
-  "growth_rate": -0.333,
+  "label": "生成式AI与虚假信息治理",
+  "description": "考察生成式AI在选举和事实核查中的可信度、治理路径及对民主韧性的影响。",
+  "why_hot": "近30天4篇，日均速度较前期下降31%，研究热度略有回落。",
+  "hot_score": 56,
+  "growth": -0.31,
+  "growth_rate": -0.31,
   "recent_rate": 0.1333,
-  "baseline_rate": 0.2,
+  "baseline_rate": 0.1933,
   "recent_count": 4,
-  "baseline_count": 30,
+  "baseline_count": 29,
   "journal_count": 8,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
     "generative AI",
+    "disinformation",
     "fact-checking",
-    "disinformation governance",
-    "elections",
-    "epistemic authority"
+    "source credibility",
+    "AI governance"
   ],
   "papers": [
     {
@@ -64,13 +64,6 @@
       "summary": "通过调查实验比较人类与AI来源的结构性解释如何影响因果归因、公共责任与政策支持，并考察受访者资产状况的调节作用；发现来源差异在责任与政策支持上依资产位置而异，财政含义明确的政策差异最大。"
     },
     {
-      "id": 2193,
-      "title": "Building and Maintaining Trust in AI Chatbots: Introducing Generative Information Retrieval Accountability Assessment Framework (GIRAAF)",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-10-21",
-      "summary": "提出GIRAAF框架，从信息准备度、事实正确性、规范一致性、来源实践、透明度与可解释性、响应适应性六个维度评估大模型与AI聊天机器人的问责性，为学者、开发者与政策制定者提供诊断工具与共享话语。"
-    },
-    {
       "id": 2148,
       "title": "Who Verifies the Verifiers? AI, Local Knowledge Production, and Credibility in Tanzania’s 2025 Election",
       "journal": "Political Communication",
@@ -78,11 +71,11 @@
       "summary": "研究考察坦桑尼亚2025年大选期间AI事实核查工具与社区可信度实践的互动，基于五地区342份媒体材料、87次访谈与田野观察，发现三类核查断裂：AI翻译改写原意、更正与谣言渠道错位、社区更信任亲身经验与人际讨论，据此解释准确核查为何仍难以影响公众。"
     },
     {
-      "id": 2110,
-      "title": "How Artificial Intelligence Shapes Human Narratives",
-      "journal": "Journal of Language and Social Psychology",
-      "published_date": "2026-09-30",
-      "summary": "论文提出“叙事能动性”的心理学解释，刻画人类群体在数字情境中如何学习、传播与影响叙事，并据此讨论AI模型（如写作、在线共识形成）如何通过人的叙事能动性影响结果，主张围绕维护叙事能动性来设计人机系统。"
+      "id": 2287,
+      "title": "Correctness Costs Credibility? The Emotional Loop in AI-Powered Fact-Checking",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "论文提出LLM事实核查中的“情感回路”，通过审计四个LLM的2.4万条回复及两项用户实验，发现情感提示可提升准确性但负面表达可能降低可信度。"
     },
     {
       "id": 2069,
@@ -111,6 +104,13 @@
       "journal": "Information Communication & Society",
       "published_date": "2026-08-23",
       "summary": "基于四国调查，研究政治价值观、国家来源等对聊天机器人接受度的影响，验证TAM/UTAUT模型并发现政治感知作用。"
+    },
+    {
+      "id": 1960,
+      "title": "Hold That Thought: Enhancing the Durability of Fact-Checking Effects Through Low-Cost Accuracy Reminders",
+      "journal": "Political Communication",
+      "published_date": "2026-08-21",
+      "summary": "通过大规模纵向实验（N=7188）检验准确性提醒能否增强事实核查效果的持久性，发现提醒可延长信念纠正至四周。"
     },
     {
       "id": 1931,
@@ -211,13 +211,6 @@
       "summary": "分析美国四家媒体1005篇报道，探讨AI被视为“人工移民”的威胁框架，发现现实威胁强调多于象征威胁，技术报道偏向现实框架。"
     },
     {
-      "id": 406,
-      "title": "From Mass Media and Social Media to AI: A Multilevel Framework for Understanding Trust in Generative AI",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-06-26",
-      "summary": "论文提出一个多层次框架，从大众媒体、社交媒体到AI，系统理解用户对生成式AI的信任形成机制。"
-    },
-    {
       "id": 407,
       "title": "Beyond the Black Box: Human-AI Collaboration and Algorithmic Accountability in Arabic-Language Fact-Checking",
       "journal": "Journal of Broadcasting & Electronic Media",
@@ -239,6 +232,13 @@
       "summary": "基于2023-2024年意大利全国调查，分析公众对AI的信息获取、工具使用及态度差异，发现知识鸿沟和情境依赖，呈现批判性矛盾心态，强调多元公众参与治理。"
     },
     {
+      "id": 84,
+      "title": "Fixing election interference, safeguarding election integrity? Developments and dynamics of election-related policies on social media platforms",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-06-14",
+      "summary": "论文比较分析YouTube、Facebook等平台的选举相关政策及其演变，划分三个阶段，并探讨平台责任话语变化及美国选举影响。"
+    },
+    {
       "id": 411,
       "title": "Fact-Checking as News Framing in the Age of AI: Challenges, Cues, Coverage, and Culture",
       "journal": "Journal of Broadcasting & Electronic Media",
@@ -251,13 +251,6 @@
       "journal": "Journal of Broadcasting & Electronic Media",
       "published_date": "2026-06-05",
       "summary": "基于美国全国配额调查（N=1506），考察受众对AI生成新闻的信任，发现结构化数据新闻更受信任，且信任受地方和国家新闻机构信任度影响，为AI新闻研究提供基线证据。"
-    },
-    {
-      "id": 414,
-      "title": "Do Communication Managers Trust AI Fact-Checking? An Examination of Ethical Decision-Making, Credibility, and Fact-Checking Behavior",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-06-01",
-      "summary": "调查335名传播管理者，发现AI伦理焦虑预测事实核查行为，感知可信度调节对事实核查网站的使用，但对AI事实核查无显著调节作用。"
     }
   ],
   "paper_edges": []

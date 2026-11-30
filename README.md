@@ -5,7 +5,7 @@ Paper HOT 是一个面向计算传播研究的论文情报站。项目目标是�
 <!-- paper-hot:auto-preview:start -->
 ## 本期精选（自动更新）
 
-> 更新于 2026-11-26 22:41 GMT+8，展示最新 5 篇精选论文。
+> 更新于 2026-12-01 00:33 GMT+8，展示最新 5 篇精选论文。
 
 | 日期 | 论文 | 期刊 | 推荐摘要 |
 | --- | --- | --- | --- |
@@ -54,18 +54,18 @@ Paper HOT 是一个面向计算传播研究的论文情报站。项目目标是�
 <!-- paper-hot:auto-stats:start -->
 ### 自动更新状态
 
-> 最近更新：2026-11-26 22:41 GMT+8
+> 最近更新：2026-12-01 00:33 GMT+8
 
 | 指标 | 数量 |
 | --- | ---: |
-| 数据库论文 | 2282 |
-| 当期新增 | 27 |
-| High / Medium / Low | 627 / 720 / 935 |
-| Pending / Screened / Quarantined / Error | 0 / 2281 / 0 / 1 |
-| 已发布精选 | 627 |
-| 期刊全量导出 | 2282 |
+| 数据库论文 | 2296 |
+| 当期新增 | 37 |
+| High / Medium / Low | 629 / 725 / 942 |
+| Pending / Screened / Quarantined / Error | 0 / 2295 / 0 / 1 |
+| 已发布精选 | 629 |
+| 期刊全量导出 | 2296 |
 
-覆盖验证：OpenAlex DOI 2268，Crossref DOI 1010，匹配 954，Crossref 中尚缺 56。
+覆盖验证：OpenAlex DOI 2282，Crossref DOI 1021，匹配 963，Crossref 中尚缺 58。
 
 <!-- paper-hot:auto-stats:end -->
 
