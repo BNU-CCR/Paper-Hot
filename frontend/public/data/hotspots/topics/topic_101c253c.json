@@ -1,26 +1,40 @@
 {
   "topic_id": "topic_101c253c",
-  "label": "数字媒介使用测量与评估",
-  "description": "比较自我报告与网络浏览数据，考察社交媒体使用时长和身份动机对日常评估的影响。",
-  "why_hot": "近30天2篇，日均速度较前期下降73%，研究热度回落。",
-  "hot_score": 36,
-  "growth": -0.73,
-  "growth_rate": -0.73,
-  "recent_rate": 0.0667,
-  "baseline_rate": 0.2467,
-  "recent_count": 2,
-  "baseline_count": 37,
+  "label": "媒介使用测量与习惯迁移",
+  "description": "比较自我报告与浏览行为数据的测量效度，探讨社交媒体习惯如何迁移至新在线环境并影响使用评价。",
+  "why_hot": "近30天日均发表速度较前期下降约33%，研究热度趋缓但方法学议题持续受关注。",
+  "hot_score": 60,
+  "growth": -0.333,
+  "growth_rate": -0.333,
+  "recent_rate": 0.1333,
+  "baseline_rate": 0.2,
+  "recent_count": 4,
+  "baseline_count": 30,
   "journal_count": 10,
   "lineage_status": "continued",
-  "status": "emerging",
+  "status": "hot",
   "keywords": [
     "media use measurement",
     "self-reports",
     "web-browsing data",
-    "social media time",
-    "identity motivations"
+    "habit transfer",
+    "multiverse analysis"
   ],
   "papers": [
+    {
+      "id": 2300,
+      "title": "AI can correct but cannot generate trust: epistemic authority and emotionalized communication in TikTok health misinformation corrections",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-12-01",
+      "summary": "通过预注册实验比较AI与人类传播者制作的TikTok健康辟谣视频效果，发现二者均能降低错误信念，但AI可信度与分享意愿较低。"
+    },
+    {
+      "id": 2298,
+      "title": "Habit Transfer: How Social Media Habits Guide Behavior in Novel Online Environments",
+      "journal": "Communication Research",
+      "published_date": "2026-11-30",
+      "summary": "通过两项研究（N=2,996）让用户浏览模拟平台SocialPulse，检验既有Facebook、Twitter、Reddit使用习惯是否迁移到新在线环境中的点赞、点踩和推荐行为。"
+    },
     {
       "id": 2284,
       "title": "Self-reports vs. web-browsing: a multiverse analysis of media use comparison regarding timeframe, media use types, and web-browsing data pre-processing strategies",
@@ -36,13 +50,6 @@
       "summary": "研究探讨新兴成年人对社交媒体使用时间的评价如何与身份发展差异及身份相关使用动机相关，基于纵向田野研究数据发现平衡感知取决于使用是否契合身份需求。"
     },
     {
-      "id": 2212,
-      "title": "Participation in the smart city: disability and autonomous public transport in Singapore",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-10-29",
-      "summary": "研究新加坡自动驾驶公共交通发展中的残障人士参与问题，通过对86篇新闻报道的质性内容分析与20名行动障碍者的线上焦点小组，发现残障者缺乏民主参与机会，且公共传播中残障议题被消隐。"
-    },
-    {
       "id": 2213,
       "title": "What counts as ‘good work’? Data-driven approaches and situated judgement in frontline eldercare",
       "journal": "Information Communication & Society",
@@ -55,13 +62,6 @@
       "journal": "Communication Research",
       "published_date": "2026-10-17",
       "summary": "该研究基于Reddit r/DebateVaccines大规模数据，结合LLM辅助观察分析，考察叙事与统计证据如何关联疫苗科学怀疑内容的社区参与和对话演化。"
-    },
-    {
-      "id": 2127,
-      "title": "Algorithmic authority in Spain: relative deprivation, hierarchy, and support for AI rule",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-10-10",
-      "summary": "论文考察西班牙公众对AI统治（算法权威）的支持度，以相对剥夺感与等级观念作为解释变量，属AI政治合法性与公众态度的实证研究。"
     },
     {
       "id": 2121,
@@ -127,20 +127,6 @@
       "summary": "研究探讨社交媒体影响者的性别与专业度如何交互影响受众的亲社会行为意向，属战略传播领域的说服效果研究，采用实验或调查方法验证假设。"
     },
     {
-      "id": 1979,
-      "title": "Digital ID as surreptitious experimentation in the humanitarian-tech industry: an ethnography of a biometric pilot in a refugee camp in the Thailand-Myanmar border",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-09-03",
-      "summary": "通过18个月民族志研究，分析泰国-缅甸边境难民营中数字ID试点如何作为隐秘实验实施，揭示其缺乏知情同意、加剧权力不对称，并延续殖民逻辑。"
-    },
-    {
-      "id": 1980,
-      "title": "Blindness and epistemic injustice: a critical autoethnography of digital disablement in Thailand",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-08-31",
-      "summary": "通过政策文档分析和批判性自传民族志，探讨泰国盲人在数字转型中遭遇的排斥，提出数字致残循环及认知不正义等机制。"
-    },
-    {
       "id": 1950,
       "title": "Calibration labour: making careers machine-legible under algorithmic hiring",
       "journal": "Information Communication & Society",
@@ -162,25 +148,11 @@
       "summary": "提出数字足迹资本概念，分析AI与算法如何影响创意工作者的身份、声誉和劳动，并讨论其不平等与脆弱性。"
     },
     {
-      "id": 58,
-      "title": "An exploration of smart speakers to support independence, competence, and relatedness for older adults at risk of digital exclusion in public and social housing",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-07-22",
-      "summary": "探讨智能音箱如何支持处于数字排斥风险的老年人的独立性、能力感和关联性，属于AI技术在社会情境中的应用研究。"
-    },
-    {
       "id": 63,
       "title": "Platforming pocket money: family finance apps and the datafication of child economies",
       "journal": "Information Communication & Society",
       "published_date": "2026-07-15",
       "summary": "分析儿童理财APP的特征，探讨其如何通过数据追踪与管理重塑儿童的经济参与，并讨论数据化对儿童金融主体与客体的构建。"
-    },
-    {
-      "id": 64,
-      "title": "Disability and AI in smart cities: centering access, agency, and awareness in hybrid spaces",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-07-14",
-      "summary": "探讨智能城市中AI系统对残障人士的无障碍、能动性与意识的影响，关注混合空间中的技术使用与社会公平问题。"
     },
     {
       "id": 282,
@@ -286,13 +258,6 @@
       "journal": "Political Communication",
       "published_date": "2026-06-09",
       "summary": "论文提出嵌入参考范式，用美国1240人3个月2100万次网页浏览数据，评估七种社交媒体平台在直接和嵌入范式下对错误信息访问的影响，发现直接范式低估了社交媒体的作用。"
-    },
-    {
-      "id": 90,
-      "title": "Mistrust as a precondition for critical thinking and media literacy",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-06-03",
-      "summary": "通过两项在线调查（n=2115）研究不信任、新闻消费与媒体素养教育对信息核实信心和实际能力的影响，发现不信任预测信心，新闻消费预测实际辨别能力。"
     }
   ],
   "paper_edges": []

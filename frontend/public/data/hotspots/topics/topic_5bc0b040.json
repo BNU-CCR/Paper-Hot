@@ -1,26 +1,40 @@
 {
   "topic_id": "topic_5bc0b040",
-  "label": "短视频叙事结构与传播效果",
-  "description": "考察短视频文本的叙事设计与媒介形式如何影响信息传播效果与受众注意力。",
-  "why_hot": "近30天日均发表速度较前期下降38%，产出规模有限。",
-  "hot_score": 44,
-  "growth": -0.375,
-  "growth_rate": -0.375,
-  "recent_rate": 0.0667,
-  "baseline_rate": 0.1067,
-  "recent_count": 2,
-  "baseline_count": 16,
-  "journal_count": 8,
+  "label": "短视频传播效果与叙事设计",
+  "description": "考察短视频的叙事结构、具身体验与媒介设计如何影响观看意愿、注意力与传播效果。",
+  "why_hot": "近30天日均发表速度较前期上升约33%，覆盖7本期刊，研究活跃度温和升温。",
+  "hot_score": 80,
+  "growth": 0.333,
+  "growth_rate": 0.333,
+  "recent_rate": 0.1333,
+  "baseline_rate": 0.1,
+  "recent_count": 4,
+  "baseline_count": 15,
+  "journal_count": 7,
   "lineage_status": "continued",
-  "status": "emerging",
+  "status": "hot",
   "keywords": [
-    "short video",
+    "short videos",
     "narrative structure",
+    "embodied experience",
     "dissemination effectiveness",
-    "attention",
-    "media design"
+    "attention"
   ],
   "papers": [
+    {
+      "id": 2311,
+      "title": "Understanding the impact of embodied experience on users' health short videos continuous watching intention: A mixed-methods approach",
+      "journal": "International Journal of Mobile Communications",
+      "published_date": "2026-12-02",
+      "summary": "论文考察具身体验对用户持续观看健康类短视频意愿的影响，采用混合方法（质性访谈与问卷量化）构建并验证影响机制模型，期刊为移动通信领域刊物"
+    },
+    {
+      "id": 2308,
+      "title": "Superstars as monitors: network centrality and governance in China’s film industry",
+      "journal": "Journal of Media Economics",
+      "published_date": "2026-12-01",
+      "summary": "论文基于2009—2021年中国电影数据，构建亲属、校友、出生地和合作网络中心性，考察明星关系网络对票房、获奖及导演监督治理的影响。"
+    },
     {
       "id": 2255,
       "title": "Multum in Parvo: the impact of narrative structure in short video description texts on dissemination effectiveness",
@@ -48,13 +62,6 @@
       "journal": "Communication Methods and Measures",
       "published_date": "2026-10-20",
       "summary": "介绍开源工具 DIMS 仪表盘，将生理、行为、视听与转录等多模态时间序列与同步视频对齐，便于研究者检视统计模式与传播事件的对应关系，并通过人际对话脑间同步与广告观看面部肌电两个探索性案例展示定量—质性迭代流程。"
-    },
-    {
-      "id": 2124,
-      "title": "It Must Have Been Love (But It's Over Now): Thematic Changes in Popular U.S. Song Lyrics Across 4+ Decades",
-      "journal": "Journal of Language and Social Psychology",
-      "published_date": "2026-10-07",
-      "summary": "研究运用 LIWC-22 的意义提取模块，分析 1980—2024 年 Billboard Hot 100 前 25 名歌曲共 1,129 首歌词的四个主题，发现恋爱主题减少、联系与性化主题增多，并讨论意义提取方法处理大数据的优势。"
     },
     {
       "id": 2104,

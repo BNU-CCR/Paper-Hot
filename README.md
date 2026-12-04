@@ -5,15 +5,15 @@ Paper HOT 是一个面向计算传播研究的论文情报站。项目目标是�
 <!-- paper-hot:auto-preview:start -->
 ## 本期精选（自动更新）
 
-> 更新于 2026-12-01 00:33 GMT+8，展示最新 5 篇精选论文。
+> 更新于 2026-12-04 13:48 GMT+8，展示最新 5 篇精选论文。
 
 | 日期 | 论文 | 期刊 | 推荐摘要 |
 | --- | --- | --- | --- |
+| 2026-12-02 | [Automated detection and labelling of news waves (AutoWave): demonstration and validation for news coverage about crises between 1785 and 2020](<https://doi.org/10.1080/19312458.2026.2763136>) | Communication Methods and Measures | 该研究提出 AutoWave 文本预处理与挖掘流程，通过主题模型、时间序列峰值检测和特征词标注，自动识别新闻浪潮及关键事件，并用《泰晤士报》1785—2020 年危机报道进行验证，误报率与漏报率均较低、表面效度较高。 |
+| 2026-12-01 | [AI can correct but cannot generate trust: epistemic authority and emotionalized communication in TikTok health misinformation corrections](<https://doi.org/10.1080/1369118x.2026.2768436>) | Information Communication & Society | 通过预注册实验比较AI与人类传播者制作的TikTok健康辟谣视频效果，发现二者均能降低错误信念，但AI可信度与分享意愿较低。 |
+| 2026-12-01 | [Platform ownership change and the heterogeneous responses of peer production contributors with different orientations](<https://doi.org/10.1093/hcr/hqag010>) | Human Communication Research | 以微软收购GitHub为准实验，追踪超12万活跃用户和2亿活动，发现平台所有权变更降低用户参与，且内在导向贡献者下降更明显，外在导向者反应较弱。 |
 | 2026-11-23 | [Epistemic mimicry in wartime: How Russia’s state-aligned media makes disinformation appear credible](<https://doi.org/10.1177/17506352261489000>) | Media War & Conflict | 文章提出“认知模仿”概念，分析 2022-2024 年 Izvestia、RT 与索洛维约夫 Telegram 共 11,868 条涉德、捷报道，结合结构主题模型与 286 篇质性编码，识别出省略、专家操纵、反建制框架、敌化、点名五种可信度建构策略。 |
 | 2026-11-20 | [The Hype Versus the Reality of Generative AI in Elections: The Case of the 2024 Indian Elections](<https://doi.org/10.1177/19401612261494396>) | The International Journal of Press/Politics | 研究采集印度6000余个WhatsApp群组超550万条消息，检测生成式AI内容占比并分类，发现AI主要用于礼仪性图像生产而非深度伪造欺骗，挑战AI威胁选举的炒作。 |
-| 2026-11-18 | [YouTube como archivo cultural digital participativo: evolución del canal Onda Cádiz Carnaval (2014–2024)](<https://doi.org/10.7195/ri14.v24i1.2368>) | Revista ICONO14 | 论文将西班牙Onda Cádiz狂欢节YouTube频道视为参与式数字文化遗产档案，纵向分析2014—2024年3706个视频的发布量、观看量与互动率，并用LDA对52,593条评论做主题建模，发现互动率稳健上升、七个稳定话语维度及跨国地域认同。 |
-| 2026-11-15 | [Generative AI Source Credibility in Fact-Checking: The Role of Layered Sources](<https://doi.org/10.1080/08838151.2026.2763546>) | Journal of Broadcasting & Electronic Media | 通过3×2在线实验考察AI事实核查中赞助方与训练数据两层来源线索对专业性、可信赖性、善意感知及信念纠正的影响，发现训练数据微调提升专业性感知，但无间接信念纠正效应。 |
-| 2026-11-13 | [The platform prism: affordance attributions for affective group polarization in China’s public discourse](<https://doi.org/10.1080/19331681.2026.2762956>) | Journal of Information Technology & Politics | 该研究基于可供性理论，对微博与头条两平台用户评论做比较情感分析，论证社会、算法与规制可供性同用户想象可供性交互，将个体负面偏差放大为情感群体极化，提出“可供性棱镜折射效应”，并主张通过技术架构升级与算法透明度治理情绪升级。 |
 
 <!-- paper-hot:auto-preview:end -->
 
@@ -54,18 +54,18 @@ Paper HOT 是一个面向计算传播研究的论文情报站。项目目标是�
 <!-- paper-hot:auto-stats:start -->
 ### 自动更新状态
 
-> 最近更新：2026-12-01 00:33 GMT+8
+> 最近更新：2026-12-04 13:48 GMT+8
 
 | 指标 | 数量 |
 | --- | ---: |
-| 数据库论文 | 2296 |
-| 当期新增 | 37 |
-| High / Medium / Low | 629 / 725 / 942 |
-| Pending / Screened / Quarantined / Error | 0 / 2295 / 0 / 1 |
-| 已发布精选 | 629 |
-| 期刊全量导出 | 2296 |
+| 数据库论文 | 2312 |
+| 当期新增 | 30 |
+| High / Medium / Low | 633 / 731 / 948 |
+| Pending / Screened / Quarantined / Error | 0 / 2311 / 0 / 1 |
+| 已发布精选 | 633 |
+| 期刊全量导出 | 2312 |
 
-覆盖验证：OpenAlex DOI 2282，Crossref DOI 1021，匹配 963，Crossref 中尚缺 58。
+覆盖验证：OpenAlex DOI 2298，Crossref DOI 1040，匹配 972，Crossref 中尚缺 68。
 
 <!-- paper-hot:auto-stats:end -->
 

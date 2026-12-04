@@ -1,24 +1,24 @@
 {
   "topic_id": "topic_17c37711",
-  "label": "AI聊天机器人使用与人机关系",
-  "description": "关注AI聊天机器人的信任、使用动机及其对人类亲密关系与印象形成的影响。",
-  "why_hot": "近30天5篇，日均速度较前期上升9%，研究活动保持升温。",
-  "hot_score": 74,
-  "growth": 0.087,
-  "growth_rate": 0.087,
-  "recent_rate": 0.1667,
-  "baseline_rate": 0.1533,
-  "recent_count": 5,
-  "baseline_count": 23,
-  "journal_count": 8,
+  "label": "人机互动中的信任与亲密关系",
+  "description": "探讨用户对人工智能的信任采纳、拟人化认知及其对人际关系与组织公关的影响。",
+  "why_hot": "近30天日均发表速度较前期下降约44%，热度有所回落但议题持续扩展。",
+  "hot_score": 50,
+  "growth": -0.444,
+  "growth_rate": -0.444,
+  "recent_rate": 0.1,
+  "baseline_rate": 0.18,
+  "recent_count": 3,
+  "baseline_count": 27,
+  "journal_count": 9,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
-    "AI chatbots",
-    "human-AI relationships",
+    "AI adoption",
     "trust",
-    "chatbot gratifications",
-    "self-confidence cues"
+    "robotomorphy",
+    "human-machine intimacy",
+    "chatbot gratifications"
   ],
   "papers": [
     {
@@ -134,6 +134,13 @@
       "summary": "通过实验操纵AI/人类/无署名标签、情绪化程度与叙事视角，考察AI撰写的抑郁症叙事能否通过认同降低污名化，发现各变量间存在有条件的调节中介关系。"
     },
     {
+      "id": 2037,
+      "title": "Modeling Civic Engagement in the Age of AI: A Communication Mediation Approach to AI News, Multifaceted Trust, and Participation in a Two-Wave Panel Study",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-09-14",
+      "summary": "基于美国成年人两波面板数据，运用 O-S-R-O-R 框架，考察 AI 相关新闻消费（电视、报纸、网站、社交媒体）如何经人际讨论与对 AI 生成新闻、传统媒体及机构的多元信任，影响 AI 相关线下公民参与，发现选择性传播路径。"
+    },
+    {
       "id": 2023,
       "title": "Examining the Mediating Effects of Mutuality and Openness in the Adoption of Generative Artificial Intelligence in Public Relations Practice: A Predictive PLS-SEM Approach",
       "journal": "International Journal of Strategic Communication",
@@ -174,6 +181,13 @@
       "journal": "Social Media + Society",
       "published_date": "2026-07-01",
       "summary": "基于关系辩证理论与符号学，考察103名青年与社交机器人的首次互动，揭示在场与缺席等辩证张力，强调机器人作为交流基础设施的作用。"
+    },
+    {
+      "id": 2087,
+      "title": "Wise Empathy Improves Well-Being on Instagram",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "通过生态瞬时干预训练260名被试在Instagram上运用明智共情，结合5,902次经验取样追踪其共情与幸福感，发现干预提升在线明智共情并改善幸福感，共情变化起中介作用。"
     },
     {
       "id": 404,

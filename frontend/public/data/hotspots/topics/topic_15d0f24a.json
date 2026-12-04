@@ -1,23 +1,23 @@
 {
   "topic_id": "topic_15d0f24a",
-  "label": "生成式AI与虚假信息治理",
-  "description": "考察生成式AI在选举和事实核查中的可信度、治理路径及对民主韧性的影响。",
-  "why_hot": "近30天4篇，日均速度较前期下降31%，研究热度略有回落。",
-  "hot_score": 56,
-  "growth": -0.31,
-  "growth_rate": -0.31,
+  "label": "生成式人工智能与事实核查",
+  "description": "考察生成式人工智能在选举与核查实践中的实际作用，及其对来源可信度、专业权威与民主韧性的影响。",
+  "why_hot": "近30天日均发表速度较前期下降约26%，但相对降幅较小，议题仍保持较高关注度。",
+  "hot_score": 62,
+  "growth": -0.259,
+  "growth_rate": -0.259,
   "recent_rate": 0.1333,
-  "baseline_rate": 0.1933,
+  "baseline_rate": 0.18,
   "recent_count": 4,
-  "baseline_count": 29,
+  "baseline_count": 27,
   "journal_count": 8,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
     "generative AI",
-    "disinformation",
     "fact-checking",
     "source credibility",
+    "disinformation",
     "AI governance"
   ],
   "papers": [
@@ -64,11 +64,25 @@
       "summary": "通过调查实验比较人类与AI来源的结构性解释如何影响因果归因、公共责任与政策支持，并考察受访者资产状况的调节作用；发现来源差异在责任与政策支持上依资产位置而异，财政含义明确的政策差异最大。"
     },
     {
+      "id": 2164,
+      "title": "Real versus AI-generated war videos: comparative effects on viewer attitudes, emotional arousal, and behavioral intentions",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-10-14",
+      "summary": "研究通过随机实验比较真实与AI生成战争视频对社交媒体用户感知真实性、信任、情绪唤醒、态度及行为意向的影响。"
+    },
+    {
       "id": 2148,
       "title": "Who Verifies the Verifiers? AI, Local Knowledge Production, and Credibility in Tanzania’s 2025 Election",
       "journal": "Political Communication",
       "published_date": "2026-10-11",
       "summary": "研究考察坦桑尼亚2025年大选期间AI事实核查工具与社区可信度实践的互动，基于五地区342份媒体材料、87次访谈与田野观察，发现三类核查断裂：AI翻译改写原意、更正与谣言渠道错位、社区更信任亲身经验与人际讨论，据此解释准确核查为何仍难以影响公众。"
+    },
+    {
+      "id": 2129,
+      "title": "Seeing Is Believing? Most People Struggle to Detect AI-Generated Images",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "通过预注册调查实验，检验人们辨别AI生成图像与真实照片的能力。发现人们平均仅相当于随机猜测，仅25岁以下年轻人、分析型思维者及AI熟练用户表现较好，且图像情境不影响辨别信心。"
     },
     {
       "id": 2287,
@@ -83,13 +97,6 @@
       "journal": "Journal of Information Technology & Politics",
       "published_date": "2026-09-22",
       "summary": "基于德国全国调查（n=484），考察公民对在线公民参与问题的感知及对AI解决方案的态度，归纳出六类问题与三类AI应用，并发现问题感知越强越不支持AI方案。"
-    },
-    {
-      "id": 2037,
-      "title": "Modeling Civic Engagement in the Age of AI: A Communication Mediation Approach to AI News, Multifaceted Trust, and Participation in a Two-Wave Panel Study",
-      "journal": "The International Journal of Press/Politics",
-      "published_date": "2026-09-14",
-      "summary": "基于美国成年人两波面板数据，运用 O-S-R-O-R 框架，考察 AI 相关新闻消费（电视、报纸、网站、社交媒体）如何经人际讨论与对 AI 生成新闻、传统媒体及机构的多元信任，影响 AI 相关线下公民参与，发现选择性传播路径。"
     },
     {
       "id": 1984,
@@ -169,13 +176,6 @@
       "summary": "通过肯尼亚7000人调查实验，考察社交评论对政治深度伪造效果的影响，发现质疑评论可部分恢复政治家支持，且党派偏见影响判断，强调集体意义建构的作用。"
     },
     {
-      "id": 212,
-      "title": "Platform Collective Behavior as Democratic Infrastructure: Beyond Causal Effects in the DSA Era",
-      "journal": "Political Communication",
-      "published_date": "2026-06-30",
-      "summary": "提出平台集体行为概念，探讨人机协同产生的系统性风险，评估DSA数据访问对研究平台民主影响的充分性，属理论评述。"
-    },
-    {
       "id": 402,
       "title": "Epistemic Dislocation in AI Journalism: Fragmented Authority and the Reconfiguration of Knowledge Production",
       "journal": "Journal of Broadcasting & Electronic Media",
@@ -232,25 +232,11 @@
       "summary": "基于2023-2024年意大利全国调查，分析公众对AI的信息获取、工具使用及态度差异，发现知识鸿沟和情境依赖，呈现批判性矛盾心态，强调多元公众参与治理。"
     },
     {
-      "id": 84,
-      "title": "Fixing election interference, safeguarding election integrity? Developments and dynamics of election-related policies on social media platforms",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-06-14",
-      "summary": "论文比较分析YouTube、Facebook等平台的选举相关政策及其演变，划分三个阶段，并探讨平台责任话语变化及美国选举影响。"
-    },
-    {
       "id": 411,
       "title": "Fact-Checking as News Framing in the Age of AI: Challenges, Cues, Coverage, and Culture",
       "journal": "Journal of Broadcasting & Electronic Media",
       "published_date": "2026-06-08",
       "summary": "文章探讨AI时代事实核查作为新闻框架的实践，提出挑战、线索、覆盖和文化四原则，属理论性研究。"
-    },
-    {
-      "id": 413,
-      "title": "U.S. News Audience’s Trust in AI-Generated Journalism Across Editorial Workflows, Data Structures, and Geographic Scope",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-06-05",
-      "summary": "基于美国全国配额调查（N=1506），考察受众对AI生成新闻的信任，发现结构化数据新闻更受信任，且信任受地方和国家新闻机构信任度影响，为AI新闻研究提供基线证据。"
     }
   ],
   "paper_edges": []

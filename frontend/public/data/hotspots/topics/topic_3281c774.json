@@ -1,0 +1,138 @@
+{
+  "topic_id": "topic_3281c774",
+  "label": "数字鸿沟与算法治理信任",
+  "description": "关注互联网使用差异如何转化为数字转换能力不平等，以及意识形态与政府信任如何塑造对智能监控的接受。",
+  "why_hot": "近30天日均发表速度较前期下降约29%，研究热度有所降温但期刊分布仍较广。",
+  "hot_score": 50,
+  "growth": -0.286,
+  "growth_rate": -0.286,
+  "recent_rate": 0.0667,
+  "baseline_rate": 0.0933,
+  "recent_count": 2,
+  "baseline_count": 14,
+  "journal_count": 5,
+  "lineage_status": "continued",
+  "status": "emerging",
+  "keywords": [
+    "digital divide",
+    "digital convertibility",
+    "government trust",
+    "AI surveillance",
+    "public support"
+  ],
+  "papers": [
+    {
+      "id": 2299,
+      "title": "The digital disability divide in Thailand: patterns of internet use and the digital convertibility gap",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-12-02",
+      "summary": "基于泰国2022年残障调查近19万样本，用逻辑回归比较残障与非残障群体的互联网使用差异，并分析七类障碍内部的异质性，提出教育资源难以转化为实际使用的“数字转换鸿沟”。"
+    },
+    {
+      "id": 2305,
+      "title": "When ideology meets trust: political ideology, government trust, and public support for AI surveillance",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-12-02",
+      "summary": "论文考察政治意识形态与政府信任如何共同影响公众对人工智能监控技术的支持态度，基于调查数据分析不同立场群体的接受度差异。"
+    },
+    {
+      "id": 2212,
+      "title": "Participation in the smart city: disability and autonomous public transport in Singapore",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-10-29",
+      "summary": "研究新加坡自动驾驶公共交通发展中的残障人士参与问题，通过对86篇新闻报道的质性内容分析与20名行动障碍者的线上焦点小组，发现残障者缺乏民主参与机会，且公共传播中残障议题被消隐。"
+    },
+    {
+      "id": 2169,
+      "title": "Moral Courage vs. Moral Deference: Ethical Leadership and Employee Outcomes During AI-Assisted Internal Crises",
+      "journal": "International Journal of Strategic Communication",
+      "published_date": "2026-10-15",
+      "summary": "通过3×2在线实验（N=570）考察内部价值型危机中CEO领导立场（勇气/适应/顺从）与AI披露对员工感知伦理领导力、倡导意愿与组织准备度的影响，检验信息真诚度与负面道德情绪的中介及风险感知的调节。"
+    },
+    {
+      "id": 2170,
+      "title": "Legal Tactics Versus Communication Strategy: The Ethics of Arbitration Clauses in Crisis Management",
+      "journal": "International Journal of Strategic Communication",
+      "published_date": "2026-10-15",
+      "summary": "论文讨论数字平台在用户协议中嵌入强制仲裁条款的伦理问题，指出其将纠纷私有化、削弱危机应对能力，并以情境危机传播理论与READINESS框架分析其与道歉、纠正行动等容纳性策略的张力；同时用训练好的分类器对50家主要平台的861份协议做纵向文本分析，记录仲裁条款的扩散趋势。"
+    },
+    {
+      "id": 2172,
+      "title": "Supporting Ethics of Care for Disinformation Management Through a Mixed Methods Investigation",
+      "journal": "International Journal of Strategic Communication",
+      "published_date": "2026-10-15",
+      "summary": "基于社会认同理论，用混合方法考察组织关怀伦理如何通过伦理文化、组织认同与情感投入的链式中介，促使战略传播从业者参与虚假信息治理，并归纳出认知停顿、身份把关、数字分流与关系性守护四个主题。"
+    },
+    {
+      "id": 2127,
+      "title": "Algorithmic authority in Spain: relative deprivation, hierarchy, and support for AI rule",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-10-10",
+      "summary": "论文考察西班牙公众对AI统治（算法权威）的支持度，以相对剥夺感与等级观念作为解释变量，属AI政治合法性与公众态度的实证研究。"
+    },
+    {
+      "id": 2084,
+      "title": "Turning a private surveillance service into a public disclosure: the case of Amazon's ring doorbell",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-09-23",
+      "summary": "研究亚马逊Ring门铃如何将日常互动转为大规模监控，重构无罪推定并影响隐私感知。基于平台使用观察、Facebook调查及荷兰鹿特丹四个社区73位用户的深度访谈展开分析。"
+    },
+    {
+      "id": 1980,
+      "title": "Blindness and epistemic injustice: a critical autoethnography of digital disablement in Thailand",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-31",
+      "summary": "通过政策文档分析和批判性自传民族志，探讨泰国盲人在数字转型中遭遇的排斥，提出数字致残循环及认知不正义等机制。"
+    },
+    {
+      "id": 1898,
+      "title": "Corporate digital responsibility: what drives public expectations towards companies’ role in the digital society?",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-07",
+      "summary": "研究公众对企业数字责任角色的期望，探讨企业在数字社会中的责任认知，但缺乏具体方法与数据信息。"
+    },
+    {
+      "id": 15,
+      "title": "Inclusive Crisis Communication: Addressing Diverse Audiences in the Digital Age",
+      "journal": "International Journal of Strategic Communication",
+      "published_date": "2026-07-27",
+      "summary": "系统综述2020-2024年66篇文献，探讨数字化包容性危机传播的发展阶段、策略、平台效应与挑战，提出整合利益相关者理论与风险框架的四阶段模型。"
+    },
+    {
+      "id": 58,
+      "title": "An exploration of smart speakers to support independence, competence, and relatedness for older adults at risk of digital exclusion in public and social housing",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-07-22",
+      "summary": "探讨智能音箱如何支持处于数字排斥风险的老年人的独立性、能力感和关联性，属于AI技术在社会情境中的应用研究。"
+    },
+    {
+      "id": 64,
+      "title": "Disability and AI in smart cities: centering access, agency, and awareness in hybrid spaces",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-07-14",
+      "summary": "探讨智能城市中AI系统对残障人士的无障碍、能动性与意识的影响，关注混合空间中的技术使用与社会公平问题。"
+    },
+    {
+      "id": 2022,
+      "title": "Constructing Online Harms: How “Trust and Safety” Translates Safety Into Risk",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "通过对42位“信任与安全”从业者的访谈及行业论坛观察，作者揭示平台内部如何将用户伤害建构为可操作的公司风险（法律责任、声誉、营收），并描述其倡导者定位、风险转译与行业展演三重机制。"
+    },
+    {
+      "id": 72,
+      "title": "The digital health capital framework: cross-cutting digital health inequality and smart-aging in post-COVID Hong Kong",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-06-29",
+      "summary": "提出数字健康资本框架，基于混合模式调查数据，分析后疫情香港的数字健康不平等，发现社会经济地位影响多维健康资本，且中年夹心层易被忽视。"
+    },
+    {
+      "id": 614,
+      "title": "The digital panopticon: China’s Social Credit System and the postmodern surveillance state",
+      "journal": "Global Media and Communication",
+      "published_date": "2026-06-29",
+      "summary": "论文以福柯全景监狱理论分析中国社会信用体系，认为其融合儒家道德治理与算法监控，强化国家权力与意识形态，但缺乏经验数据支撑。"
+    }
+  ],
+  "paper_edges": []
+}

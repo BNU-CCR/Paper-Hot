@@ -1,0 +1,229 @@
+{
+  "topic_id": "topic_048453e4",
+  "label": "数字参与、粉丝文化与网络旁观",
+  "description": "研究视频平台上的文化档案与粉丝参与实践，以及社交媒体中旁观者对暴行的道德期待与被动愤怒。",
+  "why_hot": "近30天日均发表速度较前期下降约42%，热度趋缓，议题呈多元分散特征。",
+  "hot_score": 51,
+  "growth": -0.423,
+  "growth_rate": -0.423,
+  "recent_rate": 0.1,
+  "baseline_rate": 0.1733,
+  "recent_count": 3,
+  "baseline_count": 26,
+  "journal_count": 8,
+  "lineage_status": "continued",
+  "status": "hot",
+  "keywords": [
+    "digital participation",
+    "fandom",
+    "cultural archive",
+    "digital bystanders",
+    "online outrage"
+  ],
+  "papers": [
+    {
+      "id": 2265,
+      "title": "YouTube como archivo cultural digital participativo: evolución del canal Onda Cádiz Carnaval (2014–2024)",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-11-18",
+      "summary": "论文将西班牙Onda Cádiz狂欢节YouTube频道视为参与式数字文化遗产档案，纵向分析2014—2024年3706个视频的发布量、观看量与互动率，并用LDA对52,593条评论做主题建模，发现互动率稳健上升、七个稳定话语维度及跨国地域认同。"
+    },
+    {
+      "id": 2257,
+      "title": "Engagement digital y participación del fandom de Critical Role en YouTube",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-11-16",
+      "summary": "分析Critical Role粉丝在YouTube六集共1864条评论的参与形式、讨论主题与情感倾向，发现观点类评论最多，但信息性评论引发最高互动并塑造争议话题，揭示数字粉丝行为与跨媒体内容接受中的社区能动性。"
+    },
+    {
+      "id": 2252,
+      "title": "Digital bystanders to genocide: Moral expectations, social media, and passive outrage online",
+      "journal": "Media War & Conflict",
+      "published_date": "2026-11-12",
+      "summary": "论文以维吾尔种族灭绝为例，采集Twitter数据并用数字文本分析构建数字旁观者行为矩阵，讨论技术道德变迁与旁观行为的媒介化。"
+    },
+    {
+      "id": 2214,
+      "title": "Synthetic humanitarianism and algorithmic witnessing: generative AI and the politics of humanitarian representation",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-10-28",
+      "summary": "文章提出“合成人道主义”与“算法见证”概念，分析2022至2025年间13个生成式AI图像用于人道传播的案例，批判其延续殖民与提取逻辑并削弱受影响社群的表征参与。"
+    },
+    {
+      "id": 2198,
+      "title": "Testing Hypotheses From the Social Approval Theory of Online Hate: An Analysis of 110 Million Messages From Parler",
+      "journal": "Communication Research",
+      "published_date": "2026-10-25",
+      "summary": "研究基于Parler 2018—2021年1.1亿条消息，检验社会认可理论，发现点赞等认可信号对仇恨言论与毒性程度存在即时负向、长期正向的差异化预测效应。"
+    },
+    {
+      "id": 2179,
+      "title": "Black technofeminism as critique of biological essentialism in AI anthropomorphization",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-10-22",
+      "summary": "文章以Black technofeminism批判AI拟人化中的种族化与性别化去人性化，质性审计YouTube搜索结果及Gemini、ChatGPT生成图像，揭示AI视觉文化默认白人化并扭曲黑人女性形象。"
+    },
+    {
+      "id": 2184,
+      "title": "Digital communication of Spanish art museums on Instagram",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-10-22",
+      "summary": "分析12家西班牙艺术博物馆在Instagram上的3646条帖子，考察文本、视听呈现与参与度的关系，发现视频/轮播图参与度更高且机构传播以遗产为中心。"
+    },
+    {
+      "id": 2122,
+      "title": "ChangeMyView: Unpacking the Complex Emotional, Cognitive, and Communicator-Related Processes Underlying Persuasion",
+      "journal": "Journal of Language and Social Psychology",
+      "published_date": "2026-10-09",
+      "summary": "基于r/ChangeMyView约6万帖子，用LIWC、主成分分析和多层逻辑回归，检验认知推理、情感表达与真实沟通风格对说服成功的影响。"
+    },
+    {
+      "id": 2108,
+      "title": "Skewed toward uniformity? Investigating algorithmic stereotyping and amplification in AI-generated images",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-10-01",
+      "summary": "该研究以Draw-a-Scientist框架审计DALL·E 3生成的科学家图像，对比Google Images，通过16项刻板印象指标与潜类别分析识别六类刻板呈现模式，发现DALL·E强化了刻板印象并造成'认知窄化'，讨论算法可见性及缓解策略。"
+    },
+    {
+      "id": 2153,
+      "title": "Algorithms of Injustice: An Ethnographic Content Analysis of Black Youth’s Experiences with Racial Trauma Online",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "研究以批判种族技术理论为框架，用民族志内容分析考察社交媒体上种族创伤性内容（黑人死亡、数字骚扰、深伪、战争内容）对黑人青少年心理的影响，指出算法放大此类内容并造成替代性创伤，同时平台也是行动主义与互助空间。"
+    },
+    {
+      "id": 2154,
+      "title": "Webs of Ainu Mosir: Indigenous Creative Networks on YouTube",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "研究利用YouTube API采集428个阿伊努相关视频，分类合作者并量化网络关系，分析个人、社群等合作模式及中心性，探讨原住民在虚拟Mosir中的多媒体生产与社交网络协作。"
+    },
+    {
+      "id": 2251,
+      "title": "Fandom Rupture in the Movement Society: Reactive Collective Participation Through Affective Practices",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "论文以2023年蔡徐坤事件为例，结合13人深度访谈与13.9万微博帖子和20.5万评论的计算分析，提出“反应性集体参与”概念，识别定位、叙事、调适与校准四类情感实践。"
+    },
+    {
+      "id": 2307,
+      "title": "Toxicity in Context: Community Toxicity, Partisan Identity, and Political Engagement on Reddit",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "研究利用Reddit政治社区大规模数据，考察社区毒性作为描述性规范如何调节用户对毒性评论及党派毒性评论的互动参与，并讨论其对规范与党派身份理论的启示。"
+    },
+    {
+      "id": 2097,
+      "title": "Safe havens for hate: the challenge of moderating online extremism",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-09-30",
+      "summary": "论文探讨在线极端主义内容审核面临的困境，聚焦仇恨言论在平台上的“避风港”现象及治理挑战，属社交媒体平台治理议题。"
+    },
+    {
+      "id": 2095,
+      "title": "From Hate Speech to Collective Action Intentions: The Role of Counter-Speech and Accuracy Cues Among Targeted Minorities",
+      "journal": "Communication Research",
+      "published_date": "2026-09-29",
+      "summary": "基于社会认同集体行动模型（SIMCA），通过两项实验（穆斯林 N=328、拉丁裔 N=583）检验网络仇恨言论对少数群体集体行动意向的影响机制与边界条件，发现仇恨言论经由群体不公感提升集体行动意向，信息被标记为不准确或反驳言论可调节该效应。"
+    },
+    {
+      "id": 2099,
+      "title": "Writing the Situated Self: Intersectional and Geographic Patterning in College Admissions Essays",
+      "journal": "Journal of Language and Social Psychology",
+      "published_date": "2026-09-28",
+      "summary": "研究利用23万余篇大学申请文书及作者社会人口学与邮政编码元数据，通过机器阅读发现交叉性人口特征和地理社会经济指标显著塑造写作风格与内容，错误分类率亦随地区人口构成与社会资本变化，说明写作是社会与地理嵌入的过程。"
+    },
+    {
+      "id": 2063,
+      "title": "Perceptions of artificial intelligence bias and gender inclusivity: toward a gendered divergence",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-09-22",
+      "summary": "论文考察公众对人工智能偏见的感知及其与性别包容性态度的关系，提出性别分化（gendered divergence）的分析视角，探讨不同性别群体在AI偏见认知上的差异及其传播意涵。"
+    },
+    {
+      "id": 2034,
+      "title": "Platformed partner markets: online dating and gendered assortative mating in Europe",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-09-14",
+      "summary": "论文考察欧洲在线约会平台中的性别化同质择偶现象，探讨平台化婚恋市场如何与性别化的匹配模式相互作用，但缺少摘要，具体数据与方法不明。"
+    },
+    {
+      "id": 1968,
+      "title": "Crowd-moderation of hateful content on social media: mobilizing bystanders through scalable interventions",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-08-19",
+      "summary": "通过美国与澳大利亚大规模调查实验，检验短视频和信息图干预能否提升用户举报和回应仇恨内容的意愿。"
+    },
+    {
+      "id": 1957,
+      "title": "Internalized Cultural Heuristics of Warmth and Competence in Identity Labels: The Indirect Indexicality of Stereotype and Emotional Reaction Activation as a Function of Social Media Exposure",
+      "journal": "Journal of Language and Social Psychology",
+      "published_date": "2026-08-18",
+      "summary": "实验研究社交媒体暴露于身份标签如何激活温暖和能力刻板印象及情绪反应，基于刻板印象内容模型。"
+    },
+    {
+      "id": 1954,
+      "title": "Toward inclusive online safety: evaluating the role of intersectionality on online abuse in the United Kingdom",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-17",
+      "summary": "论文评估交叉性因素在英国在线滥用中的作用，旨在促进包容性在线安全，可能采用数据驱动方法分析网络言论。"
+    },
+    {
+      "id": 1925,
+      "title": "Where digital hate finds its home: perpetrators' preferred affordances and their experiences with content moderation and user intervention",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-15",
+      "summary": "研究数字仇恨散布者偏好的平台功能及其对内容审核和用户干预的体验。"
+    },
+    {
+      "id": 1927,
+      "title": "The strategic provocation of digital hate: empowered targets’ perceptions of perpetrators and bystanders",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-13",
+      "summary": "通过对24位大学教授的访谈，探讨学者作为数字仇恨目标对施害者和旁观者的感知，强调权力失衡与战略挑衅，发现旁观者干预不足，需集体应对。"
+    },
+    {
+      "id": 1945,
+      "title": "From Ally – Enemy Conflict to Emotional Communion: Exploring an Attitudinal Ambivalence Toward Emotional Artificial Intelligence",
+      "journal": "Journal of Broadcasting & Electronic Media",
+      "published_date": "2026-08-11",
+      "summary": "基于911名中国用户调查，探究感知情感能力通过自我披露影响对对话AI的态度矛盾，并提出情感共融效应。"
+    },
+    {
+      "id": 250,
+      "title": "Integrating corrective action theory into the social identity model of collective action to explain U.S. Latinos/as’ social media political expression",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-05",
+      "summary": "研究整合SIMCA与纠正行动理论，基于995名美国拉丁裔调查数据，考察集体效能、群体认同和社交媒体新闻接触对集体表达的影响。"
+    },
+    {
+      "id": 1908,
+      "title": "“Hearing My People, but Not Seeing My People”: Boundaries of Blackness on TikTok",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "研究黑人用户在TikTok上如何通过九种视频子类型维护群体边界，运用批判技术文化话语分析探讨新技术对种族化体验和身份形成的影响。"
+    },
+    {
+      "id": 1998,
+      "title": "“Turns Out My Paternal Grandmother has 16% Native Blood”: Racialized DNA, Race Destabilization, and Digital Race-(re)making on Social Media",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "研究Reddit r/23andMe用户如何结合基因检测结果进行数字种族重构，提出四阶段过程，分析话语策略与身份协商。"
+    },
+    {
+      "id": 2026,
+      "title": "It Doesn’t Take Extremes to Trigger Hate: A Mixed-Methods Study on Meme Extremity and User Comments on 9GAG",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "研究以9GAG为对象，先用潜类别分析对343条迷因按极端程度分类，再质性分析六类代表性迷因的评论区，发现匿名与群体认同使仇恨被幽默化、常态化，且纯幽默迷因亦能引发仇恨评论，议题敏感度与所指外群体同样起作用。"
+    },
+    {
+      "id": 2088,
+      "title": "Like Walking a Tightrope: User-Centric Perspectives on Content in Need of Moderation",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "研究以焦点小组探讨用户自身认为哪些内容需要被审核，发现用户除关注极化议题与不文明言论外，更在意发布者动机与受害者脆弱性，主张平台在设计自动化审核系统时应纳入用户视角，采取更具针对性的措施并配套问责与保护机制。"
+    }
+  ],
+  "paper_edges": []
+}
