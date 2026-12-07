@@ -1,0 +1,110 @@
+{
+  "topic_id": "topic_3650253d",
+  "label": "视频平台粉丝参与与文化档案",
+  "description": "研究视频平台上粉丝社群的数字参与实践及参与式文化档案的建构与演化。",
+  "why_hot": "近30天日均速度较前期上升67%，覆盖5本期刊，研究活动升温。",
+  "hot_score": 74,
+  "growth": 0.667,
+  "growth_rate": 0.667,
+  "recent_rate": 0.1,
+  "baseline_rate": 0.06,
+  "recent_count": 3,
+  "baseline_count": 9,
+  "journal_count": 5,
+  "lineage_status": "new",
+  "status": "hot",
+  "keywords": [
+    "YouTube",
+    "fandom",
+    "digital engagement",
+    "participatory culture",
+    "cultural archive"
+  ],
+  "papers": [
+    {
+      "id": 2265,
+      "title": "YouTube como archivo cultural digital participativo: evolución del canal Onda Cádiz Carnaval (2014–2024)",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-11-18",
+      "summary": "论文将西班牙Onda Cádiz狂欢节YouTube频道视为参与式数字文化遗产档案，纵向分析2014—2024年3706个视频的发布量、观看量与互动率，并用LDA对52,593条评论做主题建模，发现互动率稳健上升、七个稳定话语维度及跨国地域认同。"
+    },
+    {
+      "id": 2257,
+      "title": "Engagement digital y participación del fandom de Critical Role en YouTube",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-11-16",
+      "summary": "分析Critical Role粉丝在YouTube六集共1864条评论的参与形式、讨论主题与情感倾向，发现观点类评论最多，但信息性评论引发最高互动并塑造争议话题，揭示数字粉丝行为与跨媒体内容接受中的社区能动性。"
+    },
+    {
+      "id": 2316,
+      "title": "Engagement digital y participación del fandom de Critical Role en YouTube",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-11-16",
+      "summary": "研究分析 Critical Role 粉丝在 YouTube 六个剧集 1,864 条评论中的参与形式、讨论议题与情感倾向，发现观点类评论最多，但信息类评论引发更高互动与讨论热度。"
+    },
+    {
+      "id": 2184,
+      "title": "Digital communication of Spanish art museums on Instagram",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-10-22",
+      "summary": "分析12家西班牙艺术博物馆在Instagram上的3646条帖子，考察文本、视听呈现与参与度的关系，发现视频/轮播图参与度更高且机构传播以遗产为中心。"
+    },
+    {
+      "id": 2317,
+      "title": "Digital communication of Spanish art museums on Instagram: Textual and audiovisual analysis and engagement",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-10-22",
+      "summary": "分析12家西班牙艺术博物馆在Instagram上的3646条帖子，考察文本、视听呈现、帖子形式与参与度的关系，发现视频/轮播帖参与度更高。"
+    },
+    {
+      "id": 2182,
+      "title": "Data visualisation as an ‘emotional repository’",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-10-21",
+      "summary": "论文提出“情感仓库”概念，基于34个半结构化访谈和13个随访访谈，分析社交媒体用户对气候数据可视化的情感反应，强调视觉、数据与社会政治语境共同塑造情感附着与意义生成。"
+    },
+    {
+      "id": 2154,
+      "title": "Webs of Ainu Mosir: Indigenous Creative Networks on YouTube",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "研究利用YouTube API采集428个阿伊努相关视频，分类合作者并量化网络关系，分析个人、社群等合作模式及中心性，探讨原住民在虚拟Mosir中的多媒体生产与社交网络协作。"
+    },
+    {
+      "id": 2251,
+      "title": "Fandom Rupture in the Movement Society: Reactive Collective Participation Through Affective Practices",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "论文以2023年蔡徐坤事件为例，结合13人深度访谈与13.9万微博帖子和20.5万评论的计算分析，提出“反应性集体参与”概念，识别定位、叙事、调适与校准四类情感实践。"
+    },
+    {
+      "id": 2290,
+      "title": "Navigating Ecological Distress: A Multimodal Ethnography of #EcoAnxiety and #ClimateAnxiety on Instagram",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "论文以拼贴式数字（自我）民族志与多模态批评话语分析，考察 #EcoAnxiety 与 #ClimateAnxiety 标签下 Instagram 帖子如何建构、展演与争夺生态焦虑，归纳出情感自白、心理教育幻灯片与讥讽式环境帖三种视觉解释语库及其对应的主体位置。"
+    },
+    {
+      "id": 1963,
+      "title": "Reclaiming Place Through Symbolic Geographies: Visual Resistance on Palestinian Instagram",
+      "journal": "Political Communication",
+      "published_date": "2026-08-16",
+      "summary": "分析2023-2024年巴勒斯坦Instagram用户的9126条帖子，识别三种视觉主题，并与国际新闻标题比较，展示用户生成内容如何抵抗主流叙事和算法压制。"
+    },
+    {
+      "id": 250,
+      "title": "Integrating corrective action theory into the social identity model of collective action to explain U.S. Latinos/as’ social media political expression",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-05",
+      "summary": "研究整合SIMCA与纠正行动理论，基于995名美国拉丁裔调查数据，考察集体效能、群体认同和社交媒体新闻接触对集体表达的影响。"
+    },
+    {
+      "id": 2087,
+      "title": "Wise Empathy Improves Well-Being on Instagram",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "通过生态瞬时干预训练260名被试在Instagram上运用明智共情，结合5,902次经验取样追踪其共情与幸福感，发现干预提升在线明智共情并改善幸福感，共情变化起中介作用。"
+    }
+  ],
+  "paper_edges": []
+}

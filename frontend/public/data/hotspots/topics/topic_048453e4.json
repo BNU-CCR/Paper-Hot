@@ -1,40 +1,26 @@
 {
   "topic_id": "topic_048453e4",
-  "label": "数字参与、粉丝文化与网络旁观",
-  "description": "研究视频平台上的文化档案与粉丝参与实践，以及社交媒体中旁观者对暴行的道德期待与被动愤怒。",
-  "why_hot": "近30天日均发表速度较前期下降约42%，热度趋缓，议题呈多元分散特征。",
-  "hot_score": 51,
-  "growth": -0.423,
-  "growth_rate": -0.423,
-  "recent_rate": 0.1,
-  "baseline_rate": 0.1733,
-  "recent_count": 3,
-  "baseline_count": 26,
-  "journal_count": 8,
+  "label": "旁观者伦理与仇恨虚假信息",
+  "description": "关注社交媒体上的旁观者道德期待、被动愤怒及针对移民群体的虚假信息影响。",
+  "why_hot": "近30天日均速度较前期下降71%，覆盖10本期刊，热度明显走低。",
+  "hot_score": 36,
+  "growth": -0.706,
+  "growth_rate": -0.706,
+  "recent_rate": 0.0667,
+  "baseline_rate": 0.2267,
+  "recent_count": 2,
+  "baseline_count": 34,
+  "journal_count": 10,
   "lineage_status": "continued",
-  "status": "hot",
+  "status": "emerging",
   "keywords": [
-    "digital participation",
-    "fandom",
-    "cultural archive",
     "digital bystanders",
-    "online outrage"
+    "moral expectations",
+    "false information",
+    "immigrant perceptions",
+    "outrage"
   ],
   "papers": [
-    {
-      "id": 2265,
-      "title": "YouTube como archivo cultural digital participativo: evolución del canal Onda Cádiz Carnaval (2014–2024)",
-      "journal": "Revista ICONO14",
-      "published_date": "2026-11-18",
-      "summary": "论文将西班牙Onda Cádiz狂欢节YouTube频道视为参与式数字文化遗产档案，纵向分析2014—2024年3706个视频的发布量、观看量与互动率，并用LDA对52,593条评论做主题建模，发现互动率稳健上升、七个稳定话语维度及跨国地域认同。"
-    },
-    {
-      "id": 2257,
-      "title": "Engagement digital y participación del fandom de Critical Role en YouTube",
-      "journal": "Revista ICONO14",
-      "published_date": "2026-11-16",
-      "summary": "分析Critical Role粉丝在YouTube六集共1864条评论的参与形式、讨论主题与情感倾向，发现观点类评论最多，但信息性评论引发最高互动并塑造争议话题，揭示数字粉丝行为与跨媒体内容接受中的社区能动性。"
-    },
     {
       "id": 2252,
       "title": "Digital bystanders to genocide: Moral expectations, social media, and passive outrage online",
@@ -43,11 +29,11 @@
       "summary": "论文以维吾尔种族灭绝为例，采集Twitter数据并用数字文本分析构建数字旁观者行为矩阵，讨论技术道德变迁与旁观行为的媒介化。"
     },
     {
-      "id": 2214,
-      "title": "Synthetic humanitarianism and algorithmic witnessing: generative AI and the politics of humanitarian representation",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-10-28",
-      "summary": "文章提出“合成人道主义”与“算法见证”概念，分析2022至2025年间13个生成式AI图像用于人道传播的案例，批判其延续殖民与提取逻辑并削弱受影响社群的表征参与。"
+      "id": 2244,
+      "title": "Foreign Faces in the False: Immigrant-Targeting False Posts on Social Media and Their Impact on Immigrant Perceptions",
+      "journal": "Communication Research",
+      "published_date": "2026-11-10",
+      "summary": "研究美国社交媒体上针对移民的虚假帖子：分析PolitiFact数据的内容特征，并通过实验检验媒体框架与事实核查标签对移民感知的影响。"
     },
     {
       "id": 2198,
@@ -57,18 +43,18 @@
       "summary": "研究基于Parler 2018—2021年1.1亿条消息，检验社会认可理论，发现点赞等认可信号对仇恨言论与毒性程度存在即时负向、长期正向的差异化预测效应。"
     },
     {
+      "id": 2187,
+      "title": "Enhancing Democratic Listening in Online Discussions: The Role of Reaction Buttons, Discussion Moderation, and Large Language Models",
+      "journal": "Political Communication",
+      "published_date": "2026-10-23",
+      "summary": "论文开发带倾听导向反应按钮及人类/GPT-4审核的在线讨论平台，对740名被试开展40组实验，分析4355条评论，发现按钮需结合AI审核才能提升民主倾听水平。"
+    },
+    {
       "id": 2179,
       "title": "Black technofeminism as critique of biological essentialism in AI anthropomorphization",
       "journal": "Information Communication & Society",
       "published_date": "2026-10-22",
       "summary": "文章以Black technofeminism批判AI拟人化中的种族化与性别化去人性化，质性审计YouTube搜索结果及Gemini、ChatGPT生成图像，揭示AI视觉文化默认白人化并扭曲黑人女性形象。"
-    },
-    {
-      "id": 2184,
-      "title": "Digital communication of Spanish art museums on Instagram",
-      "journal": "Revista ICONO14",
-      "published_date": "2026-10-22",
-      "summary": "分析12家西班牙艺术博物馆在Instagram上的3646条帖子，考察文本、视听呈现与参与度的关系，发现视频/轮播图参与度更高且机构传播以遗产为中心。"
     },
     {
       "id": 2122,
@@ -78,11 +64,11 @@
       "summary": "基于r/ChangeMyView约6万帖子，用LIWC、主成分分析和多层逻辑回归，检验认知推理、情感表达与真实沟通风格对说服成功的影响。"
     },
     {
-      "id": 2108,
-      "title": "Skewed toward uniformity? Investigating algorithmic stereotyping and amplification in AI-generated images",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-10-01",
-      "summary": "该研究以Draw-a-Scientist框架审计DALL·E 3生成的科学家图像，对比Google Images，通过16项刻板印象指标与潜类别分析识别六类刻板呈现模式，发现DALL·E强化了刻板印象并造成'认知窄化'，讨论算法可见性及缓解策略。"
+      "id": 2128,
+      "title": "From feeds to fury: how social media news use fuels radicalism and contentious politics",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-10-08",
+      "summary": "基于美国成年人配额在线样本（N=760）调查，检验社交媒体政治新闻接触如何经由左右翼激进主义与系统性受害者感知，影响争议性政治参与及政治暴力支持。"
     },
     {
       "id": 2153,
@@ -90,20 +76,6 @@
       "journal": "Social Media + Society",
       "published_date": "2026-10-01",
       "summary": "研究以批判种族技术理论为框架，用民族志内容分析考察社交媒体上种族创伤性内容（黑人死亡、数字骚扰、深伪、战争内容）对黑人青少年心理的影响，指出算法放大此类内容并造成替代性创伤，同时平台也是行动主义与互助空间。"
-    },
-    {
-      "id": 2154,
-      "title": "Webs of Ainu Mosir: Indigenous Creative Networks on YouTube",
-      "journal": "Social Media + Society",
-      "published_date": "2026-10-01",
-      "summary": "研究利用YouTube API采集428个阿伊努相关视频，分类合作者并量化网络关系，分析个人、社群等合作模式及中心性，探讨原住民在虚拟Mosir中的多媒体生产与社交网络协作。"
-    },
-    {
-      "id": 2251,
-      "title": "Fandom Rupture in the Movement Society: Reactive Collective Participation Through Affective Practices",
-      "journal": "Social Media + Society",
-      "published_date": "2026-10-01",
-      "summary": "论文以2023年蔡徐坤事件为例，结合13人深度访谈与13.9万微博帖子和20.5万评论的计算分析，提出“反应性集体参与”概念，识别定位、叙事、调适与校准四类情感实践。"
     },
     {
       "id": 2307,
@@ -141,11 +113,32 @@
       "summary": "论文考察公众对人工智能偏见的感知及其与性别包容性态度的关系，提出性别分化（gendered divergence）的分析视角，探讨不同性别群体在AI偏见认知上的差异及其传播意涵。"
     },
     {
+      "id": 2066,
+      "title": "Identidad de género y deporte: debate en X sobre la participación de Imane Khelif en los Juegos Olímpicos de París 2024",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-09-21",
+      "summary": "研究采集2024巴黎奥运会期间X平台35676条帖子，用Tweet Binder与NLP情感分析考察伊曼·哈利夫参赛引发的性别认同与公平性争论，发现正负帖量接近但负面内容曝光量翻倍，公众人物放大争议，虚假信息助推简化叙事。"
+    },
+    {
       "id": 2034,
       "title": "Platformed partner markets: online dating and gendered assortative mating in Europe",
       "journal": "Information Communication & Society",
       "published_date": "2026-09-14",
       "summary": "论文考察欧洲在线约会平台中的性别化同质择偶现象，探讨平台化婚恋市场如何与性别化的匹配模式相互作用，但缺少摘要，具体数据与方法不明。"
+    },
+    {
+      "id": 2004,
+      "title": "How Platform Affordances Shape Expression Effects: Comment Length and Audience in Political News Engagement",
+      "journal": "Journal of Broadcasting & Electronic Media",
+      "published_date": "2026-09-07",
+      "summary": "实验(N=775)探究新闻平台评论长度与受众类型对表达效应的影响，发现评论条件交互作用，并通过计算语言学分析揭示词汇使用差异。"
+    },
+    {
+      "id": 1977,
+      "title": "Less Effort to Believe and More Effort to Disbelieve: Examining the Interplay between News-Finds-Me and Affective Polarization in Political Fake News Susceptibility in the United States",
+      "journal": "Communication Research",
+      "published_date": "2026-08-26",
+      "summary": "通过调查719名美国成年人，结合反应时数据，研究News-Finds-Me与情感极化对政治假新闻易感性的交互影响，发现处理精力差异。"
     },
     {
       "id": 1968,
@@ -160,6 +153,13 @@
       "journal": "Journal of Language and Social Psychology",
       "published_date": "2026-08-18",
       "summary": "实验研究社交媒体暴露于身份标签如何激活温暖和能力刻板印象及情绪反应，基于刻板印象内容模型。"
+    },
+    {
+      "id": 1969,
+      "title": "Political emotionalization in large text corpora: detecting affective cues with MORESPulse and its scientific uses",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-08-18",
+      "summary": "论文介绍MORESPulse模型，基于XLM-RoBERTa检测七种语言政治文本的五种情绪，并分析匈牙利议会1998-2022年超五百万句语料，发现情绪化语言自2010年持续上升，与政党角色和政策议题相关。"
     },
     {
       "id": 1954,
@@ -183,6 +183,13 @@
       "summary": "通过对24位大学教授的访谈，探讨学者作为数字仇恨目标对施害者和旁观者的感知，强调权力失衡与战略挑衅，发现旁观者干预不足，需集体应对。"
     },
     {
+      "id": 1936,
+      "title": "Policing the Political Boundary: How the r/BarstoolSports Audience Confronts Politicization",
+      "journal": "Political Communication",
+      "published_date": "2026-08-12",
+      "summary": "通过批判性话语分析2019-2025年Barstool Sports子版块16个帖子，提出\"反政治空间\"概念，探讨粉丝如何区分流行文化与制度政治，对抗政治化。"
+    },
+    {
       "id": 1945,
       "title": "From Ally – Enemy Conflict to Emotional Communion: Exploring an Attitudinal Ambivalence Toward Emotional Artificial Intelligence",
       "journal": "Journal of Broadcasting & Electronic Media",
@@ -190,11 +197,39 @@
       "summary": "基于911名中国用户调查，探究感知情感能力通过自我披露影响对对话AI的态度矛盾，并提出情感共融效应。"
     },
     {
-      "id": 250,
-      "title": "Integrating corrective action theory into the social identity model of collective action to explain U.S. Latinos/as’ social media political expression",
+      "id": 242,
+      "title": "Search engines in polarized media environment: auditing political information curation on Google and Bing prior to 2024 US elections",
       "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-28",
+      "summary": "该研究在2024年美国大选前审计Google和Bing的搜索结果，分析查询主题、用户位置和时间对政治信息偏向的影响，发现两大引擎优先呈现左倾媒体，且不同主题下意识形态偏向程度不同。"
+    },
+    {
+      "id": 205,
+      "title": "Common Identities and Political Talk: Evaluating Cross-Cutting Political Discussions in Sports Communities on Reddit",
+      "journal": "Political Communication",
+      "published_date": "2026-07-23",
+      "summary": "通过计算分析比较Reddit政治与体育社区中跨党派政治讨论的数量、语气和内容，发现体育社区更促进跨党派讨论，但毒性水平无显著差异。"
+    },
+    {
+      "id": 206,
+      "title": "Affective Publics in the YouTube Live Chat: Multimodal Emotional Contagion During the 2024 U.S. Presidential Debate",
+      "journal": "Political Communication",
+      "published_date": "2026-07-22",
+      "summary": "研究2024年美国总统辩论期间YouTube直播聊天中的多模态情绪传染，结合面部、语音、文本情绪识别与时间序列分析（N=53,095），发现候选人情绪影响观众，且效果因参与度和政治立场而异。"
+    },
+    {
+      "id": 211,
+      "title": "Does the Method Affect the Outcome? How Measures of Partisan Slant of Media Outlets and Affective Polarization Drive Results About Polarization in the United States",
+      "journal": "Political Communication",
       "published_date": "2026-07-05",
-      "summary": "研究整合SIMCA与纠正行动理论，基于995名美国拉丁裔调查数据，考察集体效能、群体认同和社交媒体新闻接触对集体表达的影响。"
+      "summary": "基于2020年美国大选调查数据，系统检验测量党派媒体倾向和极化的不同方法如何影响研究结果，通过504种操作化方式的规范曲线分析发现方法选择显著影响关系强度。"
+    },
+    {
+      "id": 287,
+      "title": "Divisive or Bridging? Personal Stories in Cross-Cutting Political Discussions on Reddit",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "通过分析2015-2021年Reddit上约40万次政治互动，发现跨立场讨论中带个人故事的评论获得更多正面评价和回复，但未能减少毒性回复，且用户较少分享个人故事，影响有限。"
     },
     {
       "id": 1908,
@@ -223,6 +258,20 @@
       "journal": "Social Media + Society",
       "published_date": "2026-07-01",
       "summary": "研究以焦点小组探讨用户自身认为哪些内容需要被审核，发现用户除关注极化议题与不文明言论外，更在意发布者动机与受害者脆弱性，主张平台在设计自动化审核系统时应纳入用户视角，采取更具针对性的措施并配套问责与保护机制。"
+    },
+    {
+      "id": 29,
+      "title": "Partisanship in Context: The (A)symmetric Influence of Local Newspaper Availability and Selective Exposure on Political Misperceptions in the U.S.",
+      "journal": "Communication Research",
+      "published_date": "2026-06-29",
+      "summary": "利用准实验设计，比较有无本地报纸的县域居民，发现缺乏本地报纸减少主流媒体使用，加剧自由派选择性接触，并影响两党虚假信息信念。"
+    },
+    {
+      "id": 18,
+      "title": "How Mass and Social Media (De) polarize America: Exposure to News Media, Expression on Social Media, and Affective Polarization",
+      "journal": "Communication and the Public",
+      "published_date": "2026-06-12",
+      "summary": "基于2020年美国大选两波面板调查，检验大众媒体、社交媒体和人际讨论对情感极化的影响，发现同质新闻加剧极化，跨域新闻缓解极化。"
     }
   ],
   "paper_edges": []

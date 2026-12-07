@@ -1,39 +1,46 @@
 {
   "topic_id": "topic_15d0f24a",
-  "label": "生成式人工智能与事实核查",
-  "description": "考察生成式人工智能在选举与核查实践中的实际作用，及其对来源可信度、专业权威与民主韧性的影响。",
-  "why_hot": "近30天日均发表速度较前期下降约26%，但相对降幅较小，议题仍保持较高关注度。",
-  "hot_score": 62,
-  "growth": -0.259,
-  "growth_rate": -0.259,
-  "recent_rate": 0.1333,
-  "baseline_rate": 0.18,
-  "recent_count": 4,
-  "baseline_count": 27,
-  "journal_count": 8,
+  "label": "生成式AI与新闻可信度治理",
+  "description": "关注生成式AI在新闻推荐、事实核查与健康信息纠错中的可信度建构及治理路径。",
+  "why_hot": "近30天日均发表速度较前期上升47%，议题扩散至9本期刊，热度升温。",
+  "hot_score": 82,
+  "growth": 0.471,
+  "growth_rate": 0.471,
+  "recent_rate": 0.1667,
+  "baseline_rate": 0.1133,
+  "recent_count": 5,
+  "baseline_count": 17,
+  "journal_count": 9,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
     "generative AI",
+    "news credibility",
     "fact-checking",
-    "source credibility",
-    "disinformation",
+    "algorithmic recommendation",
     "AI governance"
   ],
   "papers": [
+    {
+      "id": 2321,
+      "title": "Navigating trust in algorithmically recommended news: the mediating effects of perceived news source recognition and perceived news problem severity",
+      "journal": "Asian Journal of Communication",
+      "published_date": "2026-12-05",
+      "summary": "基于韩国2023年媒体用户调查，用结构方程模型分析算法推荐新闻消费与新闻信任的关系，检验新闻来源识别和新闻问题严重性的中介作用。"
+    },
+    {
+      "id": 2300,
+      "title": "AI can correct but cannot generate trust: epistemic authority and emotionalized communication in TikTok health misinformation corrections",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-12-01",
+      "summary": "通过预注册实验比较AI与人类传播者制作的TikTok健康辟谣视频效果，发现二者均能降低错误信念，但AI可信度与分享意愿较低。"
+    },
     {
       "id": 2261,
       "title": "The Hype Versus the Reality of Generative AI in Elections: The Case of the 2024 Indian Elections",
       "journal": "The International Journal of Press/Politics",
       "published_date": "2026-11-20",
       "summary": "研究采集印度6000余个WhatsApp群组超550万条消息，检测生成式AI内容占比并分类，发现AI主要用于礼仪性图像生产而非深度伪造欺骗，挑战AI威胁选举的炒作。"
-    },
-    {
-      "id": 2263,
-      "title": "Disenchanting the Epistemic Authority and Inevitability of AI: An Analysis of Factcheckers’ Perspectives and Professional Guidelines",
-      "journal": "The International Journal of Press/Politics",
-      "published_date": "2026-11-18",
-      "summary": "通过对欧洲和拉美50位事实核查者的访谈及18份AI指南的主题分析，发现从业者对AI持工具性乐观与认知祛魅并存的態度：利用AI提升监测与数据处理效率，但拒绝将判定真相的权威让渡给自主系统，并以人类在环要求划界。"
     },
     {
       "id": 2258,
@@ -50,25 +57,11 @@
       "summary": "研究以2019–2025年211篇文献构建语料，做文献计量图谱，识别AI、虚假信息、深度伪造、平台与信任的交叉，并结合台湾证据综合，提出民主韧性的瓶颈框架，强调验证、问责与学习接口的衔接。"
     },
     {
-      "id": 2199,
-      "title": "Enhancing Online Deliberation Through AI-Driven Counter-Attitudinal Interventions: Direct and Indirect Effects on Users’ Perceptions and Behavior",
-      "journal": "Journal of Language and Social Psychology",
-      "published_date": "2026-10-26",
-      "summary": "通过10天模拟公民议会三波实验，检验AI反态度评论推荐是否提升观点平等感知、审议体验并减少不文明表达，发现其对主观审议体验有间接效应，但对不文明行为作用有限。"
-    },
-    {
-      "id": 2190,
-      "title": "Recognition without obligation: AI, asset position, and the limits of structural explanations",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-10-22",
-      "summary": "通过调查实验比较人类与AI来源的结构性解释如何影响因果归因、公共责任与政策支持，并考察受访者资产状况的调节作用；发现来源差异在责任与政策支持上依资产位置而异，财政含义明确的政策差异最大。"
-    },
-    {
-      "id": 2164,
-      "title": "Real versus AI-generated war videos: comparative effects on viewer attitudes, emotional arousal, and behavioral intentions",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-10-14",
-      "summary": "研究通过随机实验比较真实与AI生成战争视频对社交媒体用户感知真实性、信任、情绪唤醒、态度及行为意向的影响。"
+      "id": 2159,
+      "title": "Two Paths of Conversation: How Stories and Statistics are Associated With Community Engagement in Online Debate Surrounding Vaccine Science Skeptical Content",
+      "journal": "Communication Research",
+      "published_date": "2026-10-17",
+      "summary": "该研究基于Reddit r/DebateVaccines大规模数据，结合LLM辅助观察分析，考察叙事与统计证据如何关联疫苗科学怀疑内容的社区参与和对话演化。"
     },
     {
       "id": 2148,
@@ -78,60 +71,18 @@
       "summary": "研究考察坦桑尼亚2025年大选期间AI事实核查工具与社区可信度实践的互动，基于五地区342份媒体材料、87次访谈与田野观察，发现三类核查断裂：AI翻译改写原意、更正与谣言渠道错位、社区更信任亲身经验与人际讨论，据此解释准确核查为何仍难以影响公众。"
     },
     {
-      "id": 2129,
-      "title": "Seeing Is Believing? Most People Struggle to Detect AI-Generated Images",
+      "id": 2201,
+      "title": "Do Experts Agree About Misinformation? Evidence From Three Annual Surveys",
       "journal": "Social Media + Society",
       "published_date": "2026-10-01",
-      "summary": "通过预注册调查实验，检验人们辨别AI生成图像与真实照片的能力。发现人们平均仅相当于随机猜测，仅25岁以下年轻人、分析型思维者及AI熟练用户表现较好，且图像情境不影响辨别信心。"
+      "summary": "基于三轮国际专家调查（2023–2025，覆盖76国），考察专家对虚假信息规模、传播速度和影响的七项流行主张的认同度，发现共识程度有限，且受学科与地域影响。"
     },
     {
-      "id": 2287,
-      "title": "Correctness Costs Credibility? The Emotional Loop in AI-Powered Fact-Checking",
-      "journal": "Social Media + Society",
-      "published_date": "2026-10-01",
-      "summary": "论文提出LLM事实核查中的“情感回路”，通过审计四个LLM的2.4万条回复及两项用户实验，发现情感提示可提升准确性但负面表达可能降低可信度。"
-    },
-    {
-      "id": 2069,
-      "title": "AI for democratic participation? Citizens’ perceptions of problems in online participation processes and AI-based solutions",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-09-22",
-      "summary": "基于德国全国调查（n=484），考察公民对在线公民参与问题的感知及对AI解决方案的态度，归纳出六类问题与三类AI应用，并发现问题感知越强越不支持AI方案。"
-    },
-    {
-      "id": 1984,
-      "title": "Narratives of Power: AI, Agency and the EU AI Act",
-      "journal": "The International Journal of Press/Politics",
-      "published_date": "2026-08-26",
-      "summary": "通过混合计算与批判话语分析，考察欧盟AI法案文本中权力叙事如何塑造AI能动性，边缘化替代视角。"
-    },
-    {
-      "id": 1983,
-      "title": "When politics shapes technology adoption: a cross-national study of chatbot acceptance",
+      "id": 2062,
+      "title": "Where belief is filtered: how truthfulness and source credibility shape trust, skepticism, and worry in vaccine communication",
       "journal": "Information Communication & Society",
-      "published_date": "2026-08-23",
-      "summary": "基于四国调查，研究政治价值观、国家来源等对聊天机器人接受度的影响，验证TAM/UTAUT模型并发现政治感知作用。"
-    },
-    {
-      "id": 1960,
-      "title": "Hold That Thought: Enhancing the Durability of Fact-Checking Effects Through Low-Cost Accuracy Reminders",
-      "journal": "Political Communication",
-      "published_date": "2026-08-21",
-      "summary": "通过大规模纵向实验（N=7188）检验准确性提醒能否增强事实核查效果的持久性，发现提醒可延长信念纠正至四周。"
-    },
-    {
-      "id": 1931,
-      "title": "The Policy Umwelt: How AI Problem Representations Render Governance Alternatives Unthinkable",
-      "journal": "The International Journal of Press/Politics",
-      "published_date": "2026-08-15",
-      "summary": "通过WPR方法分析三种AI叙事（存在风险、加速主义、批判AI）构建的Policy Umwelt，揭示其限制治理选项的认知框架。"
-    },
-    {
-      "id": 14,
-      "title": "Feeling Informed and Feeling Heard: Recommender Systems Usage and Political Efficacy",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-07-29",
-      "summary": "基于荷兰样本（N=2930），分析推荐系统使用与政治内外部效能的关系，发现频繁使用通过感知信息接触和观点一致影响效能。"
+      "published_date": "2026-09-22",
+      "summary": "通过 2×2 被试间实验（N=210）考察社交媒体癌症疫苗信息的真假、来源可信度与欺骗识别自我效能如何影响信任、怀疑与担忧，发现真信息提升信任、来源可信度放大该效应，而欺骗识别信心反而增强怀疑。"
     },
     {
       "id": 394,
@@ -141,18 +92,18 @@
       "summary": "基于新加坡、中国、美国调查数据，探讨深度伪造担忧、事实核查与感知审查如何影响社交媒体政治参与，发现感知审查是参与退出的关键条件。"
     },
     {
+      "id": 488,
+      "title": "Social media and protest planning: An examination of the 2024 #EndBadGovernance protests in Nigeria",
+      "journal": "Media War & Conflict",
+      "published_date": "2026-07-23",
+      "summary": "基于尼日利亚400份调查数据，检验Instagram、Facebook、WhatsApp和X在2024年#EndBadGovernance抗议规划中的作用，发现前三者增加首日参与概率，X则降低，强调平台使用因国家而异。"
+    },
+    {
       "id": 208,
       "title": "Political Fact-Checking Efforts are Constrained by Deficiencies in Coverage, Speed, and Reach",
       "journal": "Political Communication",
       "published_date": "2026-07-19",
       "summary": "研究评估2022年美国中期选举期间政治事实核查的局限性，发现其覆盖不足、发布滞后、在党派社群中传播受限，并反驳党派偏见假设。"
-    },
-    {
-      "id": 65,
-      "title": "Socioeconomic and digital divides in public support for AI-driven welfare decisions: cross-national evidence from 21 countries",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-07-14",
-      "summary": "通过21国跨国调查，考察经济困难与AI态度对AI福利决策支持度的影响，并分析国家层面数字鸿沟的调节作用。"
     },
     {
       "id": 398,
@@ -162,11 +113,11 @@
       "summary": "通过2x4被试间实验，考察不同解释策略（开发者、程序、组合、无）对AI生成新闻可信度的影响，发现程序性和组合解释提升可信度，且机器启发式起中介作用。"
     },
     {
-      "id": 613,
-      "title": "Exploring the forces driving ChatGPT diffusion on X: An integrated theoretical perspective",
-      "journal": "Global Media and Communication",
-      "published_date": "2026-07-02",
-      "summary": "该研究基于媒体效果与创新扩散理论，分析X平台上推动ChatGPT扩散的关键因素，发现感知有用性讨论多于政府监管，正面和中性情绪主导。"
+      "id": 281,
+      "title": "Conspiracies and Algorithms: How Reddit’s Conspiracy Community Perceives Algorithm-Driven Social Automation",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "研究通过分析Reddit上10,087个帖子，探讨阴谋社区如何感知和批判算法驱动的社会自动化，发现阴谋思维与对算法隐蔽动机的感知相关，强调算法治理需考虑社会文化背景。"
     },
     {
       "id": 286,
@@ -176,11 +127,18 @@
       "summary": "通过肯尼亚7000人调查实验，考察社交评论对政治深度伪造效果的影响，发现质疑评论可部分恢复政治家支持，且党派偏见影响判断，强调集体意义建构的作用。"
     },
     {
-      "id": 402,
-      "title": "Epistemic Dislocation in AI Journalism: Fragmented Authority and the Reconfiguration of Knowledge Production",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-06-28",
-      "summary": "基于75个深度访谈，提出AI在新闻业中引发“认识论错位”，使知识生产的权威碎片化，并分析三种动态机制。"
+      "id": 1907,
+      "title": "Unpacking the Relationship Between Algorithmic Literacy and Misinformation: A Multidimensional Approach Using Two Sequential Studies",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "基于智利两项概率调查，分析算法素养的认知与行为维度对错误信息接触、分享和知识的影响，发现认知维度关联更强。"
+    },
+    {
+      "id": 2103,
+      "title": "Scrolling for the Truth: Source Factors, Persuasion, and a Test of Misinformation Interventions on TikTok",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "论文通过两项实验考察TikTok用户对猴痘相关信息视频的感知，测试信源类型（记者vs网红）与信息真伪的影响，并评估横幅标签、贴片视频、点击警告三种虚假信息干预的效果及心理逆反的中介作用。"
     },
     {
       "id": 403,
@@ -190,32 +148,11 @@
       "summary": "通过2x3在线实验(N=682)考察AI事实核查中，假新闻党派一致性与引用来源一致性如何共同影响信念纠正和感知，发现同向配置（用内群体来源辟谣内群体假新闻）效果最佳，强调来源引用和期望机制的作用。"
     },
     {
-      "id": 73,
-      "title": "Weapon, wonder or both? Political framings of AI in global north and south media",
+      "id": 78,
+      "title": "The consequences of alternative media and disinformation-prone alternative media consumption on political beliefs over the course of the COVID-19 pandemic",
       "journal": "Information Communication & Society",
-      "published_date": "2026-06-26",
-      "summary": "分析2010-2024年全球南北12家报纸6829篇AI报道，结合主题建模与情感分析，揭示政治化阶段及南北情绪差异，强调地缘政治对AI叙事的影响。"
-    },
-    {
-      "id": 254,
-      "title": "Trust in ChatGPT for political information consumption: the roles of use, perceived threat, and political ideology",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-06-26",
-      "summary": "探讨ChatGPT使用频率、对大语言模型的威胁感知及政治意识形态如何影响用户对ChatGPT用于政治信息消费的信任，发现使用与信任正相关，威胁感知负相关，且存在交互效应。"
-    },
-    {
-      "id": 405,
-      "title": "AI as “Artificial Immigrants”? A Content Analysis of the U.S. News Media Framing of AI Threats",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-06-26",
-      "summary": "分析美国四家媒体1005篇报道，探讨AI被视为“人工移民”的威胁框架，发现现实威胁强调多于象征威胁，技术报道偏向现实框架。"
-    },
-    {
-      "id": 407,
-      "title": "Beyond the Black Box: Human-AI Collaboration and Algorithmic Accountability in Arabic-Language Fact-Checking",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-06-26",
-      "summary": "通过访谈和案例比较，研究AI在阿拉伯语事实核查中的整合，发现人机协同模式，强调程序透明和人类主导。"
+      "published_date": "2026-06-22",
+      "summary": "基于捷克2019-2024面板调查，区分另类媒体（AM）与易散布虚假信息的另类媒体（DPAM），发现DPAM消费增加政治犬儒主义和内在效能，AM则降低犬儒主义，挑战对另类媒体一概负面的假设。"
     },
     {
       "id": 79,
@@ -225,18 +162,18 @@
       "summary": "通过审计ChatGPT-4o mini在2024年美国大选前的输出，发现其存在不准确、遗漏和胡扯等问题，提出从 curative governance 到 generative governance 的转变，揭示生成式AI对民主信息环境的潜在危害。"
     },
     {
-      "id": 81,
-      "title": "Italians’ attitudes towards AI: how technology issues travel across social conversation",
+      "id": 84,
+      "title": "Fixing election interference, safeguarding election integrity? Developments and dynamics of election-related policies on social media platforms",
       "journal": "Information Communication & Society",
-      "published_date": "2026-06-17",
-      "summary": "基于2023-2024年意大利全国调查，分析公众对AI的信息获取、工具使用及态度差异，发现知识鸿沟和情境依赖，呈现批判性矛盾心态，强调多元公众参与治理。"
+      "published_date": "2026-06-14",
+      "summary": "论文比较分析YouTube、Facebook等平台的选举相关政策及其演变，划分三个阶段，并探讨平台责任话语变化及美国选举影响。"
     },
     {
-      "id": 411,
-      "title": "Fact-Checking as News Framing in the Age of AI: Challenges, Cues, Coverage, and Culture",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-06-08",
-      "summary": "文章探讨AI时代事实核查作为新闻框架的实践，提出挑战、线索、覆盖和文化四原则，属理论性研究。"
+      "id": 34,
+      "title": "Two Forms of Media Distrust: Cynicism, Skepticism, and Online News Exposure",
+      "journal": "Communication Research",
+      "published_date": "2026-06-10",
+      "summary": "研究区分犬儒主义与怀疑主义两种媒体不信任，结合调查与739名德国选民网页追踪数据，发现二者在人格、政治取向及实际新闻消费上存在差异。"
     }
   ],
   "paper_edges": []
