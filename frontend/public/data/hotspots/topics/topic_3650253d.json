@@ -1,24 +1,24 @@
 {
   "topic_id": "topic_3650253d",
-  "label": "视频平台粉丝参与与文化档案",
-  "description": "研究视频平台上粉丝社群的数字参与实践及参与式文化档案的建构与演化。",
-  "why_hot": "近30天日均速度较前期上升67%，覆盖5本期刊，研究活动升温。",
-  "hot_score": 74,
-  "growth": 0.667,
-  "growth_rate": 0.667,
+  "label": "粉丝参与与数字文化档案实践",
+  "description": "研究视频平台上粉丝社群的参与式文化与参与式数字档案的建构及演化。",
+  "why_hot": "近30天日均发表速度约为前期的1.5倍，关注度上升。",
+  "hot_score": 65,
+  "growth": 0.5,
+  "growth_rate": 0.5,
   "recent_rate": 0.1,
-  "baseline_rate": 0.06,
+  "baseline_rate": 0.0667,
   "recent_count": 3,
-  "baseline_count": 9,
+  "baseline_count": 10,
   "journal_count": 5,
-  "lineage_status": "new",
+  "lineage_status": "continued",
   "status": "hot",
   "keywords": [
-    "YouTube",
     "fandom",
-    "digital engagement",
     "participatory culture",
-    "cultural archive"
+    "digital archive",
+    "YouTube",
+    "engagement"
   ],
   "papers": [
     {
@@ -85,6 +85,13 @@
       "summary": "论文以拼贴式数字（自我）民族志与多模态批评话语分析，考察 #EcoAnxiety 与 #ClimateAnxiety 标签下 Instagram 帖子如何建构、展演与争夺生态焦虑，归纳出情感自白、心理教育幻灯片与讥讽式环境帖三种视觉解释语库及其对应的主体位置。"
     },
     {
+      "id": 2065,
+      "title": "When Movement Widens the Gap: The Contingent Effect of the Chinese #MeToo Movement on Feminist Attitudes",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-09-21",
+      "summary": "论文基于中国综合社会调查2010—2023年全国代表性数据，检验中国#MeToo运动对公众女性主义态度的影响，发现亲女性主义态度总体上升但沿性别身份与数字鸿沟呈现不均衡分化，提出社会技术权变框架解释运动的文化后果。"
+    },
+    {
       "id": 1963,
       "title": "Reclaiming Place Through Symbolic Geographies: Visual Resistance on Palestinian Instagram",
       "journal": "Political Communication",
@@ -92,11 +99,11 @@
       "summary": "分析2023-2024年巴勒斯坦Instagram用户的9126条帖子，识别三种视觉主题，并与国际新闻标题比较，展示用户生成内容如何抵抗主流叙事和算法压制。"
     },
     {
-      "id": 250,
-      "title": "Integrating corrective action theory into the social identity model of collective action to explain U.S. Latinos/as’ social media political expression",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-07-05",
-      "summary": "研究整合SIMCA与纠正行动理论，基于995名美国拉丁裔调查数据，考察集体效能、群体认同和社交媒体新闻接触对集体表达的影响。"
+      "id": 68,
+      "title": "Linking names with frames: the interplay of moral entities and moral frames in Chinese online gender debates",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-07-07",
+      "summary": "该研究通过词嵌入分析中国三起性别暴力事件评论，考察道德实体扩展与道德框架采用的关系，发现性别特定术语更贴近道德基础，而中性术语侧重程序性评价，揭示道德边界建构机制。"
     },
     {
       "id": 2087,

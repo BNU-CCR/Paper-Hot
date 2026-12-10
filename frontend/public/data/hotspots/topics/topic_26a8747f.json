@@ -1,0 +1,264 @@
+{
+  "topic_id": "topic_26a8747f",
+  "label": "平台话语中的情感极化与数字民粹",
+  "description": "关注社交媒体平台的可供性如何塑造群体情感极化、模因式抵抗与数字民粹表达。",
+  "why_hot": "近30天日均发表速度较前期下降约52%，研究热度有所回落。",
+  "hot_score": 38,
+  "growth": -0.516,
+  "growth_rate": -0.516,
+  "recent_rate": 0.1,
+  "baseline_rate": 0.2067,
+  "recent_count": 3,
+  "baseline_count": 31,
+  "journal_count": 10,
+  "lineage_status": "continued",
+  "status": "hot",
+  "keywords": [
+    "affective polarization",
+    "digital populism",
+    "platform affordances",
+    "memes",
+    "group identity"
+  ],
+  "papers": [
+    {
+      "id": 2339,
+      "title": "Stereotypes of Americans and American Society on Chinese Social Media: A Content Analysis of RedNote Users’ Posts",
+      "journal": "Journal of Language and Social Psychology",
+      "published_date": "2026-12-09",
+      "summary": "对小红书美国TikTok难民帖子下571条评论进行内容分析，考察中国用户对美国人与美国社会的刻板印象类型及表达层次。"
+    },
+    {
+      "id": 2328,
+      "title": "Generating Ding Zhen Memes as Resistance: Digital Populism in China",
+      "journal": "Communication and the Public",
+      "published_date": "2026-12-05",
+      "summary": "研究丁真迷因文化如何表达中国草根数字民粹主义，三角互证1631张迷因图像、40篇知乎帖文及796条回复的自动化语义分析。"
+    },
+    {
+      "id": 2248,
+      "title": "The platform prism: affordance attributions for affective group polarization in China’s public discourse",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-11-13",
+      "summary": "该研究基于可供性理论，对微博与头条两平台用户评论做比较情感分析，论证社会、算法与规制可供性同用户想象可供性交互，将个体负面偏差放大为情感群体极化，提出“可供性棱镜折射效应”，并主张通过技术架构升级与算法透明度治理情绪升级。"
+    },
+    {
+      "id": 2150,
+      "title": "Humor on the street, humor on the screen: protest banners, AI-generated avatars, and the visual politics of dissent after the arrest of Istanbul’s mayor",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-10-13",
+      "summary": "研究伊斯坦布尔市长被捕后国家禁令下的视觉抵抗：分析105幅街头横幅与106个AI生成头像，论证线下横幅与线上头像构成同一“可见性经济”，幽默作为符号工具放大政治意义，讨论AI中介政治图像与混合政体中的视觉抗争。"
+    },
+    {
+      "id": 2145,
+      "title": "(In)congruent synergies? Discursive boundary-spanning between the Italian anti-gender galaxy and anti-trans groups",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-10-12",
+      "summary": "论文研究意大利反性别与反跨性别群体在社交媒体上的话语结盟，采集 2021–2023 年 22 个行动者的 Facebook/Instagram 帖文，用主题模型、计算化框架语义语法与质性框架分析，揭示跨部门话语趋同及其脆弱性与保留的意识形态分歧。"
+    },
+    {
+      "id": 2146,
+      "title": "Hearts for hating Activists: how far-right actors dominate polarized TikTok debates on climate protest",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-10-11",
+      "summary": "研究自动转录1700条德国政客TikTok视频及5.3万条评论，结合大模型框架分类、立场检测与网络分析，比较气候运动、改革派与破坏性抗议讨论的极化程度，发现极右翼政客主导对抗性网络并从极化中获益。"
+    },
+    {
+      "id": 2128,
+      "title": "From feeds to fury: how social media news use fuels radicalism and contentious politics",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-10-08",
+      "summary": "基于美国成年人配额在线样本（N=760）调查，检验社交媒体政治新闻接触如何经由左右翼激进主义与系统性受害者感知，影响争议性政治参与及政治暴力支持。"
+    },
+    {
+      "id": 2116,
+      "title": "Does the TikTok Feed Lean Right? Exposure to Political Content Among Non-Partisan Users in Germany",
+      "journal": "Political Communication",
+      "published_date": "2026-10-05",
+      "summary": "研究在德国三场州选与2025联邦选举前，用118个自动化非党派账号审计TikTok推荐流（26.6万条视频），发现政治内容占5%–7%，且非党派用户更易接触极右翼AfD相关内容，该党账号量与爆款视频也更多。"
+    },
+    {
+      "id": 2111,
+      "title": "When Populism? Consistent and Opportunistic Populist Communication in the 2022 Brazilian Presidential Elections",
+      "journal": "Political Communication",
+      "published_date": "2026-10-01",
+      "summary": "基于2022年巴西大选九名候选人11,885条推文，用微调BERT分类器测量民粹主义话语与政策领域，发现民粹传播因候选人策略和议题而异，提出机会型与一致型民粹主义者类型学。"
+    },
+    {
+      "id": 2166,
+      "title": "Automated Influence: How Social Bots Reshape Discursive Opportunities in Online Activism",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "论文改进话语机会结构框架，用计算机辅助内容分析比较BLM和XR抗议中支持与反对机器人的话语策略。"
+    },
+    {
+      "id": 2276,
+      "title": "Managing Visibility in the Gray Zone: Quasi-Visibility and the Relational Practice of Algorithmic Resistance",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "文章提出“准可见性”概念，基于2093条微博文本分析与“裸童”事件参与观察，探讨用户在灰色地带中通过空间、话语和关系实践管理算法可见性并展开抵抗。"
+    },
+    {
+      "id": 2288,
+      "title": "Digital Migration and Cross-Cultural Adaptation: #CatTax Culture as a Bridge for TikTok Refugees on Rednote",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "研究TikTok被禁后美国用户迁移至小红书，以#CatTax现象分析其跨文化适应策略，发现用户通过分享猫图、混合语言和文化符号融入社区并改变互动礼仪。"
+    },
+    {
+      "id": 2054,
+      "title": "Does Office Type Determine Gendered Campaign Messages?",
+      "journal": "Political Communication",
+      "published_date": "2026-09-18",
+      "summary": "研究考察候选人性别如何影响不同机构与层级下的竞选信息。基于2000-2022年韩国17次全国与地方选举中46,966份官方竞选手册，以关系性语言和女性相关政策词汇测量性别化信息。发现女性候选人更强调关系身份与女性政策议题，且性别差异在立法选举中大于行政选举，并随选举层级下沉而扩大。"
+    },
+    {
+      "id": 2025,
+      "title": "The Language of Democratic Resilience and Decline: A Comparative Study of Politicians’ Communication on Facebook in Sweden and Hungary",
+      "journal": "Political Communication",
+      "published_date": "2026-09-11",
+      "summary": "比较瑞典与匈牙利政客在 Facebook 上的传播语言，探讨民主韧性与衰退的话语特征，属社交媒体政治传播的比较研究。"
+    },
+    {
+      "id": 1991,
+      "title": "Creator-led political satire on TikTok: youth expression in post-election Indonesia",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-09-05",
+      "summary": "通过定性数字话语分析25集TikTok讽刺课堂视频，探讨印尼大选后青年政治表达和平台化政治批判。"
+    },
+    {
+      "id": 1989,
+      "title": "From #StayWoke to “Culture Wars”: How Social Justice Discourse is Separately and Synergistically Politicized on Twitter and YouTube",
+      "journal": "Political Communication",
+      "published_date": "2026-08-31",
+      "summary": "利用Twitter和YouTube 2012-2022数据，分析“woke”话语如何被政治化，比较平台差异及跨平台协调传播。"
+    },
+    {
+      "id": 1952,
+      "title": "Generational warfare online? Social media use and intergroup attitudes in a national survey",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-20",
+      "summary": "利用美国全国调查数据（n=1,221），检验社交媒体使用与代际态度关联，发现总体关联微弱，平台特异性影响有限，讨论极端话语的可见性机制。"
+    },
+    {
+      "id": 1966,
+      "title": "Hierarchical barriers: how media-flow networks reproduce inequality on X",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-08-20",
+      "summary": "研究通过分析X上223家媒体及15613个账户的互动网络，运用ERGM揭示媒体间关系性可见性在国家地位层级间的等级性障碍，探讨平台化数字不平等。"
+    },
+    {
+      "id": 1934,
+      "title": "Affective Legitimacy and Digital Populism: Evidence from Romania’s Annulled Presidential Elections",
+      "journal": "Political Communication",
+      "published_date": "2026-08-13",
+      "summary": "研究罗马尼亚总统选举被取消后公众对宪法法院决策合法性的感知，基于调查数据发现TikTok使用、负面情绪和政治不信任增加非法性认知，并以媒体标题分析为补充。"
+    },
+    {
+      "id": 1935,
+      "title": "Kamala is Brat: TikTok and the Affective Politics of Memes",
+      "journal": "Political Communication",
+      "published_date": "2026-08-12",
+      "summary": "研究TikTok上“Kamala is Brat”迷因的形式、功能与情感共鸣，分析创作者如何重构哈里斯形象，揭示平台迷因文化作为选举中介机制。"
+    },
+    {
+      "id": 1940,
+      "title": "Multi-platform research in the light of technology affordances: networks of the far right in Germany",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-08-10",
+      "summary": "通过网络分析比较德国极右翼在Facebook、Twitter、Instagram、YouTube和Telegram上的网络结构，揭示平台技术可供性对网络模式的影响。"
+    },
+    {
+      "id": 1902,
+      "title": "Anti-Elitism Gets the Views: Populist Communication and Popularity on German Political YouTube",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-08-04",
+      "summary": "研究德国政党YouTube频道，用PopBERT检测反精英与人民中心修辞，分析其对视频观看量的影响，发现反精英主义更易获得高观看量。"
+    },
+    {
+      "id": 1897,
+      "title": "Twitter Conversations: Gendered Issue Publics Among Women",
+      "journal": "Communication Research",
+      "published_date": "2026-08-03",
+      "summary": "利用2020和2022选举期间Twitter数据，分析性别与党派如何影响女性政治议题讨论，发现精英与非精英用户差异。"
+    },
+    {
+      "id": 13,
+      "title": "Social media, social identity, and the construction of perceived gender conflict: evidence from a national survey in South Korea",
+      "journal": "Asian Journal of Communication",
+      "published_date": "2026-07-27",
+      "summary": "基于韩国社会融合调查数据，分析通讯应用、视频平台和SNS使用与感知性别冲突的关系，并考察年龄、教育和政治倾向的调节作用。"
+    },
+    {
+      "id": 56,
+      "title": "The echoes from social media: modeling how filter bubbles and network structure shape echo chamber emergence",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-07-27",
+      "summary": "通过agent-based模型整合社交网络与意见动态，模拟不同同质性和选择性暴露条件下回音室的形成，发现信息暴露显著影响回音室涌现，而算法过滤不一定保证其持续。"
+    },
+    {
+      "id": 204,
+      "title": "Networked Counterpublics and Contentious Publicity: A Cross-Platform Analysis of QAnon on Parler and Twitter",
+      "journal": "Political Communication",
+      "published_date": "2026-07-27",
+      "summary": "基于affordance理论，跨平台分析QAnon在Parler和Twitter上2018-2021年的可见性、关联性和持续性实践，探讨极端网络反公众的身份建构与公共竞争动态。"
+    },
+    {
+      "id": 57,
+      "title": "Everyday feminist tagging as techno-rhetorical strategy: interference and curation through Instagram hashtags in #Kvinnostrejk",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-07-22",
+      "summary": "研究瑞典女性主义倡议#Kvinnostreik的日常标签实践，提出技术修辞策略概念，分析标签如何影响可见性并串联叙事，属数字文化研究。"
+    },
+    {
+      "id": 395,
+      "title": "Tactics of the Weak: Digital Resistance and Identity Reconstruction of TikTok Refugees on RedNote",
+      "journal": "Journal of Broadcasting & Electronic Media",
+      "published_date": "2026-07-19",
+      "summary": "研究美国TikTok用户迁移至RedNote后的数字抵抗策略，基于de Certeau理论分析426个视频，总结情感动员、狂欢表演和基础设施抵抗三种战术。"
+    },
+    {
+      "id": 248,
+      "title": "“TikTok refugees”: motivations and political correlates of international platform migration",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-13",
+      "summary": "探讨国际用户从TikTok迁移至其他平台的动机及其政治相关因素，属于社交媒体平台与政治传播交叉研究。"
+    },
+    {
+      "id": 284,
+      "title": "When Herstory Goes Viral: Popular Resistance in the State-Platform Nexus in China",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "论文基于对抖音的数字化田野调查，提出“流行抵抗”概念，分析女性主义内容在平台与国家的双重结构下如何获得可见性并受制于算法与政治商业逻辑。"
+    },
+    {
+      "id": 1941,
+      "title": "From Fringe to Power in the TikTok Age: Libertarian Ideology and Transgressive Performances in Milei’s ‘Populism Without the People’",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "通过分析米莱在TikTok的传播，结合文本、视觉和表演维度，发现其民粹主义缺少“人民”元素，且越轨表演带来更高互动。"
+    },
+    {
+      "id": 1943,
+      "title": "Make Campaigns Dance Again: The Trumpdance and the Memeaesthetic Logic of TikTok",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "研究特朗普YMCA舞蹈在TikTok上的传播，基于API采集6799个视频，分析参与模式与算法可见性，提出迷因美学逻辑。"
+    },
+    {
+      "id": 1994,
+      "title": "“Fairness Labels” in Feeds: Process Disclosures, Provenance, and User Choice Among Short‑Video Creators in Mainland China",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "通过移动在线实验，研究面向中国短视频创作者的公平性披露对感知程序正义、分配公平及合法性的影响。"
+    },
+    {
+      "id": 85,
+      "title": "Latent communicative figurations: mapping quasi-visible strategic relational structures on Facebook",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-06-13",
+      "summary": "本文提出潜在传播构型概念，利用Facebook可再生能源相关品牌帖子构建双模网络，揭示战略伙伴与页面间的隐性关系，并探讨平台逻辑对新闻媒体角色的影响。"
+    }
+  ],
+  "paper_edges": []
+}

@@ -5,15 +5,15 @@ Paper HOT 是一个面向计算传播研究的论文情报站。项目目标是�
 <!-- paper-hot:auto-preview:start -->
 ## 本期精选（自动更新）
 
-> 更新于 2026-12-08 00:42 GMT+8，展示最新 5 篇精选论文。
+> 更新于 2026-12-11 04:34 GMT+8，展示最新 5 篇精选论文。
 
 | 日期 | 论文 | 期刊 | 推荐摘要 |
 | --- | --- | --- | --- |
+| 2026-12-08 | [(Re)Assessing Bias in Group Access to the News Media: From Appearances to Voice](<https://doi.org/10.1177/19401612261511091>) | The International Journal of Press/Politics | 论文从200万篇澳大利亚新闻中程序化提取近1600个利益集团的提及与直接发言，比较“出现”与“发声”两类媒体访问，发现发声层面偏差更明显，揭示资源型经济行为体的双重优势。 |
 | 2026-12-05 | [Generating Ding Zhen Memes as Resistance: Digital Populism in China](<https://doi.org/10.1177/20570473261506390>) | Communication and the Public | 研究丁真迷因文化如何表达中国草根数字民粹主义，三角互证1631张迷因图像、40篇知乎帖文及796条回复的自动化语义分析。 |
 | 2026-12-04 | [Emotive markers and emotive implicatures in Russian online media discourse: Balancing joy, fear and anger in war narratives](<https://doi.org/10.1177/17506352261506843>) | Media War & Conflict | 结合AI辅助情绪识别与专家话语分析，考察俄罗斯网络媒体（Telegram）中关于俄乌战争的情感标记与情感隐含义，比较亲/反克里姆林宫话语如何通过喜、惧、怒等情绪调适公众舆论。 |
 | 2026-12-03 | [Conspiracy Convergence? Tracing Characteristics and Dynamics of Conspiracy-Related Reporting in US Far-Right Hyperpartisan and Legacy Media](<https://doi.org/10.1177/19401612261505959>) | The International Journal of Press/Politics | 比较 2011–2021 年美国极右翼党派媒体与传统媒体对“大替代”“新世界秩序”阴谋论的报道，用计算主题建模与 LLM 分类器揭示议题显著性、主题语境与呈现方式的趋同与差异。 |
 | 2026-12-02 | [Automated detection and labelling of news waves (AutoWave): demonstration and validation for news coverage about crises between 1785 and 2020](<https://doi.org/10.1080/19312458.2026.2763136>) | Communication Methods and Measures | 该研究提出 AutoWave 文本预处理与挖掘流程，通过主题模型、时间序列峰值检测和特征词标注，自动识别新闻浪潮及关键事件，并用《泰晤士报》1785—2020 年危机报道进行验证，误报率与漏报率均较低、表面效度较高。 |
-| 2026-12-01 | [AI can correct but cannot generate trust: epistemic authority and emotionalized communication in TikTok health misinformation corrections](<https://doi.org/10.1080/1369118x.2026.2768436>) | Information Communication & Society | 通过预注册实验比较AI与人类传播者制作的TikTok健康辟谣视频效果，发现二者均能降低错误信念，但AI可信度与分享意愿较低。 |
 
 <!-- paper-hot:auto-preview:end -->
 
@@ -54,18 +54,18 @@ Paper HOT 是一个面向计算传播研究的论文情报站。项目目标是�
 <!-- paper-hot:auto-stats:start -->
 ### 自动更新状态
 
-> 最近更新：2026-12-08 00:42 GMT+8
+> 最近更新：2026-12-11 04:34 GMT+8
 
 | 指标 | 数量 |
 | --- | ---: |
-| 数据库论文 | 2335 |
-| 当期新增 | 53 |
-| High / Medium / Low | 636 / 736 / 963 |
-| Pending / Screened / Quarantined / Error | 0 / 2333 / 0 / 2 |
-| 已发布精选 | 636 |
-| 期刊全量导出 | 2335 |
+| 数据库论文 | 2346 |
+| 当期新增 | 50 |
+| High / Medium / Low | 637 / 740 / 969 |
+| Pending / Screened / Quarantined / Error | 0 / 2346 / 0 / 0 |
+| 已发布精选 | 637 |
+| 期刊全量导出 | 2346 |
 
-覆盖验证：OpenAlex DOI 2321，Crossref DOI 1048，匹配 990，Crossref 中尚缺 58。
+覆盖验证：OpenAlex DOI 2332，Crossref DOI 1056，匹配 997，Crossref 中尚缺 59。
 
 <!-- paper-hot:auto-stats:end -->
 

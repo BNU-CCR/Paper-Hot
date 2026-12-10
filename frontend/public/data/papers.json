@@ -1,5 +1,39 @@
 [
   {
+    "id": 2340,
+    "title": "(Re)Assessing Bias in Group Access to the News Media: From Appearances to Voice",
+    "title_zh": "重新评估群体获取新闻媒体的机会中的偏见：从表面现象到实际声音",
+    "authors": [
+      "Anne Sofie Cornelius Nielsen",
+      "Max Grömping",
+      "Darren R. Halpin"
+    ],
+    "institutions": [],
+    "journal": "The International Journal of Press/Politics",
+    "published_date": "2026-12-08",
+    "relevance": "High",
+    "score": null,
+    "abstract": "The news media has long been considered an important avenue for interest groups to inform, shape or even frame the debate on issues that are of vital importance to their members and supporters. This has motivated a long-standing program of research which enumerates the scope of group access to the media, leading to important findings of ‘bias’ in favour of economic interests, almost regardless of country context or time-period. But access has till now been operationalised as appearances – groups being mentioned by name in news reportage. In this article, we empirically examine whether groups have voice in the news: do they get the chance to make direct statements? Taking the Australian interest group system as a convenient context, we programmatically extract mentions (appearance) and statements (voice) of almost 1,600 interest groups from a large corpus covering more than 2 million news articles across a seven-year period. We find that descriptive assessments of bias become more apparent when moving from the lens of appearances to voice. Existing explanations of access – emphasising the role of group type and resources – hold for both measures of media access, even though far fewer groups manage to gain voice. This reveals a dual-tiered structure of media influence that amplifies bias towards well-resourced economic actors. This contributes to scholarship on interest groups and media agenda-setting and to research on computational text analysis.",
+    "abstract_zh": "长期以来，新闻媒体一直被视为利益集团传达信息、影响甚至塑造与其成员和支持者密切相关议题辩论的重要渠道。这一现象激发了长期的研究热潮，这些研究探讨了利益集团接触媒体的程度，并发现无论在何种国家背景或时间段下，媒体往往存在偏向经济利益集团的倾向。然而，到目前为止，对利益集团媒体接触程度的衡量主要基于它们在新闻报道中被提及的频率（即“出现次数”）。在本文中，我们通过实证方法探讨了利益集团是否真的能够在新闻中发声：它们是否有机会直接表达自己的观点？以澳大利亚的利益集团体系为例，我们从涵盖七年间超过200万篇新闻文章的大型语料库中，系统地提取了近1600个利益集团的提及情况（即“出现次数”）及其发表的声明（即“发声情况”）。研究发现，当从关注媒体中的“出现次数”转向关注利益集团的“发声情况”时，媒体偏见的程度变得更加明显。现有的关于利益集团媒体接触程度的解释（强调集团类型和资源的作用）在两种衡量标准下都成立，尽管实际上只有少数利益集团能够真正实现“发声”。这一发现揭示了媒体影响力的双层结构：这种结构加剧了对资源充足的经济利益集团的偏见。这一成果不仅丰富了关于利益集团与媒体议程设置的研究，也为计算文本分析领域提供了新的研究素材。",
+    "summary": "论文从200万篇澳大利亚新闻中程序化提取近1600个利益集团的提及与直接发言，比较“出现”与“发声”两类媒体访问，发现发声层面偏差更明显，揭示资源型经济行为体的双重优势。",
+    "reason": "使用大规模新闻语料与程序化文本提取，研究媒体访问偏差，属计算传播研究。",
+    "tags": [
+      "计算文本分析",
+      "新闻媒体",
+      "利益集团",
+      "媒体偏差"
+    ],
+    "method": "计算传播学",
+    "doi": "10.1177/19401612261511091",
+    "source_url": "https://doi.org/10.1177/19401612261511091",
+    "detail_slug": "re-assessing-bias-in-group-access-to-the-news-media-from-appearances-to-voice",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "The International Journal of Press/Politics",
+    "volume": "",
+    "issue": ""
+  },
+  {
     "id": 2328,
     "title": "Generating Ding Zhen Memes as Resistance: Digital Populism in China",
     "title_zh": "生成丁真表情包作为抵抗方式：中国数字民粹主义",

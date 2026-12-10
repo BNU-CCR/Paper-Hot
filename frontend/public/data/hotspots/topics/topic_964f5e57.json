@@ -1,22 +1,22 @@
 {
   "topic_id": "topic_964f5e57",
-  "label": "社交媒体政治表达与政党动员",
-  "description": "考察社交媒体用户的政治表达、制度信任配置及政党帖文的互动动员效果。",
-  "why_hot": "近30天日均速度较前期下降55%，覆盖5本期刊，热度明显回落。",
-  "hot_score": 39,
-  "growth": -0.545,
-  "growth_rate": -0.545,
+  "label": "社交媒体政治表达与竞选传播效果",
+  "description": "考察社交媒体上的政治表达、制度信任与政党竞选内容对用户参与的影响。",
+  "why_hot": "近30天日均发表速度较前期下降约68%，研究活动明显降温。",
+  "hot_score": 32,
+  "growth": -0.677,
+  "growth_rate": -0.677,
   "recent_rate": 0.0667,
-  "baseline_rate": 0.1467,
+  "baseline_rate": 0.2067,
   "recent_count": 2,
-  "baseline_count": 22,
-  "journal_count": 5,
+  "baseline_count": 31,
+  "journal_count": 7,
   "lineage_status": "continued",
   "status": "emerging",
   "keywords": [
     "political expression",
     "institutional trust",
-    "party campaigning",
+    "campaign communication",
     "user engagement",
     "social media"
   ],
@@ -41,6 +41,13 @@
       "journal": "Political Communication",
       "published_date": "2026-11-02",
       "summary": "研究印尼农村低度数字化社区在2024年大选期间对选举虚假信息的反应，基于400份问卷、20次访谈与田野观察，发现居民虽依赖且不信任社交媒体，但极少转发或放大政治内容，提出社会资本、党派身份与双域规范三种机制形成社会韧性，并区分社会韧性与认知韧性。"
+    },
+    {
+      "id": 2187,
+      "title": "Enhancing Democratic Listening in Online Discussions: The Role of Reaction Buttons, Discussion Moderation, and Large Language Models",
+      "journal": "Political Communication",
+      "published_date": "2026-10-23",
+      "summary": "论文开发带倾听导向反应按钮及人类/GPT-4审核的在线讨论平台，对740名被试开展40组实验，分析4355条评论，发现按钮需结合AI审核才能提升民主倾听水平。"
     },
     {
       "id": 2189,
@@ -85,6 +92,13 @@
       "summary": "研究挪威主要政党2016–2025年Facebook帖文情感倾向及其对分享的影响，结合大语言模型与人工标注做情感分析，发现正面情感仍占主导但负面情感随时间上升，负面帖文总体获更多分享但优势逐渐减弱。"
     },
     {
+      "id": 2066,
+      "title": "Identidad de género y deporte: debate en X sobre la participación de Imane Khelif en los Juegos Olímpicos de París 2024",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-09-21",
+      "summary": "研究采集2024巴黎奥运会期间X平台35676条帖子，用Tweet Binder与NLP情感分析考察伊曼·哈利夫参赛引发的性别认同与公平性争论，发现正负帖量接近但负面内容曝光量翻倍，公众人物放大争议，虚假信息助推简化叙事。"
+    },
+    {
       "id": 2055,
       "title": "Political shocks asymmetrically consolidate right-wing communities on Twitter",
       "journal": "Journal of Information Technology & Politics",
@@ -104,6 +118,13 @@
       "journal": "Journal of Information Technology & Politics",
       "published_date": "2026-09-15",
       "summary": "通过2×3模拟社交媒体平台实验，比较政治与非政治内容的注意力（停留时长）与参与行为（点赞、分享、评论），发现政治内容存在更大的注意力—参与缺口，且该缺口不受信息流策展逻辑影响，提示以数字痕迹推断注意力与舆情存在偏差。"
+    },
+    {
+      "id": 2004,
+      "title": "How Platform Affordances Shape Expression Effects: Comment Length and Audience in Political News Engagement",
+      "journal": "Journal of Broadcasting & Electronic Media",
+      "published_date": "2026-09-07",
+      "summary": "实验(N=775)探究新闻平台评论长度与受众类型对表达效应的影响，发现评论条件交互作用，并通过计算语言学分析揭示词汇使用差异。"
     },
     {
       "id": 1992,
@@ -148,6 +169,20 @@
       "summary": "分析比利时和瑞典政党在Facebook上的链接分享实践，基于2014-2022竞选期间帖子内容，发现链接和新闻分享减少，反映传播策略变化。"
     },
     {
+      "id": 1969,
+      "title": "Political emotionalization in large text corpora: detecting affective cues with MORESPulse and its scientific uses",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-08-18",
+      "summary": "论文介绍MORESPulse模型，基于XLM-RoBERTa检测七种语言政治文本的五种情绪，并分析匈牙利议会1998-2022年超五百万句语料，发现情绪化语言自2010年持续上升，与政党角色和政策议题相关。"
+    },
+    {
+      "id": 1936,
+      "title": "Policing the Political Boundary: How the r/BarstoolSports Audience Confronts Politicization",
+      "journal": "Political Communication",
+      "published_date": "2026-08-12",
+      "summary": "通过批判性话语分析2019-2025年Barstool Sports子版块16个帖子，提出\"反政治空间\"概念，探讨粉丝如何区分流行文化与制度政治，对抗政治化。"
+    },
+    {
       "id": 1938,
       "title": "Trending Topics, Growing Knowledge? How Curating Actors’ Political Social Media Content Affects Youth’s Political Knowledge",
       "journal": "Political Communication",
@@ -155,11 +190,39 @@
       "summary": "通过三波面板调查，研究16-30岁青年接触各类社交媒体主体政治内容对时事知识的影响，及感知意见领袖满足感的中介作用。"
     },
     {
+      "id": 205,
+      "title": "Common Identities and Political Talk: Evaluating Cross-Cutting Political Discussions in Sports Communities on Reddit",
+      "journal": "Political Communication",
+      "published_date": "2026-07-23",
+      "summary": "通过计算分析比较Reddit政治与体育社区中跨党派政治讨论的数量、语气和内容，发现体育社区更促进跨党派讨论，但毒性水平无显著差异。"
+    },
+    {
+      "id": 206,
+      "title": "Affective Publics in the YouTube Live Chat: Multimodal Emotional Contagion During the 2024 U.S. Presidential Debate",
+      "journal": "Political Communication",
+      "published_date": "2026-07-22",
+      "summary": "研究2024年美国总统辩论期间YouTube直播聊天中的多模态情绪传染，结合面部、语音、文本情绪识别与时间序列分析（N=53,095），发现候选人情绪影响观众，且效果因参与度和政治立场而异。"
+    },
+    {
       "id": 66,
       "title": "Measuring partisan community dynamics: a longitudinal analysis of affective engagement in pro-Bolsonaro Facebook networks",
       "journal": "Information Communication & Society",
       "published_date": "2026-07-08",
       "summary": "研究2021-2023年巴西亲博尔索纳罗Facebook群组的纵向情感参与模式，使用LLM分类和回归分析发现重大政治事件导致情感极化波动，挑战了传播极化稳定性的假设。"
+    },
+    {
+      "id": 251,
+      "title": "Disinformation, social inequalities and young people’s digital citizenship during conflict and crisis in Ethiopia",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-02",
+      "summary": "研究埃塞俄比亚冲突期间青年数字公民身份中的性别与地域不平等，探讨其如何影响虚假信息传播及政治参与。"
+    },
+    {
+      "id": 287,
+      "title": "Divisive or Bridging? Personal Stories in Cross-Cutting Political Discussions on Reddit",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "通过分析2015-2021年Reddit上约40万次政治互动，发现跨立场讨论中带个人故事的评论获得更多正面评价和回复，但未能减少毒性回复，且用户较少分享个人故事，影响有限。"
     },
     {
       "id": 1997,

@@ -1,24 +1,24 @@
 {
   "topic_id": "topic_5bc0b040",
-  "label": "短视频传播效果与叙事设计",
-  "description": "考察短视频的叙事结构、具身体验与媒介设计如何影响观看意愿、注意力与传播效果。",
-  "why_hot": "近30天日均发表速度较前期上升约33%，覆盖7本期刊，研究活跃度温和升温。",
-  "hot_score": 74,
-  "growth": 0.333,
-  "growth_rate": 0.333,
-  "recent_rate": 0.1333,
-  "baseline_rate": 0.1,
-  "recent_count": 4,
-  "baseline_count": 15,
+  "label": "短视频内容特征与传播效果",
+  "description": "研究短视频的叙事结构、具身体验与平台网络结构对观看意愿和传播效果的影响。",
+  "why_hot": "近30天日均发表速度略高于前期（+7%），热度小幅上升。",
+  "hot_score": 57,
+  "growth": 0.071,
+  "growth_rate": 0.071,
+  "recent_rate": 0.1,
+  "baseline_rate": 0.0933,
+  "recent_count": 3,
+  "baseline_count": 14,
   "journal_count": 7,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
-    "short videos",
+    "short video",
     "narrative structure",
-    "embodied experience",
-    "dissemination effectiveness",
-    "attention"
+    "engagement",
+    "platform governance",
+    "health communication"
   ],
   "papers": [
     {
@@ -139,20 +139,6 @@
       "journal": "Journal of Media Economics",
       "published_date": "2026-07-13",
       "summary": "利用中国A股上市公司数据，发现丑闻报道强度促进企业国际化，机制包括监管压力、融资中断和声誉损害，且影响受媒体报道范围与负面情绪调节。"
-    },
-    {
-      "id": 7,
-      "title": "Beyond apps: a method to model full distributions of screen content over time to study media effects",
-      "journal": "Communication Methods and Measures",
-      "published_date": "2026-07-10",
-      "summary": "提出用深度学习方法对智能手机屏幕内容进行分布建模，基于53名青少年六个月的屏幕数据，分析内容模式与心理健康的关系，超越传统屏幕时间测量。"
-    },
-    {
-      "id": 33,
-      "title": "Co-Opetition in Crowdsourcing Challenges: Comment Network Dynamics and Relational Homophily Among Contestants in Crowdsourcing Challenge Communities",
-      "journal": "Communication Research",
-      "published_date": "2026-06-13",
-      "summary": "研究创意众包挑战社区中地位、职业、价值等多维同质性对创意者间评论网络形成的影响，采用关系事件模型和潜在类别分析。"
     }
   ],
   "paper_edges": []

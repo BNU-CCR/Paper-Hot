@@ -1,24 +1,24 @@
 {
   "topic_id": "topic_56f5bfc0",
-  "label": "战时虚假信息与叙事竞争",
-  "description": "聚焦冲突情境下国家关联媒体的虚假信息策略、叙事调适与受众回避行为。",
-  "why_hot": "近30天日均速度较前期略降17%，发文仍稳定，研究热度基本持平。",
-  "hot_score": 66,
-  "growth": -0.167,
-  "growth_rate": -0.167,
-  "recent_rate": 0.1667,
-  "baseline_rate": 0.2,
-  "recent_count": 5,
-  "baseline_count": 30,
-  "journal_count": 6,
+  "label": "危机情境下的媒体叙事与虚假信息",
+  "description": "分析战争与政治危机中媒体的情感叙事、阴谋论框架及虚假信息可信化策略。",
+  "why_hot": "近30天日均发表速度与前期基本持平（-3%），研究热度稳定。",
+  "hot_score": 62,
+  "growth": -0.032,
+  "growth_rate": -0.032,
+  "recent_rate": 0.2,
+  "baseline_rate": 0.2067,
+  "recent_count": 6,
+  "baseline_count": 31,
+  "journal_count": 7,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
     "disinformation",
     "war narratives",
-    "epistemic mimicry",
+    "conspiracy theories",
     "news avoidance",
-    "conspiracy"
+    "framing"
   ],
   "papers": [
     {
@@ -34,6 +34,13 @@
       "journal": "The International Journal of Press/Politics",
       "published_date": "2026-12-03",
       "summary": "比较 2011–2021 年美国极右翼党派媒体与传统媒体对“大替代”“新世界秩序”阴谋论的报道，用计算主题建模与 LLM 分类器揭示议题显著性、主题语境与呈现方式的趋同与差异。"
+    },
+    {
+      "id": 2325,
+      "title": "Uncertain loyalty in authoritarian media: Elite conflict and framing during Kazakhstan’s Qandy Qantar protests",
+      "journal": "Media War & Conflict",
+      "published_date": "2026-12-03",
+      "summary": "论文提出“不确定忠诚”概念，分析2022年哈萨克斯坦一月抗议期间六家媒体495篇俄语报道，结合层次聚类、框架编码与时间分析，发现精英分裂期国家媒体在体制忠诚与回应民怨框架间摇摆，并以俄白案例佐证。"
     },
     {
       "id": 2277,
@@ -97,13 +104,6 @@
       "journal": "Journal of Information Technology & Politics",
       "published_date": "2026-10-18",
       "summary": "论文重新概念化信息行动为“宣传基础设施”，以Pravda网络文章及元数据为数据集，分析宣传网络的结构与运作机制。"
-    },
-    {
-      "id": 2164,
-      "title": "Real versus AI-generated war videos: comparative effects on viewer attitudes, emotional arousal, and behavioral intentions",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-10-14",
-      "summary": "研究通过随机实验比较真实与AI生成战争视频对社交媒体用户感知真实性、信任、情绪唤醒、态度及行为意向的影响。"
     },
     {
       "id": 2151,
@@ -225,6 +225,13 @@
       "summary": "论文提出武器化叙事的四阶段心理影响模型，涵盖身份、威胁、道德和阴谋叙事策略，并以俄罗斯2014年克里米亚叙事行动为例，探讨AI在叙事扩散中的放大作用及反叙事策略。"
     },
     {
+      "id": 246,
+      "title": "Digital transformation and contested sovereignty in humanitarian action",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-23",
+      "summary": "研究人道主义组织数字化转型对主权和治理的影响，通过内容分析和调查揭示数字效率话语与治理关切的张力。"
+    },
+    {
       "id": 207,
       "title": "Studying Propaganda as a Social Process",
       "journal": "Political Communication",
@@ -265,6 +272,13 @@
       "journal": "Journal of Information Technology & Politics",
       "published_date": "2026-07-01",
       "summary": "研究阿富汗-巴基斯坦背景下的混合冲突，分析四平台2400条帖文的虚假信息传播与反国家叙事，结合300人调查，发现数字冲突加剧。"
+    },
+    {
+      "id": 281,
+      "title": "Conspiracies and Algorithms: How Reddit’s Conspiracy Community Perceives Algorithm-Driven Social Automation",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "研究通过分析Reddit上10,087个帖子，探讨阴谋社区如何感知和批判算法驱动的社会自动化，发现阴谋思维与对算法隐蔽动机的感知相关，强调算法治理需考虑社会文化背景。"
     }
   ],
   "paper_edges": []
