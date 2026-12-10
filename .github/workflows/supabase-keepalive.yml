@@ -1,0 +1,31 @@
+name: Supabase keep-alive
+
+# Free Supabase projects pause after 7 days without database activity.
+# Twice a week leaves room for delayed or skipped scheduled runs.
+on:
+  schedule:
+    - cron: "0 1 * * 1,4"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: frontend/lib/supabase-config.ts
+          sparse-checkout-cone-mode: false
+      - name: Ping database
+        run: |
+          config=frontend/lib/supabase-config.ts
+          url=$(sed -n 's/^export const SUPABASE_URL = "\(.*\)";$/\1/p' "$config")
+          key=$(sed -n 's/^export const SUPABASE_PUBLISHABLE_KEY = "\(.*\)";$/\1/p' "$config")
+          if [ -z "$url" ] || [ -z "$key" ]; then
+            echo "Supabase is not configured in $config"
+            exit 1
+          fi
+          curl --fail --silent --show-error -X POST "$url/rest/v1/rpc/ping" \
+            -H "apikey: $key" -H "Content-Type: application/json" -d '{}'

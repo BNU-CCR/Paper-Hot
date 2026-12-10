@@ -2,21 +2,17 @@
 
 import { useCallback, useEffect, useState } from "react";
 import type { Paper } from "../types/paper";
+import { supabase, useAuthUser } from "./supabase";
 
 /**
- * Group edits layered over the AI output: method, topic tags and a shared note.
- * Edits are user data, so unlike the static paper snapshots they are loaded in
- * the browser at runtime. Rows are keyed by lowercased DOI, which survives a
- * rebuild of the backend database (paper ids do not).
+ * Group edits layered over the AI output: method, topic tags and a shared note,
+ * stored in Supabase (see supabase/schema.sql). Edits are user data, so unlike
+ * the static paper snapshots they are loaded in the browser at runtime. Rows are
+ * keyed by lowercased DOI, which survives a rebuild of the backend database
+ * (paper ids do not).
  */
 
-export interface EditUser {
-  id: string;
-  name: string;
-  avatarUrl?: string;
-}
-
-/** A null value means "use the AI value". */
+/** A null value means "use the AI value". *_by / *_at are stamped by the database. */
 export interface PaperEdit {
   doi: string;
   method: string | null;
@@ -31,13 +27,6 @@ export interface PaperEdit {
 }
 
 export type EditPatch = Partial<Pick<PaperEdit, "method" | "tags" | "note">>;
-
-export interface EditsBackend {
-  currentUser(): Promise<EditUser | null>;
-  loadAll(): Promise<PaperEdit[]>;
-  fetchOne(doi: string): Promise<PaperEdit | null>;
-  save(doi: string, patch: EditPatch, user: EditUser): Promise<PaperEdit>;
-}
 
 /** A paper as displayed: AI values with group edits applied. */
 export type EditedPaper = Paper & { note?: string; source: Paper; edit?: PaperEdit };
@@ -57,99 +46,86 @@ export function applyEdit(paper: Paper, edit: PaperEdit | undefined): EditedPape
   };
 }
 
-// ── Local development backend (browser storage, fixed test user) ──
+const PAGE_SIZE = 1000;
 
-const LOCAL_KEY = "paper-hot-local-edits";
-
-function readLocal(): Record<string, PaperEdit> {
-  try {
-    return JSON.parse(window.localStorage.getItem(LOCAL_KEY) || "{}") as Record<string, PaperEdit>;
-  } catch {
-    return {};
+async function loadAll(): Promise<PaperEdit[]> {
+  const rows: PaperEdit[] = [];
+  for (let from = 0; supabase; from += PAGE_SIZE) {
+    const { data, error } = await supabase.from("paper_edits").select("*").order("doi").range(from, from + PAGE_SIZE - 1);
+    if (error) throw error;
+    rows.push(...(data as PaperEdit[]));
+    if (data.length < PAGE_SIZE) break;
   }
+  return rows;
 }
 
-const localBackend: EditsBackend = {
-  async currentUser() {
-    return { id: "local", name: "本地测试" };
-  },
-  async loadAll() {
-    return Object.values(readLocal());
-  },
-  async fetchOne(doi) {
-    return readLocal()[doi] ?? null;
-  },
-  async save(doi, patch, user) {
-    const all = readLocal();
-    const now = new Date().toISOString();
-    const row: PaperEdit = all[doi] ?? { doi, method: null, method_by: null, method_at: null, tags: null, tags_by: null, tags_at: null, note: null, note_by: null, note_at: null };
-    if ("method" in patch) Object.assign(row, { method: patch.method ?? null, method_by: user.name, method_at: now });
-    if ("tags" in patch) Object.assign(row, { tags: patch.tags ?? null, tags_by: user.name, tags_at: now });
-    if ("note" in patch) Object.assign(row, { note: patch.note ?? null, note_by: user.name, note_at: now });
-    all[doi] = row;
-    window.localStorage.setItem(LOCAL_KEY, JSON.stringify(all));
-    return row;
-  },
-};
-
-const backend: EditsBackend = localBackend;
-
-// ── Hook ──
-
-export type EditsStatus = "loading" | "ready" | "unavailable";
+/**
+ * - visitor: not signed in (or Supabase not configured); edits are not readable.
+ * - outsider: signed in, but not in the BNU-CCR member list.
+ * - member: can read and edit.
+ * - unavailable: the database did not answer (e.g. a paused free project).
+ */
+export type EditsStatus = "loading" | "visitor" | "outsider" | "member" | "unavailable";
 export type NoteSaveResult = { conflict: PaperEdit | null } | { saved: PaperEdit } | { failed: true };
 
 export function usePaperEdits() {
+  const { ready, user } = useAuthUser();
+  const userId = user?.id;
   const [status, setStatus] = useState<EditsStatus>("loading");
-  const [user, setUser] = useState<EditUser | null>(null);
   const [edits, setEdits] = useState<Record<string, PaperEdit>>({});
   const [saveFailed, setSaveFailed] = useState(false);
 
   useEffect(() => {
+    if (!ready) return;
+    setEdits({});
+    if (!supabase || !userId) { setStatus("visitor"); return; }
     let alive = true;
-    Promise.all([backend.currentUser(), backend.loadAll()])
-      .then(([currentUser, rows]) => {
-        if (!alive) return;
-        setUser(currentUser);
-        setEdits(Object.fromEntries(rows.map((row) => [row.doi, row])));
-        setStatus("ready");
-      })
-      .catch(() => alive && setStatus("unavailable"));
+    setStatus("loading");
+    (async () => {
+      const { data: isMember, error } = await supabase.rpc("is_member");
+      if (error) throw error;
+      if (!alive) return;
+      if (!isMember) { setStatus("outsider"); return; }
+      const rows = await loadAll();
+      if (!alive) return;
+      setEdits(Object.fromEntries(rows.map((row) => [row.doi, row])));
+      setStatus("member");
+    })().catch(() => alive && setStatus("unavailable"));
     return () => { alive = false; };
-  }, []);
+  }, [ready, userId]);
 
   const store = useCallback((row: PaperEdit) => setEdits((current) => ({ ...current, [row.doi]: row })), []);
 
   const save = useCallback(async (doi: string, patch: EditPatch): Promise<PaperEdit | null> => {
-    if (!user) return null;
-    try {
-      const row = await backend.save(doi, patch, user);
-      store(row);
-      setSaveFailed(false);
-      return row;
-    } catch {
+    if (!supabase) return null;
+    const { data, error } = await supabase.from("paper_edits").upsert({ doi, ...patch }, { onConflict: "doi" }).select().single();
+    if (error) {
       setSaveFailed(true);
       return null;
     }
-  }, [user, store]);
+    store(data as PaperEdit);
+    setSaveFailed(false);
+    return data as PaperEdit;
+  }, [store]);
 
   /** Saves a note unless someone else saved it after `baseAt`; `force` overwrites anyway. */
   const saveNote = useCallback(async (doi: string, note: string, baseAt: string | null, force = false): Promise<NoteSaveResult> => {
+    if (!supabase) return { failed: true };
     if (!force) {
-      try {
-        const latest = await backend.fetchOne(doi);
-        if ((latest?.note_at ?? null) !== baseAt) {
-          if (latest) store(latest);
-          return { conflict: latest };
-        }
-      } catch {
+      const { data, error } = await supabase.from("paper_edits").select("*").eq("doi", doi).maybeSingle();
+      if (error) {
         setSaveFailed(true);
         return { failed: true };
+      }
+      const latest = data as PaperEdit | null;
+      if ((latest?.note_at ?? null) !== baseAt) {
+        if (latest) store(latest);
+        return { conflict: latest };
       }
     }
     const row = await save(doi, { note: note.trim() ? note : null });
     return row ? { saved: row } : { failed: true };
   }, [save, store]);
 
-  return { status, user, edits, canEdit: status === "ready" && user !== null, saveFailed, save, saveNote };
+  return { status, edits, canEdit: status === "member", saveFailed, save, saveNote };
 }
