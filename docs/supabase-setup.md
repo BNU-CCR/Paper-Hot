@@ -6,10 +6,10 @@
 
 1. **建项目**：登录 [supabase.com](https://supabase.com)，选择 New project，Region 选 Southeast Asia (Singapore)，套餐选 Free。数据库密码请自己保存，网站用不到它。
 2. **找回调地址**：进入 Authentication → Sign In / Providers → GitHub，复制页面上显示的 Callback URL，形如 `https://<project-ref>.supabase.co/auth/v1/callback`。
-3. **在 GitHub 网站上建 OAuth App**：直接打开 <https://github.com/settings/applications/new>（即 GitHub 头像 → Settings → Developer settings → OAuth Apps → New OAuth App）。不要用 Supabase 里的 Authentication → OAuth Apps，那是让 Supabase 充当登录服务的功能，表单里只有 Redirect URIs。
+3. **在 GitHub 网站上建 OAuth App**：直接打开 <https://github.com/settings/applications/new>（即 GitHub 头像 → Settings → Developer settings → OAuth Apps → New OAuth App）。不要用 Supabase 里的 Authentication → OAuth Apps，那是让 Supabase 充当登录服务的功能。
    - Application name：`Paper HOT`
    - Homepage URL：`https://bnu-ccr.github.io/Paper-Hot/`
-   - Authorization callback URL：粘贴第 2 步复制的地址
+   - Redirect URIs（旧版界面叫 Authorization callback URL）：在 Redirect URI 里粘贴第 2 步复制的地址，只填这一条；Allow wildcard matching 和 Enable Device Flow 都不勾，Expire user access tokens 保持默认勾选
    - 创建后点 Generate a new client secret，记下 Client ID 和 Client secret。
 4. **启用 GitHub 登录**：回到 Supabase 的 GitHub provider 页面，打开开关，填入 Client ID 和 Client secret，保存。同一页面里把 Email provider 关掉，只保留 GitHub 登录。
 5. **允许的跳转地址**：Authentication → URL Configuration。
