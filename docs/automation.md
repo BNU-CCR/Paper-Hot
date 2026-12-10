@@ -2,7 +2,7 @@
 
 Paper HOT now has two GitHub Actions workflows:
 
-- `.github/workflows/ci.yml` runs Python tests on 3.9 and 3.12, exercises a fresh SQLite database, and runs the frontend logic tests for every push and pull request.
+- `.github/workflows/ci.yml` runs Python tests on 3.10 and 3.12, exercises a fresh SQLite database, and runs the frontend logic tests for every push and pull request.
 - `.github/workflows/weekly-update.yml` runs every Monday at 13:00 GMT+8 (Asia/Shanghai) and can also be started manually from the Actions page.
 
 ## GitHub Repository Setup
