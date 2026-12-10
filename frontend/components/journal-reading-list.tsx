@@ -1,21 +1,146 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowLeft, CalendarDays, Download, ExternalLink, Layers3 } from "lucide-react";
+import { ArrowLeft, ArrowUpDown, Check, Columns3, Download, ExternalLink, ListFilter } from "lucide-react";
 import { useMemo, useState } from "react";
 import * as XLSX from "xlsx";
+import { useStoredState } from "../hooks/use-stored-state";
+import { METHOD_LABELS } from "../lib/methods";
 import type { Journal } from "../types/journal";
 import type { Paper } from "../types/paper";
 import { Button } from "./ui/button";
+import { Checkbox } from "./ui/checkbox";
+import { Input } from "./ui/input";
+import { Popover, PopoverContent, PopoverTrigger } from "./ui/popover";
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "./ui/select";
 import { Tabs, TabsList, TabsTrigger } from "./ui/tabs";
-import { LanguageToggle, type PaperLanguage } from "./language-toggle";
 
 function asText(value: unknown): string { return Array.isArray(value) ? value.join(", ") : String(value || ""); }
 function paperTime(paper: Paper): number {
   const time = Date.parse(paper.published_date || "");
   return Number.isFinite(time) ? time : 0;
 }
-function sortPapers(papers: Paper[]): Paper[] { return [...papers].sort((a, b) => paperTime(b) - paperTime(a)); }
+function titleKey(paper: Paper): string { return (paper.title || "").replace(/^[^\p{L}\p{N}]+/u, ""); }
+
+// ── Card fields ──
+// Original title, DOI and source link are always shown; every other field can be toggled.
+
+type FieldKey = "title_zh" | "authors" | "institutions" | "published_date" | "volume_issue" | "relevance" | "method" | "tags" | "summary" | "reason" | "abstract" | "abstract_zh";
+type FieldVisibility = Record<FieldKey, boolean>;
+
+const FIELDS: Array<{ key: FieldKey; label: string; visible: boolean }> = [
+  { key: "title_zh", label: "中文标题", visible: true },
+  { key: "authors", label: "作者", visible: true },
+  { key: "institutions", label: "机构", visible: false },
+  { key: "published_date", label: "发布日期", visible: true },
+  { key: "volume_issue", label: "卷期", visible: false },
+  { key: "relevance", label: "相关性", visible: false },
+  { key: "method", label: "研究方法", visible: true },
+  { key: "tags", label: "主题标签", visible: true },
+  { key: "summary", label: "AI 总结", visible: true },
+  { key: "reason", label: "推荐理由", visible: false },
+  { key: "abstract", label: "原文摘要", visible: false },
+  { key: "abstract_zh", label: "中文摘要", visible: false },
+];
+const DEFAULT_FIELDS = Object.fromEntries(FIELDS.map((field) => [field.key, field.visible])) as FieldVisibility;
+
+function exportColumns(paper: Paper, key: FieldKey): Record<string, string> {
+  switch (key) {
+    case "title_zh": return { "中文标题": paper.title_zh || "" };
+    case "authors": return { "作者": asText(paper.authors) };
+    case "institutions": return { "作者机构": asText(paper.institutions) };
+    case "published_date": return { "发布日期": paper.published_date || "" };
+    case "volume_issue": return { "卷": paper.volume || "", "期": paper.issue || "" };
+    case "relevance": return { "相关性": paper.relevance || "" };
+    case "method": return { "研究方法": paper.method || "" };
+    case "tags": return { "主题标签": (paper.tags || []).join("；") };
+    case "summary": return { "AI 总结": paper.summary || "" };
+    case "reason": return { "推荐理由": paper.reason || "" };
+    case "abstract": return { "原文摘要": paper.abstract || "" };
+    case "abstract_zh": return { "中文摘要": paper.abstract_zh || "" };
+  }
+}
+
+const WIDE_COLUMNS = new Set(["英文标题", "中文标题", "AI 总结", "推荐理由", "原文摘要", "中文摘要"]);
+
+function safeFilePart(value: string): string {
+  return value.replace(/[\\/:*?"<>|]/g, "-").replace(/\s+/g, " ").trim();
+}
+
+function exportPapers(papers: Paper[], fields: FieldVisibility, journalName: string): void {
+  const visible = FIELDS.filter((field) => fields[field.key]).map((field) => field.key);
+  const rows = papers.map((paper) => ({
+    "英文标题": paper.title || "",
+    ...Object.assign({}, ...visible.map((key) => exportColumns(paper, key))),
+    "DOI": paper.doi || "",
+    "原文链接": paper.source_url || "",
+  }));
+  const worksheet = XLSX.utils.json_to_sheet(rows);
+  worksheet["!cols"] = Object.keys(rows[0] || {}).map((column) => ({ wch: WIDE_COLUMNS.has(column) ? 56 : column === "卷" || column === "期" ? 8 : 20 }));
+  if (worksheet["!ref"]) worksheet["!autofilter"] = { ref: worksheet["!ref"] };
+  const workbook = XLSX.utils.book_new();
+  XLSX.utils.book_append_sheet(workbook, worksheet, "论文列表");
+  const date = new Date().toISOString().slice(0, 10);
+  const bytes = XLSX.write(workbook, { bookType: "xlsx", type: "array", compression: true });
+  const url = URL.createObjectURL(new Blob([bytes], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = `${safeFilePart(journalName)}-${date}.xlsx`;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+// ── Filtering and sorting ──
+
+interface ReadingFilters {
+  scope: "featured" | "all";
+  query: string;
+  method: string;
+  relevance: string;
+  tags: string[];
+  dateFrom: string;
+  dateTo: string;
+}
+const DEFAULT_FILTERS: ReadingFilters = { scope: "featured", query: "", method: "all", relevance: "all", tags: [], dateFrom: "", dateTo: "" };
+
+type SortKey = "date-desc" | "date-asc" | "issue" | "title";
+const SORTS: Array<{ key: SortKey; label: string }> = [
+  { key: "date-desc", label: "发布日期：新到旧" },
+  { key: "date-asc", label: "发布日期：旧到新" },
+  { key: "issue", label: "按 Issue 分组" },
+  { key: "title", label: "标题首字母 A–Z" },
+];
+
+function sortPapers(papers: Paper[], sort: SortKey): Paper[] {
+  if (sort === "title") return [...papers].sort((a, b) => titleKey(a).localeCompare(titleKey(b), "en", { sensitivity: "base", numeric: true }));
+  if (sort === "date-asc") return [...papers].sort((a, b) => paperTime(a) - paperTime(b));
+  return [...papers].sort((a, b) => paperTime(b) - paperTime(a));
+}
+
+function matchesFilters(paper: Paper, filters: ReadingFilters): boolean {
+  if (filters.method === "none" ? paper.method : filters.method !== "all" && paper.method !== filters.method) return false;
+  if (filters.scope === "all" && filters.relevance !== "all" && paper.relevance !== filters.relevance) return false;
+  if (filters.tags.length && !(paper.tags || []).some((tag) => filters.tags.includes(tag))) return false;
+  const date = (paper.published_date || "").slice(0, 10);
+  if (filters.dateFrom && (!date || date < filters.dateFrom)) return false;
+  if (filters.dateTo && (!date || date > filters.dateTo)) return false;
+  const needle = filters.query.trim().toLowerCase();
+  if (!needle) return true;
+  return [paper.title, paper.title_zh, asText(paper.authors), asText(paper.institutions), paper.abstract, paper.abstract_zh, paper.summary, paper.reason, asText(paper.tags), paper.method]
+    .join(" ").toLowerCase().includes(needle);
+}
+
+function activeFilterLabels(filters: ReadingFilters): string[] {
+  const labels: string[] = [];
+  if (filters.query.trim()) labels.push(`关键词“${filters.query.trim()}”`);
+  if (filters.method !== "all") labels.push(filters.method === "none" ? "未分类" : filters.method);
+  if (filters.scope === "all" && filters.relevance !== "all") labels.push(filters.relevance);
+  if (filters.tags.length) labels.push(filters.tags.join("、"));
+  if (filters.dateFrom || filters.dateTo) labels.push(`${filters.dateFrom || "…"} 至 ${filters.dateTo || "…"}`);
+  return labels;
+}
 
 interface IssueGroup {
   key: string;
@@ -33,7 +158,7 @@ function issueGroups(papers: Paper[]): IssueGroup[] {
     if (!groups.has(key)) groups.set(key, { key, volume, issue, papers: [] });
     groups.get(key)!.papers.push(paper);
   });
-  groups.forEach((group) => { group.papers = sortPapers(group.papers); });
+  groups.forEach((group) => { group.papers = sortPapers(group.papers, "date-desc"); });
   return [...groups.values()].sort((a, b) => {
     const latestDifference = paperTime(b.papers[0]) - paperTime(a.papers[0]);
     if (latestDifference !== 0) return latestDifference;
@@ -48,70 +173,44 @@ function issueLabel(group: IssueGroup): string {
   return group.volume ? `Vol. ${group.volume} · Issue ${group.issue}` : `Issue ${group.issue}`;
 }
 
-function safeFilePart(value: string): string {
-  return value.replace(/[\\/:*?"<>|]/g, "-").replace(/\s+/g, " ").trim();
+// ── Card ──
+
+function PaperField({ label, children, lang }: { label: string; children: string; lang?: string }) {
+  return <div className="paper-field"><span className="paper-field-label">{label}</span><p lang={lang}>{children}</p></div>;
 }
 
-function exportPapers(papers: Paper[], journalName: string, scope: string): void {
-  const rows = papers.map((paper) => ({
-    "英文标题": paper.title || "",
-    "中文标题": paper.title_zh || "",
-    "作者": asText(paper.authors),
-    "作者机构": asText(paper.institutions),
-    "期刊": paper.journal || journalName,
-    "发布日期": paper.published_date || "",
-    "卷": paper.volume || "",
-    "期": paper.issue || "",
-    "研究方法": paper.method || "",
-    "相关性": paper.relevance || "",
-    "评分": paper.score ?? "",
-    "主题标签": (paper.tags || []).join("；"),
-    "中文摘要": paper.abstract_zh || "",
-    "原文摘要": paper.abstract || "",
-    "推荐摘要": paper.summary || "",
-    "推荐理由": paper.reason || "",
-    "DOI": paper.doi || "",
-    "原文链接": paper.source_url || "",
-  }));
-  const worksheet = XLSX.utils.json_to_sheet(rows);
-  worksheet["!cols"] = [
-    { wch: 46 }, { wch: 42 }, { wch: 28 }, { wch: 32 }, { wch: 28 }, { wch: 12 },
-    { wch: 8 }, { wch: 8 }, { wch: 14 }, { wch: 10 }, { wch: 8 }, { wch: 24 },
-    { wch: 60 }, { wch: 60 }, { wch: 54 }, { wch: 54 }, { wch: 28 }, { wch: 42 },
-  ];
-  worksheet["!autofilter"] = { ref: worksheet["!ref"] || "A1:R1" };
-  const workbook = XLSX.utils.book_new();
-  XLSX.utils.book_append_sheet(workbook, worksheet, "论文列表");
-  const date = new Date().toISOString().slice(0, 10);
-  const fileName = `${safeFilePart(journalName)}-${scope}-${date}.xlsx`;
-  const bytes = XLSX.write(workbook, { bookType: "xlsx", type: "array", compression: true });
-  const url = URL.createObjectURL(new Blob([bytes], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" }));
-  const link = document.createElement("a");
-  link.href = url;
-  link.download = fileName;
-  document.body.appendChild(link);
-  link.click();
-  link.remove();
-  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
-}
-
-function JournalPaperCard({ paper, featured, language }: { paper: Paper; featured?: boolean; language: PaperLanguage }) {
-  const relevance = paper.relevance || "Unrated";
-  const score = paper.score == null ? relevance : `${relevance} ${paper.score}`;
-  const topline = featured
-    ? (paper.method ? <span className="tag method-tag" title="研究方法">{paper.method}</span> : <span className={`badge ${(paper.relevance || "").toLowerCase()}`}>{paper.relevance || "精选"}</span>)
-    : <span className={`badge ${(paper.relevance || "").toLowerCase()}`}>{score}</span>;
-  const title = language === "zh" && paper.title_zh ? paper.title_zh : paper.title;
-  return <article className="paper-card" key={paper.id || paper.title}>
-    <div className="paper-topline">{topline}<time>{paper.published_date || "日期待补充"}</time></div>
-    {paper.source_url ? <a className="paper-title" href={paper.source_url} target="_blank" rel="noreferrer">{title}</a> : <h3 className="paper-title">{title}</h3>}
-    {paper.authors && <p className="paper-meta">{asText(paper.authors)}</p>}
-    {paper.summary && <p className="paper-summary">{paper.summary}</p>}
-    {!featured && paper.reason && <p className="paper-reason">{paper.reason}</p>}
-    {(paper.tags || []).length > 0 && <div className="paper-tags">{(paper.tags || []).map((tag) => <span className="tag" key={tag}>{tag}</span>)}{!featured && paper.method && <span className="tag method-tag" title="研究方法">{paper.method}</span>}</div>}
+function JournalPaperCard({ paper, fields }: { paper: Paper; fields: FieldVisibility }) {
+  const showTitleZh = fields.title_zh && paper.title_zh && paper.title_zh !== paper.title;
+  const showRelevance = fields.relevance && paper.relevance;
+  const showMethod = fields.method;
+  const showDate = fields.published_date && paper.published_date;
+  const showIssue = fields.volume_issue && paper.issue;
+  const tags = fields.tags ? paper.tags || [] : [];
+  return <article className="paper-card">
+    {(showRelevance || showMethod || showDate || showIssue) && <div className="paper-topline">
+      <span className="paper-topline-badges">
+        {showRelevance && <span className={`badge ${String(paper.relevance).toLowerCase()}`}>{paper.relevance}</span>}
+        {showMethod && <span className="tag method-tag" title="研究方法">{paper.method || "未分类"}</span>}
+      </span>
+      <span className="paper-topline-badges">
+        {showIssue && <span>{paper.volume ? `Vol. ${paper.volume} · ` : ""}Issue {paper.issue}</span>}
+        {showDate && <time>{paper.published_date}</time>}
+      </span>
+    </div>}
+    {paper.source_url ? <a className="paper-title" href={paper.source_url} target="_blank" rel="noreferrer">{paper.title}</a> : <h3 className="paper-title">{paper.title}</h3>}
+    {showTitleZh && <p className="paper-title-zh" lang="zh-CN">{paper.title_zh}</p>}
+    {fields.authors && paper.authors && <p className="paper-meta">{asText(paper.authors)}</p>}
+    {fields.institutions && paper.institutions?.length ? <p className="paper-meta">{asText(paper.institutions)}</p> : null}
+    {fields.summary && paper.summary && <PaperField label="AI 总结">{paper.summary}</PaperField>}
+    {fields.reason && paper.reason && <PaperField label="推荐理由">{paper.reason}</PaperField>}
+    {fields.abstract && paper.abstract && <PaperField label="原文摘要" lang="en">{paper.abstract}</PaperField>}
+    {fields.abstract_zh && paper.abstract_zh && <PaperField label="中文摘要" lang="zh-CN">{paper.abstract_zh}</PaperField>}
+    {tags.length > 0 && <div className="paper-tags">{tags.map((tag) => <span className="tag" key={tag}>{tag}</span>)}</div>}
     <div className="paper-links">{paper.doi && <a href={`https://doi.org/${encodeURIComponent(paper.doi)}`} target="_blank" rel="noreferrer">DOI <ExternalLink size={13} /></a>}{paper.source_url && <a href={paper.source_url} target="_blank" rel="noreferrer">原文 <ExternalLink size={13} /></a>}</div>
   </article>;
 }
+
+// ── Page ──
 
 interface JournalReadingListProps {
   journal: Journal;
@@ -121,33 +220,101 @@ interface JournalReadingListProps {
 }
 
 export function JournalReadingList({ journal, featuredPapers, allPapers }: JournalReadingListProps) {
-  const [view, setView] = useState("featured");
-  const [grouping, setGrouping] = useState("date");
-  const [language, setLanguage] = useState<PaperLanguage>("original");
+  const [filters, setFilters] = useStoredState<ReadingFilters>(`paper-hot-reading-filters:${journal.slug}`, DEFAULT_FILTERS);
+  const [sort, setSort] = useStoredState<SortKey>("paper-hot-reading-sort", "date-desc");
+  const [fields, setFields] = useStoredState<FieldVisibility>("paper-hot-reading-fields", DEFAULT_FIELDS);
   const [exportFailed, setExportFailed] = useState(false);
+  const updateFilters = (patch: Partial<ReadingFilters>) => setFilters((current) => ({ ...current, ...patch }));
 
-  const featuredReading = useMemo(() => sortPapers(featuredPapers), [featuredPapers]);
-  const allReading = useMemo(() => sortPapers(allPapers), [allPapers]);
-  const reading = view === "all" ? allReading : featuredReading;
-  const groups = useMemo(() => issueGroups(reading), [reading]);
+  const scoped = filters.scope === "all" ? allPapers : featuredPapers;
+  const tagCounts = useMemo(() => {
+    const count = new Map<string, number>();
+    scoped.forEach((paper) => (paper.tags || []).forEach((tag) => count.set(tag, (count.get(tag) || 0) + 1)));
+    return [...count.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "zh-CN"));
+  }, [scoped]);
+  const papers = useMemo(() => sortPapers(scoped.filter((paper) => matchesFilters(paper, filters)), sort), [scoped, filters, sort]);
+  const groups = useMemo(() => (sort === "issue" ? issueGroups(papers) : []), [papers, sort]);
+  const activeLabels = activeFilterLabels(filters);
+  const clearFilters = () => setFilters((current) => ({ ...DEFAULT_FILTERS, scope: current.scope }));
+
   const exportCurrentView = () => {
     setExportFailed(false);
     try {
-      exportPapers(reading, journal.name, view === "all" ? "全部论文" : "精选精读");
+      exportPapers(sort === "issue" ? groups.flatMap((group) => group.papers) : papers, fields, journal.name);
     } catch (error) {
       console.error("导出期刊论文失败", error);
       setExportFailed(true);
     }
   };
 
+  const cards = (list: Paper[]) => list.map((paper) => <JournalPaperCard paper={paper} fields={fields} key={paper.id || paper.title} />);
+
   return <div className="main journal-reading-main">
       <Link className="back-to-library" href="/journals/"><ArrowLeft size={16} /> 返回期刊书库</Link>
       <header className="journal-reading-header"><h1>{journal.name}</h1></header>
-      <section className="reading-list" aria-label={`${journal.name} 精读列表`}>
-        <div className="section-heading"><h2>论文列表</h2><div className="reading-actions"><Tabs value={view} onValueChange={setView}><TabsList aria-label="论文范围"><TabsTrigger value="featured">精选精读 {featuredReading.length}</TabsTrigger><TabsTrigger value="all">全部论文 {allReading.length}</TabsTrigger></TabsList></Tabs><Tabs value={grouping} onValueChange={setGrouping}><TabsList aria-label="论文排序"><TabsTrigger value="date"><CalendarDays size={14} aria-hidden="true" />按发布日期</TabsTrigger><TabsTrigger value="issue"><Layers3 size={14} aria-hidden="true" />按 Issue</TabsTrigger></TabsList></Tabs><LanguageToggle value={language} onValueChange={setLanguage} /><Button variant="outline" size="sm" onClick={exportCurrentView} disabled={!reading.length}><Download aria-hidden="true" />导出 XLSX</Button>{exportFailed && <span className="export-error" role="status">导出失败，请重试</span>}</div></div>
-        {!reading.length ? <div className="empty-state"><b>{view === "all" ? "本期刊暂未有公开论文" : "本期刊暂未有公开精选"}</b></div> : grouping === "date" ? <div className="timeline date-feed">{reading.map((paper) => <JournalPaperCard paper={paper} key={paper.id || paper.title} featured={view === "featured"} language={language} />)}</div> : <div className="issue-reading-layout">
-          <nav className="issue-sidebar" aria-label={`${journal.name} Issue 导航`}><div className="issue-sidebar-list">{groups.map((group) => <a className="issue-sidebar-link" href={`#issue-${group.key}`} key={group.key}><span>{issueLabel(group)}</span><small>{group.papers.length}</small></a>)}</div></nav><div className="issue-groups">{groups.map((group) => <section className="issue-group" id={`issue-${group.key}`} key={group.key}><header className="issue-group-heading"><h3>{issueLabel(group)}</h3><span>{group.papers.length} 篇</span></header><div className="timeline">{group.papers.map((paper) => <JournalPaperCard paper={paper} key={paper.id || paper.title} featured={view === "featured"} language={language} />)}</div></section>)}</div>
-        </div>}
+      <section className="reading-list" aria-label={`${journal.name} 论文列表`}>
+        <div className="section-heading">
+          <h2>论文列表 <span className="count">{filters.scope === "all" ? "全部" : "精选"} · {papers.length === scoped.length ? `${scoped.length} 篇` : `${papers.length} / ${scoped.length} 篇`}</span></h2>
+          <div className="reading-actions">
+            <Popover>
+              <PopoverTrigger asChild><Button variant="outline" size="sm"><ListFilter aria-hidden="true" />筛选{activeLabels.length > 0 && <span className="reading-action-count">{activeLabels.length}</span>}</Button></PopoverTrigger>
+              <PopoverContent align="end" className="reading-popover w-96">
+                <Tabs value={filters.scope} onValueChange={(scope) => updateFilters({ scope: scope as ReadingFilters["scope"] })}>
+                  <TabsList aria-label="论文范围" className="w-full"><TabsTrigger value="featured">精选精读 {featuredPapers.length}</TabsTrigger><TabsTrigger value="all">全部论文 {allPapers.length}</TabsTrigger></TabsList>
+                </Tabs>
+                <label className="reading-popover-field"><span>关键词</span><Input value={filters.query} onChange={(event) => updateFilters({ query: event.target.value })} placeholder="标题、作者、摘要、标签" /></label>
+                <div className="reading-popover-row">
+                  <label className="reading-popover-field"><span>研究方法</span>
+                    <Select value={filters.method} onValueChange={(method) => updateFilters({ method })}>
+                      <SelectTrigger className="w-full"><SelectValue /></SelectTrigger>
+                      <SelectContent><SelectItem value="all">全部方法</SelectItem>{METHOD_LABELS.map((label) => <SelectItem value={label} key={label}>{label}</SelectItem>)}<SelectItem value="none">未分类</SelectItem></SelectContent>
+                    </Select>
+                  </label>
+                  {filters.scope === "all" && <label className="reading-popover-field"><span>相关性</span>
+                    <Select value={filters.relevance} onValueChange={(relevance) => updateFilters({ relevance })}>
+                      <SelectTrigger className="w-full"><SelectValue /></SelectTrigger>
+                      <SelectContent><SelectItem value="all">全部</SelectItem><SelectItem value="High">High</SelectItem><SelectItem value="Medium">Medium</SelectItem><SelectItem value="Low">Low</SelectItem></SelectContent>
+                    </Select>
+                  </label>}
+                </div>
+                <div className="reading-popover-row">
+                  <label className="reading-popover-field"><span>起始日期</span><Input type="date" value={filters.dateFrom} onChange={(event) => updateFilters({ dateFrom: event.target.value })} /></label>
+                  <label className="reading-popover-field"><span>截止日期</span><Input type="date" value={filters.dateTo} onChange={(event) => updateFilters({ dateTo: event.target.value })} /></label>
+                </div>
+                {tagCounts.length > 0 && <div className="reading-popover-field"><span>主题标签</span>
+                  <div className="reading-tag-options">{tagCounts.map(([tag, count]) => {
+                    const selected = filters.tags.includes(tag);
+                    return <Button key={tag} type="button" size="xs" variant={selected ? "default" : "outline"} aria-pressed={selected} onClick={() => updateFilters({ tags: selected ? filters.tags.filter((item) => item !== tag) : [...filters.tags, tag] })}>{tag}<small>{count}</small></Button>;
+                  })}</div>
+                </div>}
+                {activeLabels.length > 0 && <Button variant="ghost" size="sm" className="w-full" onClick={clearFilters}>清除筛选</Button>}
+              </PopoverContent>
+            </Popover>
+            <Popover>
+              <PopoverTrigger asChild><Button variant="outline" size="sm"><ArrowUpDown aria-hidden="true" />排序</Button></PopoverTrigger>
+              <PopoverContent align="end" className="reading-popover w-56 p-1">
+                {SORTS.map((option) => <button type="button" role="menuitemradio" aria-checked={sort === option.key} className="reading-option" key={option.key} onClick={() => setSort(option.key)}>{option.label}{sort === option.key && <Check size={14} aria-hidden="true" />}</button>)}
+              </PopoverContent>
+            </Popover>
+            <Popover>
+              <PopoverTrigger asChild><Button variant="outline" size="sm"><Columns3 aria-hidden="true" />属性</Button></PopoverTrigger>
+              <PopoverContent align="end" className="reading-popover w-72">
+                <div className="reading-field-options">{FIELDS.map((field) => <label className="reading-checkbox" key={field.key}><Checkbox checked={fields[field.key]} onCheckedChange={(checked) => setFields((current) => ({ ...current, [field.key]: checked === true }))} />{field.label}</label>)}</div>
+                <Button variant="ghost" size="sm" className="w-full" onClick={() => setFields(DEFAULT_FIELDS)}>恢复默认</Button>
+              </PopoverContent>
+            </Popover>
+            <Button variant="outline" size="sm" onClick={exportCurrentView} disabled={!papers.length}><Download aria-hidden="true" />导出表格</Button>
+            {exportFailed && <span className="export-error" role="status">导出失败，请重试</span>}
+          </div>
+        </div>
+        {activeLabels.length > 0 && <div className="topic-filter-status" role="status" aria-live="polite"><span>当前筛选</span><b>{activeLabels.join(" · ")}</b><Button variant="link" size="xs" onClick={clearFilters}>清除</Button></div>}
+        {!scoped.length ? <div className="empty-state"><b>{filters.scope === "all" ? "本期刊暂未有公开论文" : "本期刊暂未有公开精选"}</b></div>
+          : !papers.length ? <div className="empty-state"><b>没有符合筛选条件的论文</b><Button variant="outline" size="sm" onClick={clearFilters}>清除筛选</Button></div>
+          : sort !== "issue" ? <div className="timeline date-feed">{cards(papers)}</div>
+          : <div className="issue-reading-layout">
+            <nav className="issue-sidebar" aria-label={`${journal.name} Issue 导航`}><div className="issue-sidebar-list">{groups.map((group) => <a className="issue-sidebar-link" href={`#issue-${group.key}`} key={group.key}><span>{issueLabel(group)}</span><small>{group.papers.length}</small></a>)}</div></nav>
+            <div className="issue-groups">{groups.map((group) => <section className="issue-group" id={`issue-${group.key}`} key={group.key}><header className="issue-group-heading"><h3>{issueLabel(group)}</h3><span>{group.papers.length} 篇</span></header><div className="timeline">{cards(group.papers)}</div></section>)}</div>
+          </div>}
       </section>
   </div>;
 }

@@ -3,6 +3,7 @@ import path from "node:path";
 import type { HotspotsData, ManifestData, GraphData, TrendItem, TopicDetail } from "../types/hotspot";
 import type { Journal } from "../types/journal";
 import type { Paper } from "../types/paper";
+import { normalizeMethod } from "./methods";
 
 /**
  * Build-time readers for the static JSON snapshots in `public/data/`.
@@ -44,7 +45,7 @@ function pickPaper(raw: Paper): Paper {
     id, title, title_zh, authors, institutions, journal, published_date, source_url, doi,
     relevance, score, abstract, abstract_zh, summary, reason, tags, volume, issue, method,
   } = raw;
-  const paper: Paper = { id, title, title_zh, authors, institutions, journal, published_date, source_url, doi, relevance, score, abstract, abstract_zh, summary, reason, tags, volume, issue, method };
+  const paper: Paper = { id, title, title_zh, authors, institutions, journal, published_date, source_url, doi, relevance, score, abstract, abstract_zh, summary, reason, tags, volume, issue, method: normalizeMethod(method) };
   // Strip `undefined` entries so they don't bloat the serialized payload.
   return Object.fromEntries(Object.entries(paper).filter(([, v]) => v !== undefined)) as Paper;
 }
