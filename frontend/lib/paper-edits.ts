@@ -48,6 +48,18 @@ export function applyEdit(paper: Paper, edit: PaperEdit | undefined): EditedPape
 
 const PAGE_SIZE = 1000;
 
+/** Connections to Supabase from some networks drop requests now and then; retry before giving up. */
+async function withRetry<T>(task: () => Promise<T>, attempts = 3): Promise<T> {
+  for (let attempt = 1; ; attempt += 1) {
+    try {
+      return await task();
+    } catch (error) {
+      if (attempt >= attempts) throw error;
+      await new Promise((resolve) => setTimeout(resolve, attempt * 1000));
+    }
+  }
+}
+
 async function loadAll(): Promise<PaperEdit[]> {
   const rows: PaperEdit[] = [];
   for (let from = 0; supabase; from += PAGE_SIZE) {
@@ -74,25 +86,30 @@ export function usePaperEdits() {
   const [status, setStatus] = useState<EditsStatus>("loading");
   const [edits, setEdits] = useState<Record<string, PaperEdit>>({});
   const [saveFailed, setSaveFailed] = useState(false);
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
     if (!ready) return;
     setEdits({});
-    if (!supabase || !userId) { setStatus("visitor"); return; }
+    const client = supabase;
+    if (!client || !userId) { setStatus("visitor"); return; }
     let alive = true;
     setStatus("loading");
-    (async () => {
-      const { data: isMember, error } = await supabase.rpc("is_member");
+    withRetry(async () => {
+      const { data: isMember, error } = await client.rpc("is_member");
       if (error) throw error;
+      return isMember ? await loadAll() : null;
+    }).then((rows) => {
       if (!alive) return;
-      if (!isMember) { setStatus("outsider"); return; }
-      const rows = await loadAll();
-      if (!alive) return;
+      if (!rows) { setStatus("outsider"); return; }
       setEdits(Object.fromEntries(rows.map((row) => [row.doi, row])));
       setStatus("member");
-    })().catch(() => alive && setStatus("unavailable"));
+    }).catch((error) => {
+      console.error("读取组内修改失败", error);
+      if (alive) setStatus("unavailable");
+    });
     return () => { alive = false; };
-  }, [ready, userId]);
+  }, [ready, userId, attempt]);
 
   const store = useCallback((row: PaperEdit) => setEdits((current) => ({ ...current, [row.doi]: row })), []);
 
@@ -127,5 +144,7 @@ export function usePaperEdits() {
     return row ? { saved: row } : { failed: true };
   }, [save, store]);
 
-  return { status, edits, canEdit: status === "member", saveFailed, save, saveNote };
+  const retry = useCallback(() => setAttempt((current) => current + 1), []);
+
+  return { status, edits, canEdit: status === "member", saveFailed, save, saveNote, retry };
 }

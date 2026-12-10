@@ -4,5 +4,5 @@
  * service_role / secret key here. Empty values turn group editing off.
  * The keep-alive workflow reads these two lines.
  */
-export const SUPABASE_URL = "";
-export const SUPABASE_PUBLISHABLE_KEY = "";
+export const SUPABASE_URL = "https://yswqzbdpgkfrfsmatgth.supabase.co";
+export const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_KeBYvwCuxzJrSUgPY_LW2Q_S9L7HZmu";

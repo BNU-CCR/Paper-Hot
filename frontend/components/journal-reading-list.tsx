@@ -238,7 +238,7 @@ export function JournalReadingList({ journal, featuredPapers, allPapers }: Journ
   const [sort, setSort] = useStoredState<SortKey>("paper-hot-reading-sort", "date-desc");
   const [fields, setFields] = useStoredState<FieldVisibility>("paper-hot-reading-fields", DEFAULT_FIELDS);
   const [exportFailed, setExportFailed] = useState(false);
-  const { status, edits, canEdit, saveFailed, save, saveNote } = usePaperEdits();
+  const { status, edits, canEdit, saveFailed, save, saveNote, retry } = usePaperEdits();
   // Notes are only readable by members, so a saved "has note" filter is ignored for others.
   const filters = useMemo(() => (canEdit ? storedFilters : { ...storedFilters, hasNote: false }), [canEdit, storedFilters]);
   const updateFilters = (patch: Partial<ReadingFilters>) => setFilters((current) => ({ ...current, ...patch }));
@@ -327,7 +327,7 @@ export function JournalReadingList({ journal, featuredPapers, allPapers }: Journ
             {exportFailed && <span className="export-error" role="status">导出失败，请重试</span>}
           </div>
         </div>
-        {status === "unavailable" && <div className="topic-filter-status" role="status">笔记服务暂不可用，当前为只读</div>}
+        {status === "unavailable" && <div className="topic-filter-status" role="status">笔记服务暂不可用，当前为只读<Button variant="link" size="xs" onClick={retry}>重试</Button></div>}
         {status === "outsider" && <div className="topic-filter-status" role="status">当前 GitHub 账号不在 BNU-CCR 成员名单中，只能浏览</div>}
         {saveFailed && <div className="topic-filter-status edit-error" role="alert">修改保存失败，请重试</div>}
         {activeLabels.length > 0 && <div className="topic-filter-status" role="status" aria-live="polite"><span>当前筛选</span><b>{activeLabels.join(" · ")}</b><Button variant="link" size="xs" onClick={clearFilters}>清除</Button></div>}

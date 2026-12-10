@@ -73,7 +73,10 @@ alter table public.paper_edits enable row level security;
 -- members has no policies: not readable or writable through the API at all.
 revoke all on public.members from anon, authenticated;
 revoke all on public.paper_edits from anon;
-revoke delete on public.paper_edits from authenticated;
+-- Supabase grants API roles everything by default; keep only what the site uses.
+-- TRUNCATE in particular would bypass RLS. RLS below limits the rest to members.
+revoke delete, truncate, references, trigger on public.paper_edits from authenticated;
+grant select, insert, update on public.paper_edits to authenticated;
 
 drop policy if exists "members read edits" on public.paper_edits;
 create policy "members read edits" on public.paper_edits
