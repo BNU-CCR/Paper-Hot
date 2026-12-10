@@ -16,7 +16,7 @@
    - Site URL：`https://bnu-ccr.github.io/Paper-Hot/`
    - Redirect URLs 添加：`https://bnu-ccr.github.io/Paper-Hot/**`、`http://localhost:3000/**`、`http://127.0.0.1:4173/**`
 6. **建表和权限**：SQL Editor → New query，粘贴 [`supabase/schema.sql`](../supabase/schema.sql) 的全部内容，然后 Run。这个脚本可以重复执行。
-7. **导入成员名单**：在仓库根目录运行 `supabase/members.sh > .local/supabase-members.sql`，再把生成的文件内容粘贴到 SQL Editor 里执行。
+7. **导入成员名单**：在仓库根目录运行 `supabase/members.sh`，它会生成 `.local/supabase-members.sql`（失败时不会覆盖旧文件）。把这个文件的内容粘贴到 SQL Editor 里执行，再运行 `select count(*) from public.members;` 核对人数。
 8. **把公开配置写进前端**：Project Settings → API Keys，复制 Project URL 和 Publishable key（如果只有旧版，就用 `anon` key），填入 `frontend/lib/supabase-config.ts`。
 
 Publishable / anon key 本来就是公开的，数据安全靠 `schema.sql` 里的行级权限（RLS）保证。`service_role` / secret key 不要放进前端，也不要提交到仓库。
