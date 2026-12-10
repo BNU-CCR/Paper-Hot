@@ -6,8 +6,10 @@ import { useMemo, useState } from "react";
 import * as XLSX from "xlsx";
 import { useStoredState } from "../hooks/use-stored-state";
 import { METHOD_LABELS } from "../lib/methods";
+import { applyEdit, paperKey, usePaperEdits, type EditedPaper, type EditPatch, type NoteSaveResult } from "../lib/paper-edits";
 import type { Journal } from "../types/journal";
 import type { Paper } from "../types/paper";
+import { MethodEditor, NoteEditor, TagsEditor } from "./paper-editors";
 import { Button } from "./ui/button";
 import { Checkbox } from "./ui/checkbox";
 import { Input } from "./ui/input";
@@ -16,16 +18,16 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from ".
 import { Tabs, TabsList, TabsTrigger } from "./ui/tabs";
 
 function asText(value: unknown): string { return Array.isArray(value) ? value.join(", ") : String(value || ""); }
-function paperTime(paper: Paper): number {
+function paperTime(paper: EditedPaper): number {
   const time = Date.parse(paper.published_date || "");
   return Number.isFinite(time) ? time : 0;
 }
-function titleKey(paper: Paper): string { return (paper.title || "").replace(/^[^\p{L}\p{N}]+/u, ""); }
+function titleKey(paper: EditedPaper): string { return (paper.title || "").replace(/^[^\p{L}\p{N}]+/u, ""); }
 
 // ── Card fields ──
 // Original title, DOI and source link are always shown; every other field can be toggled.
 
-type FieldKey = "title_zh" | "authors" | "institutions" | "published_date" | "volume_issue" | "relevance" | "method" | "tags" | "summary" | "reason" | "abstract" | "abstract_zh";
+type FieldKey = "title_zh" | "authors" | "institutions" | "published_date" | "volume_issue" | "relevance" | "method" | "tags" | "summary" | "reason" | "abstract" | "abstract_zh" | "note";
 type FieldVisibility = Record<FieldKey, boolean>;
 
 const FIELDS: Array<{ key: FieldKey; label: string; visible: boolean }> = [
@@ -41,10 +43,11 @@ const FIELDS: Array<{ key: FieldKey; label: string; visible: boolean }> = [
   { key: "reason", label: "推荐理由", visible: false },
   { key: "abstract", label: "原文摘要", visible: false },
   { key: "abstract_zh", label: "中文摘要", visible: false },
+  { key: "note", label: "笔记", visible: true },
 ];
 const DEFAULT_FIELDS = Object.fromEntries(FIELDS.map((field) => [field.key, field.visible])) as FieldVisibility;
 
-function exportColumns(paper: Paper, key: FieldKey): Record<string, string> {
+function exportColumns(paper: EditedPaper, key: FieldKey): Record<string, string> {
   switch (key) {
     case "title_zh": return { "中文标题": paper.title_zh || "" };
     case "authors": return { "作者": asText(paper.authors) };
@@ -58,16 +61,17 @@ function exportColumns(paper: Paper, key: FieldKey): Record<string, string> {
     case "reason": return { "推荐理由": paper.reason || "" };
     case "abstract": return { "原文摘要": paper.abstract || "" };
     case "abstract_zh": return { "中文摘要": paper.abstract_zh || "" };
+    case "note": return { "笔记": paper.note || "" };
   }
 }
 
-const WIDE_COLUMNS = new Set(["英文标题", "中文标题", "AI 总结", "推荐理由", "原文摘要", "中文摘要"]);
+const WIDE_COLUMNS = new Set(["英文标题", "中文标题", "AI 总结", "推荐理由", "原文摘要", "中文摘要", "笔记"]);
 
 function safeFilePart(value: string): string {
   return value.replace(/[\\/:*?"<>|]/g, "-").replace(/\s+/g, " ").trim();
 }
 
-function exportPapers(papers: Paper[], fields: FieldVisibility, journalName: string): void {
+function exportPapers(papers: EditedPaper[], fields: FieldVisibility, journalName: string): void {
   const visible = FIELDS.filter((field) => fields[field.key]).map((field) => field.key);
   const rows = papers.map((paper) => ({
     "英文标题": paper.title || "",
@@ -102,8 +106,9 @@ interface ReadingFilters {
   tags: string[];
   dateFrom: string;
   dateTo: string;
+  hasNote: boolean;
 }
-const DEFAULT_FILTERS: ReadingFilters = { scope: "featured", query: "", method: "all", relevance: "all", tags: [], dateFrom: "", dateTo: "" };
+const DEFAULT_FILTERS: ReadingFilters = { scope: "featured", query: "", method: "all", relevance: "all", tags: [], dateFrom: "", dateTo: "", hasNote: false };
 
 type SortKey = "date-desc" | "date-asc" | "issue" | "title";
 const SORTS: Array<{ key: SortKey; label: string }> = [
@@ -113,22 +118,23 @@ const SORTS: Array<{ key: SortKey; label: string }> = [
   { key: "title", label: "标题首字母 A–Z" },
 ];
 
-function sortPapers(papers: Paper[], sort: SortKey): Paper[] {
+function sortPapers(papers: EditedPaper[], sort: SortKey): EditedPaper[] {
   if (sort === "title") return [...papers].sort((a, b) => titleKey(a).localeCompare(titleKey(b), "en", { sensitivity: "base", numeric: true }));
   if (sort === "date-asc") return [...papers].sort((a, b) => paperTime(a) - paperTime(b));
   return [...papers].sort((a, b) => paperTime(b) - paperTime(a));
 }
 
-function matchesFilters(paper: Paper, filters: ReadingFilters): boolean {
+function matchesFilters(paper: EditedPaper, filters: ReadingFilters): boolean {
   if (filters.method === "none" ? paper.method : filters.method !== "all" && paper.method !== filters.method) return false;
   if (filters.scope === "all" && filters.relevance !== "all" && paper.relevance !== filters.relevance) return false;
+  if (filters.hasNote && !paper.note) return false;
   if (filters.tags.length && !(paper.tags || []).some((tag) => filters.tags.includes(tag))) return false;
   const date = (paper.published_date || "").slice(0, 10);
   if (filters.dateFrom && (!date || date < filters.dateFrom)) return false;
   if (filters.dateTo && (!date || date > filters.dateTo)) return false;
   const needle = filters.query.trim().toLowerCase();
   if (!needle) return true;
-  return [paper.title, paper.title_zh, asText(paper.authors), asText(paper.institutions), paper.abstract, paper.abstract_zh, paper.summary, paper.reason, asText(paper.tags), paper.method]
+  return [paper.title, paper.title_zh, asText(paper.authors), asText(paper.institutions), paper.abstract, paper.abstract_zh, paper.summary, paper.reason, asText(paper.tags), paper.method, paper.note]
     .join(" ").toLowerCase().includes(needle);
 }
 
@@ -139,6 +145,7 @@ function activeFilterLabels(filters: ReadingFilters): string[] {
   if (filters.scope === "all" && filters.relevance !== "all") labels.push(filters.relevance);
   if (filters.tags.length) labels.push(filters.tags.join("、"));
   if (filters.dateFrom || filters.dateTo) labels.push(`${filters.dateFrom || "…"} 至 ${filters.dateTo || "…"}`);
+  if (filters.hasNote) labels.push("有笔记");
   return labels;
 }
 
@@ -146,10 +153,10 @@ interface IssueGroup {
   key: string;
   volume: string;
   issue: string;
-  papers: Paper[];
+  papers: EditedPaper[];
 }
 
-function issueGroups(papers: Paper[]): IssueGroup[] {
+function issueGroups(papers: EditedPaper[]): IssueGroup[] {
   const groups = new Map<string, IssueGroup>();
   papers.forEach((paper) => {
     const volume = String(paper.volume || "").trim();
@@ -179,18 +186,24 @@ function PaperField({ label, children, lang }: { label: string; children: string
   return <div className="paper-field"><span className="paper-field-label">{label}</span><p lang={lang}>{children}</p></div>;
 }
 
-function JournalPaperCard({ paper, fields }: { paper: Paper; fields: FieldVisibility }) {
+interface CardEditing {
+  canEdit: boolean;
+  save: (doi: string, patch: EditPatch) => Promise<unknown>;
+  saveNote: (doi: string, note: string, baseAt: string | null, force?: boolean) => Promise<NoteSaveResult>;
+}
+
+function JournalPaperCard({ paper, fields, editing }: { paper: EditedPaper; fields: FieldVisibility; editing: CardEditing }) {
+  const doi = paperKey(paper);
   const showTitleZh = fields.title_zh && paper.title_zh && paper.title_zh !== paper.title;
   const showRelevance = fields.relevance && paper.relevance;
   const showMethod = fields.method;
   const showDate = fields.published_date && paper.published_date;
   const showIssue = fields.volume_issue && paper.issue;
-  const tags = fields.tags ? paper.tags || [] : [];
   return <article className="paper-card">
     {(showRelevance || showMethod || showDate || showIssue) && <div className="paper-topline">
       <span className="paper-topline-badges">
         {showRelevance && <span className={`badge ${String(paper.relevance).toLowerCase()}`}>{paper.relevance}</span>}
-        {showMethod && <span className="tag method-tag" title="研究方法">{paper.method || "未分类"}</span>}
+        {showMethod && <MethodEditor method={paper.method} aiMethod={paper.source.method} edit={paper.edit} canEdit={editing.canEdit} onSave={(method) => void editing.save(doi, { method })} />}
       </span>
       <span className="paper-topline-badges">
         {showIssue && <span>{paper.volume ? `Vol. ${paper.volume} · ` : ""}Issue {paper.issue}</span>}
@@ -205,7 +218,8 @@ function JournalPaperCard({ paper, fields }: { paper: Paper; fields: FieldVisibi
     {fields.reason && paper.reason && <PaperField label="推荐理由">{paper.reason}</PaperField>}
     {fields.abstract && paper.abstract && <PaperField label="原文摘要" lang="en">{paper.abstract}</PaperField>}
     {fields.abstract_zh && paper.abstract_zh && <PaperField label="中文摘要" lang="zh-CN">{paper.abstract_zh}</PaperField>}
-    {tags.length > 0 && <div className="paper-tags">{tags.map((tag) => <span className="tag" key={tag}>{tag}</span>)}</div>}
+    {fields.tags && <TagsEditor tags={paper.tags || []} edit={paper.edit} canEdit={editing.canEdit} onSave={(tags) => void editing.save(doi, { tags })} />}
+    {fields.note && <NoteEditor doi={doi} edit={paper.edit} canEdit={editing.canEdit} onSave={editing.saveNote} />}
     <div className="paper-links">{paper.doi && <a href={`https://doi.org/${encodeURIComponent(paper.doi)}`} target="_blank" rel="noreferrer">DOI <ExternalLink size={13} /></a>}{paper.source_url && <a href={paper.source_url} target="_blank" rel="noreferrer">原文 <ExternalLink size={13} /></a>}</div>
   </article>;
 }
@@ -224,9 +238,11 @@ export function JournalReadingList({ journal, featuredPapers, allPapers }: Journ
   const [sort, setSort] = useStoredState<SortKey>("paper-hot-reading-sort", "date-desc");
   const [fields, setFields] = useStoredState<FieldVisibility>("paper-hot-reading-fields", DEFAULT_FIELDS);
   const [exportFailed, setExportFailed] = useState(false);
+  const { status, edits, canEdit, saveFailed, save, saveNote } = usePaperEdits();
   const updateFilters = (patch: Partial<ReadingFilters>) => setFilters((current) => ({ ...current, ...patch }));
 
-  const scoped = filters.scope === "all" ? allPapers : featuredPapers;
+  const scopeSource = filters.scope === "all" ? allPapers : featuredPapers;
+  const scoped = useMemo(() => scopeSource.map((paper) => applyEdit(paper, edits[paperKey(paper)])), [scopeSource, edits]);
   const tagCounts = useMemo(() => {
     const count = new Map<string, number>();
     scoped.forEach((paper) => (paper.tags || []).forEach((tag) => count.set(tag, (count.get(tag) || 0) + 1)));
@@ -247,7 +263,8 @@ export function JournalReadingList({ journal, featuredPapers, allPapers }: Journ
     }
   };
 
-  const cards = (list: Paper[]) => list.map((paper) => <JournalPaperCard paper={paper} fields={fields} key={paper.id || paper.title} />);
+  const editing: CardEditing = { canEdit, save, saveNote };
+  const cards = (list: EditedPaper[]) => list.map((paper) => <JournalPaperCard paper={paper} fields={fields} editing={editing} key={paper.id || paper.title} />);
 
   return <div className="main journal-reading-main">
       <Link className="back-to-library" href="/journals/"><ArrowLeft size={16} /> 返回期刊书库</Link>
@@ -287,12 +304,13 @@ export function JournalReadingList({ journal, featuredPapers, allPapers }: Journ
                     return <Button key={tag} type="button" size="xs" variant={selected ? "default" : "outline"} aria-pressed={selected} onClick={() => updateFilters({ tags: selected ? filters.tags.filter((item) => item !== tag) : [...filters.tags, tag] })}>{tag}<small>{count}</small></Button>;
                   })}</div>
                 </div>}
+                {canEdit && <label className="reading-checkbox"><Checkbox checked={filters.hasNote} onCheckedChange={(checked) => updateFilters({ hasNote: checked === true })} />只看有笔记的论文</label>}
                 {activeLabels.length > 0 && <Button variant="ghost" size="sm" className="w-full" onClick={clearFilters}>清除筛选</Button>}
               </PopoverContent>
             </Popover>
             <Popover>
               <PopoverTrigger asChild><Button variant="outline" size="sm"><ArrowUpDown aria-hidden="true" />排序</Button></PopoverTrigger>
-              <PopoverContent align="end" className="reading-popover w-56 p-1">
+              <PopoverContent align="end" className="reading-menu w-56">
                 {SORTS.map((option) => <button type="button" role="menuitemradio" aria-checked={sort === option.key} className="reading-option" key={option.key} onClick={() => setSort(option.key)}>{option.label}{sort === option.key && <Check size={14} aria-hidden="true" />}</button>)}
               </PopoverContent>
             </Popover>
@@ -307,6 +325,8 @@ export function JournalReadingList({ journal, featuredPapers, allPapers }: Journ
             {exportFailed && <span className="export-error" role="status">导出失败，请重试</span>}
           </div>
         </div>
+        {status === "unavailable" && <div className="topic-filter-status" role="status">笔记服务暂不可用，当前为只读</div>}
+        {saveFailed && <div className="topic-filter-status edit-error" role="alert">修改保存失败，请重试</div>}
         {activeLabels.length > 0 && <div className="topic-filter-status" role="status" aria-live="polite"><span>当前筛选</span><b>{activeLabels.join(" · ")}</b><Button variant="link" size="xs" onClick={clearFilters}>清除</Button></div>}
         {!scoped.length ? <div className="empty-state"><b>{filters.scope === "all" ? "本期刊暂未有公开论文" : "本期刊暂未有公开精选"}</b></div>
           : !papers.length ? <div className="empty-state"><b>没有符合筛选条件的论文</b><Button variant="outline" size="sm" onClick={clearFilters}>清除筛选</Button></div>

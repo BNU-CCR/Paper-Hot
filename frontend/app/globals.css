@@ -98,3 +98,18 @@
 .paper-field-label{display:block;margin-bottom:2px;color:var(--muted-foreground);font-size:.72rem;font-weight:600}
 .paper-field p{margin:0;font-size:.9rem;line-height:1.7}
 .empty-state .button,.empty-state button{justify-self:center;margin-top:8px}
+.journal-reading-main .paper-tags{align-items:center;gap:6px}
+.journal-reading-main .paper-tags .tag{display:inline-flex;align-items:center;gap:2px;padding:1px 8px;border:1px solid var(--border);border-radius:999px;font-size:.78rem;line-height:1.6}
+.tag-editable button{display:inline-grid;place-items:center;margin-right:-4px;padding:2px;border-radius:999px;color:var(--muted-foreground);cursor:pointer}
+.tag-editable button:hover{background:var(--accent);color:var(--foreground)}
+.tag-input{width:120px;height:26px;font-size:.78rem}
+.method-tag-button{gap:4px;border:0;cursor:pointer}
+.edit-meta{color:var(--muted-foreground);font-size:.72rem}
+.edit-restore{display:grid;gap:4px;margin-top:4px;padding:8px 6px 2px;border-top:1px solid var(--border)}
+.edit-restore-inline{display:inline-flex;align-items:center;gap:4px}
+.paper-note textarea{margin-top:2px;font-size:.88rem}
+.paper-note-text{white-space:pre-wrap}
+.note-status{display:flex;align-items:center;gap:4px;margin-top:4px;font-size:.75rem}
+.note-conflict,.edit-error{color:var(--destructive)}
+.reading-menu{display:grid;gap:2px;padding:4px}
+.paper-card [data-slot=button],.edit-restore [data-slot=button]{font-size:.75rem}
