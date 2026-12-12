@@ -120,3 +120,9 @@ The registration script is committed for reuse, but it should be run manually wh
 ## Longer-Term Production Option
 
 For stronger durability and concurrent editorial use, move SQLite state to a hosted database. The current cache-backed Action is intentionally simple and recoverable, but GitHub does not guarantee Actions cache as permanent storage.
+
+## Download a working database snapshot
+
+Run `python backend/scripts/pull_cloud_database.py` from the repository root with OpenSSL 3 and a recent authenticated GitHub CLI that returns the workflow URL. This manually starts `export-database.yml` on main. It needs workflow dispatch access and an existing database cache. No API keys are needed locally.
+
+The workflow receives a temporary public certificate. It verifies the SQLite database, compresses and encrypts it, then uploads only the encrypted file with one-day retention. The script waits for the run, decrypts locally, checks SQLite integrity and saves a private copy plus SHA-256 in `.local/cloud-db/`. It leaves `backend/data/papers.db` untouched. Keep the local database private. If the command is interrupted, run it again because the temporary private key is discarded on exit.
