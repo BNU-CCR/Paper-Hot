@@ -2,7 +2,7 @@
   {
     "id": 2349,
     "title": "Las redes sociales del deporte español: Interacción y compromiso digital con las federaciones deportivas",
-    "title_zh": null,
+    "title_zh": "西班牙体育的社交网络：与体育联合会的数字互动与参与度",
     "authors": [
       "Carlos Ballesteros"
     ],
@@ -14,7 +14,7 @@
     "relevance": "High",
     "score": null,
     "abstract": "Purpose: It has been shown that the most professionalized sports organizations use social media as a corporate communication tool to enhance audience engagement. However, the online activity of sports federations has received only limited scholarly attention. This study examines the use of social media by all Spanish national sports federations and explores whether their resources and organizational structure are significantly associated with their digital performance. The aim is to determine whether these offline factors are statistically related to indicators of online presence and activity. Methodology: A content analysis was conducted on the 35,706 messages published by the 66 national sports federations across their 234 Facebook, X, Instagram, YouTube and TikTok accounts over a three month period. Messages were captured automatically and examined using a codebook based on an extensive literature review, incorporating interaction and engagement variables. Descriptive and inferential statistical analyses were performed. Results: On average, Spanish sports federations display intense activity on their social media platforms, attracting more than ten million followers who generate over 130,000 daily interactions. Substantial differences were found across federations for all variables analysed. Novelty. Conclusions: Major sports federations, despite having more resources and larger audiences, show lower relative levels of digital engagement, whereas smaller federations maintain more engaged online communities.",
-    "abstract_zh": null,
+    "abstract_zh": "目的：研究已表明，专业化程度最高的体育组织会将社交媒体用作企业传播工具，以提升受众参与度。然而，体育联合会的线上活动仅受到有限的学术关注。本研究考察了所有西班牙国家级体育联合会对社交媒体的使用情况，并探讨其资源和组织结构是否与数字绩效显著相关。研究旨在确定这些线下因素是否与线上影响力和活动指标存在统计关联。方法：本研究对 66 个国家级体育联合会在 234 个 Facebook、X、Instagram、YouTube 和 TikTok 账号上、为期三个月发布的 35,706 条消息进行了内容分析。研究人员自动采集消息，并依据广泛的文献综述编制编码手册进行分析，其中纳入了互动和参与度变量。研究采用了描述性统计分析和推论统计分析。结果：西班牙体育联合会平均在社交媒体平台上十分活跃，吸引了超过一千万名关注者，每日产生逾 130,000 次互动。各联合会在所有分析变量上均存在显著差异。创新性。结论：尽管大型体育联合会拥有更多资源和更广泛的受众，其相对数字参与度却较低；相比之下，规模较小的联合会拥有参与度更高的线上社群。",
     "summary": "研究西班牙66个国家体育联合会在Facebook、X、Instagram、YouTube和TikTok的234个账号三个月内发布的35,706条信息，自动抓取并进行内容与统计分析，考察组织资源结构与线上互动、参与度指标的关系，发现大型联合会相对参与度反而较低。",
     "reason": "自动化采集多平台3.5万条社媒信息，量化分析体育联合会数字互动，属计算传播研究",
     "tags": [
@@ -37,7 +37,7 @@
   {
     "id": 2348,
     "title": "Platforms or content? How social media shapes adolescents’ acceptance of discrimination",
-    "title_zh": null,
+    "title_zh": "平台还是内容？社交媒体如何影响青少年对歧视的接受程度",
     "authors": [
       "Lise-Lore Steeman",
       "David De Coninck",
@@ -52,8 +52,8 @@
     "published_date": "2026-12-10",
     "relevance": "Medium",
     "score": null,
-    "abstract": "",
-    "abstract_zh": null,
+    "abstract": "Moving beyond traditional measures of ‘screen time’, this study explores how platform-specific social media usage and exposure to content themes shape adolescents’ moral evaluations of discrimination. Using survey data from 762 secondary school students in Belgium, we estimated linear regression models to examine discrimination acceptance across six identity dimensions: ethnicity, religion, age, gender identity, sexual orientation, and disability. Results show that platform and content matter, but not uniformly. Facebook use was linked to higher acceptance of discrimination, while X use was associated with lower acceptance. Exposure to educational and sports content was linked to lower acceptance, while exposure to gaming content was associated with higher acceptance of discrimination. Interactions further demonstrated that content moderated platform use, underscoring the need to study platforms and content jointly. These findings highlight the importance of considering both platforms and content to understand how social media environments shape adolescents’ moral evaluations of discrimination.",
+    "abstract_zh": "超越传统的“屏幕使用时间”指标，本研究探讨了平台特定的社交媒体使用方式以及接触不同主题内容的情况，如何影响青少年对歧视的道德评价。我们使用比利时 762 名中学生的调查数据，估计线性回归模型，考察他们对六个身份维度中歧视的接受程度：族裔、宗教、年龄、性别认同、性取向和残障。结果表明，平台和内容均有影响，但影响并不一致。使用 Facebook 与更高的歧视接受度相关，而使用 X 则与更低的接受度相关。接触教育和体育内容与更低的歧视接受度相关，而接触游戏内容则与更高的歧视接受度相关。交互作用分析进一步表明，内容会调节平台使用的影响，凸显了将平台与内容结合起来研究的必要性。这些发现强调，要理解社交媒体环境如何影响青少年对歧视的道德评价，必须同时考量平台与内容。",
     "summary": "论文探讨社交媒体平台或内容如何影响青少年对歧视的接受度，属于社交媒体效果研究，但缺少摘要与方法信息。",
     "reason": "主题涉及社交媒体对青少年歧视接受度的影响，但无摘要、未体现计算方法。",
     "tags": [
@@ -74,7 +74,7 @@
   {
     "id": 2347,
     "title": "Mediation analysis with “treatment” (X) by mediator (M) interaction: counterfactuals, computations, and complications, theoretical or otherwise",
-    "title_zh": null,
+    "title_zh": "含中介变量（M）与“处理”（X）交互作用的中介分析：反事实、计算与复杂性（理论层面及其他方面）",
     "authors": [
       "Andrew F. Hayes"
     ],
@@ -86,7 +86,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "Mediation analysis is a staple analytical tool in communication and other behavioral sciences. Users of mediation analysis typically assume no “treatment” (X) by mediator (M) interaction. When this assumption is not justified, the counterfactual approach can be used to elegantly handle X by M interaction, but this approach is not widely known or adopted. In this article, I provide a primer on mediation analysis from a counterfactual perspective allowing X by M interaction using an example from an experimental study on the effects of comedy in education-entertainment. I show how indirect, direct, and total effects of X are derived and interpreted and illustrate using statistical software, with an emphasis on implementation in the PROCESS macro. I end with a discussion of some of the complications produced by allowing X by M interaction and whether one should assume the absence or presence of such interaction when conducting a mediation analysis.",
-    "abstract_zh": null,
+    "abstract_zh": "中介分析是传播学及其他行为科学领域中的一种基础分析工具。中介分析的使用者通常假定“处理”（X）与中介变量（M）之间不存在交互作用。当这一假设缺乏依据时，可以采用反事实方法优雅地处理 X 与 M 的交互作用，但这种方法尚未广为人知或得到普遍应用。本文以一项探讨教育娱乐中喜剧效果的实验研究为例，从允许 X 与 M 存在交互作用的反事实视角出发，对中介分析作入门介绍。我将说明如何推导和解释 X 的间接效应、直接效应和总效应，并展示如何使用统计软件进行分析，重点介绍在 PROCESS 宏中的实现。最后，我讨论允许 X 与 M 存在交互作用所带来的一些复杂问题，以及进行中介分析时应假定这种交互作用不存在还是存在。",
     "summary": "本文介绍允许处理变量与中介变量交互的反事实中介分析，推导间接、直接和总效应，并演示PROCESS宏实现及相关复杂问题。",
     "reason": "纯统计方法论文章，无计算传播或实质传播议题，虽发表于传播期刊但不属本领域。",
     "tags": [
@@ -3773,7 +3773,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "Does the target of speech shape public support for hate speech laws? Regulating hate speech is controversial, partly because partisans are assumed to disagree over which groups such laws should protect. This article conducts a comprehensive test of how support for hate speech laws varies across partisan lines when speech targets ethnic, religious, gender, or political groups. Based on conjoint experiments in Denmark and the United States, the results show that support for regulation increases by up to 32% points when severity increases from “incivility” to “incitement to violence.” Target characteristics increase support for regulation by up to 6.3% points and exert the strongest effects when speech targets ethnic and religious groups rather than gender or political groups. These effects persist when severity is held constant and are broadly stable across severity levels. They are also heterogeneous across partisan groups, mostly ranging from 3 to 7.2% points, with one exception reaching 11.9% points. In neither country are partisans more willing to regulate hate speech targeting their political opponents than hate speech targeting their political allies. Overall, severity has the strongest effect on support for hate speech regulation, while target characteristics have smaller, heterogeneous effects that are largest when speech targets ethnic or religious groups.",
-    "abstract_zh": "",
+    "abstract_zh": "言论的攻击对象会影响公众对仇恨言论法律的支持吗？仇恨言论监管颇具争议，部分原因在于，人们普遍认为不同党派对这类法律应保护哪些群体存在分歧。本文全面检验了当言论针对族裔、宗教、性别或政治群体时，不同党派对仇恨言论法律的支持程度如何变化。基于在丹麦和美国开展的联合实验，结果显示，当严重程度从“失礼言论”升至“煽动暴力”时，对监管的支持度最多提高32个百分点。攻击对象的特征最多使监管支持度提高6.3个百分点；与性别群体或政治群体相比，言论针对族裔群体和宗教群体时，这些特征的影响最强。在严重程度保持不变时，这些影响依然存在，并且在不同严重程度下总体稳定。不同党派群体受到的影响也存在差异，幅度大多介于3至7.2个百分点之间，只有一项例外达到11.9个百分点。在这两个国家，党派成员都不会比起针对本党政治盟友的仇恨言论，更愿意监管针对政治对手的仇恨言论。总体而言，严重程度对仇恨言论监管支持度的影响最大；攻击对象特征的影响较小且因群体而异，而当言论针对族裔或宗教群体时，这种影响最为显著。",
     "summary": "论文考察仇恨言论规制目标对象的特征（如群体身份）如何影响公众对仇恨言论法的支持程度，属政治传播中的公众态度研究",
     "reason": "研究公众对仇恨言论法支持度，属传统调查实验，无计算传播议题或方法",
     "tags": [
@@ -5332,7 +5332,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "Brazil constitutes an important case for comparative study of trust in voting technology: a compulsory electorate of over 150 million has voted through electronic voting machines (EVMs) introduced in 1996 and universal since 2000, amid partisan contestation in 2018 and 2022. Covariance-based structural equation modeling of a 415-voter Brazilian survey tests a model in which structural assurance (SA) drives a second-order Trust construct shaping attitudes toward paper ballots (substitution), EVMs (direct affirmation), and internet voting (trust-transfer spillover). SA and Trust prove statistically distinct yet converge to near-unity, motivating a domain-bounded theoretical extension, termed the institutional dissolution of trust: in mature, comprehensively scaled, mandatory regimes, structural assurance and trusting beliefs form a unified judgment. Downstream mechanisms operate as theorized, with attenuated spillover. A secondary test of the distinction between initial trust formation and recurrent trust maintenance shows that pre-1996 paper-ballot experience has no effect on EVM trust, robust to within-cohort age decomposition and engagement controls, whereas problems experienced while voting accompany lower trust and assurance. The evidence validates that distinction and the sociotechnical premise that technological trustworthiness matters but cannot alone secure trust, and positions Brazil as informative for comparative scholarship on long-running e-voting regimes.",
-    "abstract_zh": "",
+    "abstract_zh": "巴西是比较研究投票技术信任的重要案例：在2018年和2022年党派争议此起彼伏之际，超过1.5亿名选民依法强制参加投票，使用的是1996年引入、并自2000年起普及的电子投票机（EVM）。基于一项涵盖415名巴西选民的调查，研究采用基于协方差的结构方程模型，检验了这样一个模型：结构保障（SA）驱动二阶信任构念，进而影响选民对纸质选票（替代）、EVM（直接认可）和互联网投票（信任转移溢出）的态度。结果表明，SA与信任在统计上相互独立，却趋近于完全一致，因此研究提出一种受领域范围限定的理论扩展，称为“信任的制度性消解”：在成熟、全面普及且强制参与的制度中，结构保障与信任信念会形成统一判断。下游机制总体符合理论预期，但溢出效应有所减弱。研究还通过一项次级检验，考察初始信任形成与反复信任维持之间的区别。结果显示，1996年前使用纸质选票的经历对EVM信任没有影响，且这一结果在按队列进行年龄分解并控制参与程度后依然稳健；而投票过程中遭遇问题则与较低的信任和保障感相关。证据验证了这一区别，以及社会技术层面的基本前提：技术可信度固然重要，却无法单独确保信任；同时也表明，巴西案例对长期运行电子投票制度的比较研究具有参考价值。",
     "summary": "论文探讨巴西电子投票机的安全保障如何转化为公民信任，关注公民对电子投票系统的信心，未涉及计算传播方法或平台传播议题。",
     "reason": "研究电子投票机公民信任，未涉及计算传播方法或核心议题",
     "tags": [
@@ -6298,7 +6298,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Artificial intelligence is increasingly used in public administration. Whether citizens would grant it authority over decisions normally entrusted to representative institutions is a separate political question. Using cross-sectional data from a quota-stratified Spanish survey, this article examines support for AI political authority. Respondents evaluated three propositions: that AI should make important parliamentary decisions, that it should oversee lawmaking, and that AI-based political decision-making would reduce concerns about corruption. We conceptualize endorsement of these propositions as bounded algorithmic exit: openness to relocating political judgment from representative institutions in specified domains. The analysis combines descriptive estimates and multivariable models with an ordinal latent-variable model estimated using WLSMV. In the attention-check-passing sample (N = 1,490), support was uncommon: 15.2% scored above the scale midpoint, and 5.4% scored at least 5 on all three items. Across full-distribution models, support was most consistently associated with greater relative deprivation, stronger social dominance orientation, more right-leaning ideology, and younger age. The corruption proposition attracted more agreement than either proposition assigning AI direct political authority. The study distinguishes AI as an administrative tool from AI as a political authority and connects support for AI rule to technocracy, social hierarchy, and democratic accountability.",
-    "abstract_zh": "",
+    "abstract_zh": "人工智能日益广泛地应用于公共行政。公民是否愿意将通常由代议制机构负责的决策权交给人工智能，则是另一个独立的政治问题。本文利用一项按配额分层的西班牙调查的横截面数据，考察公众对人工智能政治权威的支持程度。受访者评估了三项主张：人工智能应负责议会的重要决策；人工智能应监督立法；以及基于人工智能的政治决策能够减少对腐败的担忧。我们将对这些主张的认同概念化为“有界算法退出”（bounded algorithmic exit）：即愿意在特定领域将政治判断从代议制机构转移出去。分析结合了描述性估计、多变量模型，以及采用 WLSMV 估计的有序潜变量模型。在通过注意力检测的样本中（N = 1,490），支持并不普遍：15.2% 的受访者得分高于量表中点，5.4% 在全部三项上的得分均不低于 5。在全分布模型中，支持最稳定地与更强的相对剥夺感、更强的社会支配取向、更偏右的意识形态以及较年轻的年龄相关。相比赋予人工智能直接政治权威的两项主张，关于腐败的主张获得了更多认同。本研究区分了作为行政工具的人工智能与作为政治权威的人工智能，并将对人工智能治理的支持与技术官僚制、社会等级以及民主问责联系起来。",
     "summary": "论文考察西班牙公众对AI统治（算法权威）的支持度，以相对剥夺感与等级观念作为解释变量，属AI政治合法性与公众态度的实证研究。",
     "reason": "议题涉及AI算法权威与民众支持，属AI社会影响的政治传播研究；但无摘要，方法疑为传统调查/实验，非计算方法。",
     "tags": [
@@ -7159,7 +7159,7 @@
     "relevance": "High",
     "score": null,
     "abstract": "This article examines how social media discussions within a protest movement intersect with local news coverage, focusing on the French Gilets Jaunes in the Var department. We hypothesize that journalistic language may progressively align with activists’ semantic universe, thereby contributing to the diffusion of movement claims and terminology. We analyze activists’ Facebook discussions and reporting by the regional daily Var-Matin between 2018 and 2021. Study 1 combines qualitative analysis of reciprocal mentions between Facebook groups and press articles to document mechanisms of interdependence. It shows that local journalists routinely relied on Facebook as a source of information about the movement’s activities and claims, using activists’ online discussions both to anticipate protest events and to contextualize them. Study 2 applies word embeddings to measure semantic proximity between activist and journalistic discourse over time. Results reveal a selective and time-structured semantic convergence consistent with journalists’ sustained exposure to activists’ internal communication. Although Facebook discussions gradually shifted away from some initial claims, local press coverage repeatedly mobilized these founding frames whenever the movement re-entered the news agenda. At the local level, these findings refine the protest paradigm by showing that coverage emphasized protesters’ motivations.",
-    "abstract_zh": "",
+    "abstract_zh": "本文考察了抗议运动中的社交媒体讨论与地方新闻报道如何相互交织，聚焦于法国瓦尔省的黄背心运动。我们假设，新闻语言可能逐渐与活动人士的语义体系趋于一致，从而推动运动诉求和术语的传播。我们分析了2018年至2021年间活动人士在Facebook上的讨论，以及地方日报《Var-Matin》的报道。研究1通过定性分析Facebook群组与新闻报道之间的相互提及，揭示其相互依存机制。研究发现，地方记者经常依赖Facebook获取有关运动活动和诉求的信息，既利用活动人士的线上讨论预判抗议活动，也借此为活动提供背景信息。研究2运用词嵌入技术，测量活动人士话语与新闻话语随时间变化的语义接近程度。结果显示，两者呈现出有选择性且具有时间结构的语义趋同，这与记者持续接触活动人士内部交流的情况相符。尽管Facebook讨论逐渐偏离了部分初始诉求，但每当该运动重新进入新闻议程，地方媒体报道都会反复调用这些奠基性框架。在地方层面，这些发现进一步细化了抗议范式，表明媒体报道着重强调了抗议者的动机。",
     "summary": "考察法国黄马甲运动在 Facebook 上的话语如何影响地方报纸的语言使用与新闻框架，涉及社交媒体与主流媒体间的话语流动与议程互动。",
     "reason": "研究 Facebook 社交媒体对地方报刊语言与框架的影响，属社交媒体与计算文本分析议题",
     "tags": [
@@ -8888,7 +8888,7 @@
     "relevance": "High",
     "score": null,
     "abstract": "Artificial intelligence (AI) has emerged as the most prominent technological disruption in work and social life in recent years. But to what extent do men and women believe AI is biased and inclusive? This article presents nationally representative evidence of gendered patterns in perceptions of AI decision bias and gender inclusivity. Women and men are both moderately concerned about AI decision bias and believe that AI design fails to be gender inclusive. However, women express more concern than excitement about AI, whereas men express more excitement than concern. Consistent with women’s underrepresentation in algorithmic development, women are also associated with significantly higher odds of perceiving that AI design lacks gender inclusivity toward women, but are associated with significantly lower odds of perceiving that AI design lacks inclusivity toward men.",
-    "abstract_zh": "",
+    "abstract_zh": "近年来，人工智能（AI）已成为影响工作与社会生活的最突出技术变革。但男性和女性在多大程度上认为 AI 存在偏见且具有包容性？本文提供了具有全国代表性的证据，揭示人们对 AI 决策偏见和性别包容性的认知存在性别差异。女性和男性都对 AI 决策偏见表示中度担忧，并认为 AI 设计未能实现性别包容。然而，女性对 AI 表达的担忧多于兴奋，而男性表达的兴奋则多于担忧。与女性在算法开发领域代表性不足的情况相一致，女性认为 AI 设计缺乏对女性的性别包容性的可能性显著更高，但认为 AI 设计缺乏对男性的包容性的可能性则显著更低。",
     "summary": "论文考察公众对人工智能偏见的感知及其与性别包容性态度的关系，提出性别分化（gendered divergence）的分析视角，探讨不同性别群体在AI偏见认知上的差异及其传播意涵。",
     "reason": "主题为人工智能偏见感知与性别包容性，属AI社会影响与传播议题，符合AI特别条款",
     "tags": [
@@ -8946,6 +8946,45 @@
     "tracked_journal": "Information, Communication & Society",
     "volume": "",
     "issue": ""
+  },
+  {
+    "id": 2350,
+    "title": "Sharing is caring? Understanding the role of social norms in misinformation sharing on social media",
+    "title_zh": "分享即关怀？理解社会规范在社交媒体错误信息分享中的作用",
+    "authors": [
+      "Mark Alexander Pickup",
+      "Dominik Andrzej Stecula",
+      "Clifton van der Linden"
+    ],
+    "institutions": [
+      "Simon Fraser University",
+      "The Ohio State University",
+      "McMaster University"
+    ],
+    "journal": "International Journal of Public Opinion Research",
+    "published_date": "2026-09-21",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "It has been suggested that individuals experience social pressure to (re)share information posted by friends and family on social media platforms, regardless of the veracity of that information. The role of norms in creating this social pressure and in the accuracy prompts which may mitigate this pressure, however, has been underexplored. Using a large, online survey of Americans, we measure the norm to share information from close friends and family, and experimentally test the role of this norm in the sharing of misinformation. We also measure the norm to share only accurate information and test if priming this norm mitigates the sharing of misinformation. We find only very weak evidence of a sharing norm for misinformation of the type used in this study, but there is a clear accuracy norm. Consequently, priming the sharing norm does not increase the re-sharing of misinformation, but priming the accuracy norm does decrease it.",
+    "abstract_zh": "有人认为，无论信息是否真实，个体都会感受到社交压力，因而在社交媒体平台上（转）分享朋友和家人发布的信息。然而，规范在形成这种社交压力以及可能缓解这种压力的准确性提示中所发挥的作用，尚未得到充分探讨。我们通过一项面向美国人的大型在线调查，测量了分享亲朋好友信息的规范，并通过实验检验了这一规范在分享错误信息中的作用。我们还测量了仅分享准确信息的规范，并检验激活这一规范能否减少错误信息的分享。我们发现，对于本研究所用类型的错误信息，支持分享的规范证据极弱，但准确性规范则十分明确。因此，激活分享规范并不会增加错误信息的再次分享，而激活准确性规范则会减少这种分享。",
+    "summary": "研究社交规范对社交媒体虚假信息分享的影响。调查与实验发现，准确性规范较明确，提示准确性规范能减少虚假信息分享；分享规范的作用较弱。",
+    "reason": "研究社交媒体虚假信息传播，但采用在线调查与实验，未使用计算方法。",
+    "tags": [
+      "社交媒体",
+      "虚假信息",
+      "社会规范",
+      "在线调查",
+      "实验"
+    ],
+    "method": "量化分析",
+    "doi": "10.1093/ijpor/edag039",
+    "source_url": "https://doi.org/10.1093/ijpor/edag039",
+    "detail_slug": "sharing-is-caring-understanding-the-role-of-social-norms-in-misinformation-sharing-on-social-media",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "International Journal of Public Opinion Research",
+    "volume": "38",
+    "issue": "4"
   },
   {
     "id": 2346,
@@ -9222,7 +9261,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Grounded in symbolic self-completion theory, this study reconceptualizes eating livestreaming as an active, meaning-oriented media practice rather than a passive exposure. Focusing on user motivations and body satisfaction, it demonstrates that eating livestreaming functions as a symbolic resource through which viewers negotiate tensions between hunger and restrained eating. Body satisfaction conditions these symbolic processes, revealing heterogeneous outcomes that cannot be explained by viewing frequency alone. By showing that motivational orientations outweigh usage intensity in shaping eating-related consequences, this study advances an agency-centered understanding of how digital media practices operate as tools for symbolic self-regulation.",
-    "abstract_zh": "",
+    "abstract_zh": "本研究以象征性自我完成理论为基础，将吃播重新概念化为一种主动的、以意义为导向的媒体实践，而非被动接触媒体。研究聚焦用户动机与身体满意度，指出吃播是一种象征性资源，观众借此调和饥饿与克制饮食之间的矛盾。身体满意度会影响这些象征性过程，揭示出仅凭观看频率无法解释的异质性结果。本研究表明，在塑造与饮食相关的后果方面，动机取向的作用超过使用强度，从而推动了以能动性为中心的理解：数字媒体实践如何作为象征性自我调节的工具发挥作用。",
     "summary": "论文探讨观看吃播直播如何通过符号自我完成理论影响观众的节食行为，聚焦直播媒介暴露对饮食心理与行为的塑造机制。",
     "reason": "议题涉及吃播直播这一数字平台现象，但方法可能为实验或问卷，无计算元素，属边缘相关。",
     "tags": [
@@ -9438,7 +9477,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Generational differences in responses to disinformation have attracted considerable attention, yet are rarely comprehensively theorised and are often examined with the help of surveys or behavioural data designs. Such designs tend to frame audience engagement from the perspective of ‘vulnerability’ or ‘resilience’ and offer limited insight into how audiences interpret and negotiate contested claims in everyday communication. In this article, we develop a more elaborated conceptualisation of generational differences and propose to understand disinformation not as a set of factual errors to be corrected but as a communicative practice that involves interpretation and interaction. We then examine generational differences in responses to disinformation in three European countries: Serbia, Poland, and Romania. Drawing on 18 focus groups conducted in April-May 2025, we analyse discussions prompted by four disinformation examples per country, two related to the war in Ukraine and two related to LGBTQ issues. We distinguish between three main types of interpretive arguments: those anchored in textual and presentational cues, those drawing on prior knowledge, and those that move toward broader associative narratives. We show that younger participants rely more on text-based scrutiny, older participants more often reframe the materials through personal experience and wider moral and political narratives, while middle-aged groups sit in between. This suggests that generational differences cannot be reduced to differences in susceptibility or media literacy but are grounded in different approaches to argumentation and interpretation.",
-    "abstract_zh": "",
+    "abstract_zh": "人们对代际差异在应对虚假信息时的表现日益关注，但相关研究鲜少对其进行全面的理论阐释，而且往往借助调查或行为数据设计展开。这类设计倾向于从“脆弱性”或“韧性”的视角来构建受众参与，难以深入揭示受众如何在日常交流中解读和协商存在争议的说法。本文进一步细化了对代际差异的概念化，并提出，应将虚假信息视为一种涉及解读与互动的传播实践，而非一系列有待纠正的事实错误。随后，我们考察塞尔维亚、波兰和罗马尼亚这三个欧洲国家中，人们应对虚假信息时的代际差异。我们依据于2025年4月至5月开展的18场焦点小组讨论，分析了每个国家由四个虚假信息案例引发的讨论，其中两个案例与乌克兰战争有关，另外两个与LGBTQ议题有关。我们区分出三种主要的解读论证类型：以文本和呈现线索为依据的论证、借助既有知识的论证，以及延伸至更广泛联想性叙事的论证。研究显示，年轻参与者更多依赖基于文本的审视，年长参与者则更常通过个人经历以及更广泛的道德和政治叙事来重新诠释材料，而中年群体介于两者之间。这表明，代际差异不能简化为易受影响程度或媒体素养的差异，而是根植于不同的论证与解读方式。",
     "summary": "论文考察不同代际群体对虚假信息的回应方式，主张从'易感性'视角转向'解释性策略'视角。因无摘要，具体方法与数据不详，推测基于访谈或定性受众分析。",
     "reason": "选题涉及虚假信息传播，属计算传播议题，但方法疑为受众访谈与解释性策略分析，缺乏计算元素",
     "tags": [
@@ -9510,7 +9549,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Virtual YouTuber (VTuber) livestreaming raises a theoretical question about how audiences provide monetary support for virtual personae. Drawing on parasocial relationship, social presence, and social identity perspectives, this study examines how perceived authenticity, perceived interactivity, social anxiety, and affective empathy are associated with group identification and VTuber-related monetary support. Survey data from 316 VTuber viewers in Mainland China were analyzed using partial least squares structural equation modeling. Perceived authenticity and perceived interactivity were positively associated with both parasocial relationships with VTubers and social presence with other fans. Affective empathy was positively associated with parasocial relationships, whereas social anxiety was negatively associated with social presence. Parasocial relationships and social presence were positively associated with group identification, but neither directly predicted monetary support. Group identification directly predicted monetary support and mediated the associations of parasocial relationships and social presence with support behavior. The findings clarify how monetized support for virtual performers is grounded in community identification rather than relational involvement alone.",
-    "abstract_zh": "",
+    "abstract_zh": "虚拟 YouTuber（VTuber）直播引发了一个理论问题：受众如何为虚拟人物提供金钱支持。本研究结合拟社会关系、社会临场感和社会认同视角，考察感知真实性、感知互动性、社交焦虑和情感共情与群体认同及 VTuber 相关金钱支持之间的关联。研究采用偏最小二乘结构方程模型，分析了中国大陆 316 名 VTuber 观众的调查数据。感知真实性和感知互动性均与观众对 VTuber 的拟社会关系及其对其他粉丝的社会临场感呈正相关。情感共情与拟社会关系呈正相关，而社交焦虑与社会临场感呈负相关。拟社会关系和社会临场感均与群体认同呈正相关，但二者均不能直接预测金钱支持。群体认同可直接预测金钱支持，并在拟社会关系和社会临场感与支持行为之间发挥中介作用。研究结果阐明，对虚拟表演者的金钱支持植根于社群认同，而非仅仅源于关系投入。",
     "summary": "论文探讨VTuber直播中观众的准社会卷入与社群认同如何解释其付费打赏行为，属直播平台受众行为的传播学研究。",
     "reason": "议题涉及VTuber直播平台与打赏行为，属数字媒体传播范畴，但无摘要，方法很可能为传统问卷调查，缺乏计算元素。",
     "tags": [
@@ -10248,7 +10287,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Online dating has become a routine infrastructure of intimate life, yet its implications for social sorting remain contested. This study examines whether online dating is associated with gendered assortative mating in Europe. Using harmonised Generations and Gender Survey II data from nine countries, the analysis compares different-sex current unions formed through online dating with unions formed through other meeting modes. Country-specific weighted multinomial logit models estimate average marginal effects for four dimensions of partner sorting: education, age, nativity, and prior parenthood. The results show no uniform pattern of social mixing or homogamy reinforcement. Online dating is associated with lower educational homogamy in Germany, Estonia, the Netherlands, and the UK, but the direction of heterogamy varies, with male-advantaged educational pairing more evident in Austria and the Netherlands and female-advantaged pairing more evident in Denmark and Estonia. Age pairing shows a more consistent pattern: online dating is associated with lower probabilities of female-older unions in several countries, suggesting conventional gendered age-pairing patterns. Nativity provides the clearest evidence of boundary crossing, with online dating linked to lower nativity homogamy in six countries, although this pattern weakens when online dating is compared only with other online meeting contexts. Among unions formed in 2015–2019, online dating is associated with more unions in which both partners have children from previous relationships. Overall, online dating does not transform all forms of partner sorting in the same way. Its different associations reflect the national partner markets, socioeconomic conditions, and life course positions in which online dating is used.",
-    "abstract_zh": "",
+    "abstract_zh": "在线约会已成为亲密生活中的日常基础设施，但其对社会分类的影响仍存在争议。本研究考察在线约会是否与欧洲的性别化择偶匹配相关。研究使用来自九个国家、经协调统一的第二轮 Generations and Gender Survey 数据，比较通过在线约会建立的不同性别伴侣当前结合，与通过其他相识方式建立的结合。针对各国分别拟合加权多项逻辑回归模型，估计伴侣分类四个维度——教育、年龄、出生地和既往生育情况——的平均边际效应。结果显示，社会交往混合或同质婚强化并无统一模式。在德国、爱沙尼亚、荷兰和英国，在线约会与教育同质婚概率降低相关，但异质婚的方向各不相同：男性教育优势型匹配在奥地利和荷兰更为明显，女性教育优势型匹配则在丹麦和爱沙尼亚更为明显。年龄匹配呈现出更一致的模式：在若干国家，在线约会与女性年长型结合的概率降低相关，这表明传统的性别化年龄匹配模式仍然存在。出生地方面则最能体现边界跨越：在线约会在六个国家与出生地同质婚程度降低相关，不过，若仅与其他线上相识情境比较，这一模式便有所减弱。在2015—2019年建立的结合中，在线约会与双方均有前段关系所生子女的结合数量增加相关。总体而言，在线约会并不会以同一种方式改变所有形式的伴侣分类。其不同关联反映了在线约会所处的各国伴侣市场、社会经济条件和生命历程阶段。",
     "summary": "论文考察欧洲在线约会平台中的性别化同质择偶现象，探讨平台化婚恋市场如何与性别化的匹配模式相互作用，但缺少摘要，具体数据与方法不明。",
     "reason": "研究在线约会平台与择偶匹配，属平台/算法议题但无摘要，计算方法与传播问题不明确",
     "tags": [
@@ -10285,7 +10324,7 @@
     "relevance": "High",
     "score": null,
     "abstract": "While most research on democratic resilience and decline focuses on institutional erosion, less is known about how these shifts manifest in elite political communication. We examine how democratic resilience and decline are articulated on Facebook by political leaders, comparing Hungary, an archetype of informational autocracy, and Sweden, a case of resilient democracy. Drawing on 9,737 Facebook posts from 10 Swedish and 9 Hungarian party leaders between 2022 and 2024, we use computational text analysis to identify linguistic, rhetorical, and emotional patterns. We address three research questions: (1) What dimensions of democracy do politicians emphasize, and how do these emphases differ between resilient and backsliding contexts? (2) How do populism and government/opposition dynamics shape these patterns? (3) How do patterns vary across campaigns, crises, and routine communication? Our results show that democracy is not only institutional but also communicatively produced through distinct discursive logics. Disaggregating by actor affiliation and populist orientation reveals that actors in the Hungarian government frame democracy in populist, performance-based terms. In contrast, in Sweden, both populists and non-populists communicate within a shared, deliberative repertoire. Temporal analysis highlights that Hungary’s discourse on democracy is event-driven and affirmatively neutral, while Sweden’s is sustained and critically self-reflective. We advance the concept of elite communicative resilience, finding that patterns of democratic discourse differ markedly between resilient and backsliding contexts in ways that parallel institutional differences.",
-    "abstract_zh": "",
+    "abstract_zh": "尽管关于民主韧性与衰退的大多数研究聚焦于制度侵蚀，但人们对这些变化如何体现于精英政治传播知之甚少。我们考察政治领导人如何在 Facebook 上阐述民主韧性与衰退，并比较信息型威权主义的典型案例匈牙利与民主韧性国家瑞典。我们收集了 2022 至 2024 年间 10 位瑞典政党领导人和 9 位匈牙利政党领导人发布的 9,737 条 Facebook 帖文，并运用计算文本分析识别其语言、修辞和情感模式。我们探讨三个研究问题：（1）政治人物着重强调民主的哪些维度？这些侧重点在民主韧性与民主倒退的情境中有何差异？（2）民粹主义以及政府／反对派关系如何塑造这些模式？（3）这些模式在竞选、危机和日常传播中有何变化？研究结果表明，民主不仅是一种制度，也通过不同的论述逻辑在传播中得以建构。按行动者的政治归属和民粹主义倾向进行细分后发现，匈牙利执政党行动者以民粹主义和绩效导向的方式塑造民主话语。相比之下，在瑞典，民粹主义者和非民粹主义者都在一种共同的审议式话语体系中进行传播。时间分析显示，匈牙利的民主话语受事件驱动，且总体上以肯定、中性的方式呈现；瑞典的民主话语则持续展开，并具有批判性的自我反思特征。我们提出“精英传播韧性”这一概念，并发现，民主韧性与民主倒退的情境中，民主话语模式存在显著差异，且这些差异与制度层面的差异相呼应。",
     "summary": "比较瑞典与匈牙利政客在 Facebook 上的传播语言，探讨民主韧性与衰退的话语特征，属社交媒体政治传播的比较研究。",
     "reason": "以 Facebook 政客传播文本为对象，属社交媒体平台议题，作者 Lindgren 擅长计算文本分析，方法应为计算取向。",
     "tags": [
@@ -10327,7 +10366,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Social media influencers (SMIs) have been increasingly aligned with nonprofit brands to promote philanthropic causes, and younger generations expect SMIs to promote and inform them about prosocial causes. Using role congruity theory and warranting theory, we explore how the gender and expertise of sustainability influencers might motivate supportive intentions for a sustainability-focused nonprofit cause directly and indirectly through perceptions of SMI authenticity and trust through an online experiment. We found an interaction effect for gender and expertise on donation intentions toward a sustainability nonprofit and sustainable behavior intentions. Male expert SMIs showed the strongest sustainable behavior intentions and higher perceptions of authenticity compared to the male non-expert. Yet, our female non-expert was more likely to motivate nonprofit donation intentions over the female expert, which suggests that gender and expertise are influential in different contexts and for different behaviors. We discuss implications for nonprofit strategic communication and considerations for sustainability-focused nonprofits pursuing partnerships with SMIs.",
-    "abstract_zh": "",
+    "abstract_zh": "社交媒体影响者（SMI）日益与非营利品牌合作，以推广慈善事业；年轻一代也期待 SMI 推广并向他们介绍亲社会事业。本研究采用角色一致性理论和佐证理论，通过一项在线实验，探讨可持续发展领域影响者的性别和专业知识如何直接激发人们支持以可持续发展为重点的非营利事业的意愿，以及如何通过受众对 SMI 真实性和可信度的感知间接产生影响。研究发现，性别与专业知识对向可持续发展类非营利组织捐款的意愿以及采取可持续行为的意愿存在交互效应。男性专家型 SMI 展现出最强的可持续行为意愿，且受众对其真实性的感知高于男性非专家型 SMI。然而，相较于女性专家型 SMI，女性非专家型 SMI 更有可能激发受众向非营利组织捐款的意愿。这表明，性别和专业知识会在不同情境下对不同类型的行为产生影响。本文讨论了对非营利组织战略传播的启示，以及以可持续发展为重点的非营利组织与 SMI 建立合作关系时需要考虑的因素。",
     "summary": "研究探讨社交媒体影响者的性别与专业度如何交互影响受众的亲社会行为意向，属战略传播领域的说服效果研究，采用实验或调查方法验证假设。",
     "reason": "议题涉及社交媒体影响者，但方法为传统实验/调查，无计算元素",
     "tags": [
@@ -10499,7 +10538,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "Chinese cyber operations have become more sophisticated, but the cyber domain has also become less permissive. Cybersecurity is an intelligence contest, and intelligence in any era is enabled and constrained by sociotechnical institutions. As economic and security barriers reduce institutional connectivity and vulnerability, threat actors must improve their organizational capacity to find new avenues of access to exploit more subtle vulnerabilities. In this contested intelligence environment, greater capacity does not translate into greater advantage. This article contributes an institutional perspective on intelligence competition in cyberspace that shows how China’s distinctive institutional context shapes its cyber operations. In the chronic cyber conflict between the United States and China, economic decoupling between China and the United States in the 2020s and systemic improvements in Western cybersecurity since the mid-2010s have created a less permissive environment for cyber exploitation relative to the early 2000s. The Chinese “happy times” have ended as the great power intelligence contest has matured.",
-    "abstract_zh": "",
+    "abstract_zh": "中国的网络行动变得日益复杂，但网络领域也变得不再那么宽松。网络安全是一场情报竞赛，而任何时代的情报活动都受到社会技术制度的赋能与制约。随着经济和安全壁垒削弱制度连通性、降低脆弱性，威胁行为体必须提升组织能力，寻找新的入侵途径，以利用更隐蔽的脆弱点。在这一充满竞争的情报环境中，能力增强并不意味着优势扩大。本文从制度视角探讨网络空间中的情报竞争，阐明中国独特的制度背景如何塑造其网络行动。在美国与中国长期持续的网络冲突中，2020年代中美经济脱钩，以及自2010年代中期以来西方网络安全体系的改进，使网络利用环境相较于2000年代初变得不那么宽松。随着大国情报竞争日趋成熟，中国的“好日子”已经结束。",
     "summary": "论文讨论中国网络威胁日益复杂的原因，认为制度环境限制程度变化是重要因素，未涉及计算传播方法。",
     "reason": "主题为网络安全与中国网络威胁，属国际关系/安全研究，无计算传播方法或核心议题。",
     "tags": [
@@ -12617,7 +12656,7 @@
     "relevance": "High",
     "score": null,
     "abstract": "Online harm is entangled with social hierarchies, such as gender, race, and sexuality, that shape who is targeted and how protection is distributed. However, large-scale measurement of these intersectional inequalities remains limited. Drawing on a multi-year survey from the United Kingdom (Ofcom’s Online Experiences Tracker, 2023–2025, n = 44,935), we conducted a Multilevel Analysis of Individual Heterogeneity and Discriminatory Accuracy (MAIHDA) to investigate how overlapping identities influence online harm exposure. Our findings demonstrate that analyzing individual demographic factors, such as gender or ethnicity, in isolation underestimates the prevalence and severity of online abuse experienced by women and ethnic minorities. Intersectional effects illuminate differences in harm frequency and likelihood, indicating that online abuse is shaped by broader social forces, including sexism, racism, and homophobia. Our results suggest that online harm follows entrenched systems of inequality. This challenges procedural, compliance-focused online safety regulation and complicates criminological theories of victimization which attribute harm to individual risk. We point toward the need for justice-oriented approaches that center affected communities and address the conditions enabling harm. Embedding intersectionality into harm measurement and governance is essential to achieving more equitable online safety.",
-    "abstract_zh": "",
+    "abstract_zh": "网络伤害与性别、种族和性取向等社会等级结构交织在一起，这些结构决定了谁会成为攻击目标，以及保护资源如何分配。然而，对这类交叉性不平等进行大规模测量仍然有限。基于英国的一项多年期调查（Ofcom《在线体验追踪调查》，2023–2025 年，n = 44,935），我们采用个体异质性与歧视准确性的多层次分析（MAIHDA），考察相互交叠的身份如何影响网络伤害暴露。研究发现，若将性别或族裔等人口统计因素割裂开来单独分析，就会低估女性和少数族裔遭受网络虐待的普遍程度与严重性。交叉性效应揭示了伤害发生频率和可能性方面的差异，表明网络虐待受到更广泛社会力量的影响，包括性别歧视、种族主义和恐同。我们的研究结果表明，网络伤害遵循根深蒂固的不平等体系。这一发现对程序性、以合规为导向的网络安全监管提出了挑战，也使那些将伤害归因于个人风险的犯罪学受害理论更趋复杂。我们强调，需要采取以正义为导向的方法，以受影响群体为中心，并解决助长伤害的条件。将交叉性纳入伤害测量与治理，是实现更加公平的网络安全的关键。",
     "summary": "论文评估交叉性因素在英国在线滥用中的作用，旨在促进包容性在线安全，可能采用数据驱动方法分析网络言论。",
     "reason": "研究在线滥用（online abuse），涉及社交媒体数据，作者有计算机背景，符合计算传播议题与方法。",
     "tags": [
@@ -12798,7 +12837,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Digital hate poses a significant challenge to democratic principles. However, not much is known about who produces it regularly, let alone across platforms. Drawing from routine activity theory as an overarching framework, our study investigated how the perceived importance of social media affordances is related to regular digital hate perpetrators’ platform use. Further, it explored how this usage is linked to experiences of moderation and interventions against them. Findings of quota-based surveys in four European countries (i.e., Austria, France, Hungary, and Sweden) suggest that perpetrators’ perceived importance of persistence and anonymity is consistently related to social media use across platforms, from which, in turn, primarily Telegram, Reddit, Twitch, and TikTok were linked to more frequent moderation and intervention experiences. By and large, our findings contribute to the current fight against digital hate by highlighting the need for regulatory strategies that account for perpetrators’ perceptions of affordances across platforms.",
-    "abstract_zh": "",
+    "abstract_zh": "数字仇恨对民主原则构成重大挑战。然而，对于哪些人会经常制造数字仇恨，尤其是他们是否会跨平台实施此类行为，我们所知甚少。本研究以日常活动理论为总体框架，考察数字仇恨惯犯对社交媒体可供性重要性的感知与其平台使用之间的关系，并进一步探讨这种使用与其遭遇内容审核及针对其行为的干预经历之间的关联。对四个欧洲国家（奥地利、法国、匈牙利和瑞典）开展的配额抽样调查结果表明，惯犯对内容持久性和匿名性重要性的感知，与其在不同平台上的社交媒体使用始终相关；而其中，Telegram、Reddit、Twitch 和 TikTok 尤其与更频繁遭遇内容审核和干预相关。总体而言，本研究通过强调监管策略应考虑惯犯对不同平台可供性的认知，为当前打击数字仇恨的工作提供了助益。",
     "summary": "研究数字仇恨散布者偏好的平台功能及其对内容审核和用户干预的体验。",
     "reason": "主题涉及社交媒体与数字仇恨，但无摘要且方法可能非计算，故边缘相关",
     "tags": [
@@ -12937,7 +12976,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "Digital media scholars have long acknowledged that the online and offline are interrelated, with debates centered on the degree and nature of that entwinement. Early and sustained scholarship has focused on highlighting the reality of the digital and, as a result, less attention has been paid to how users themselves assign ontological weight to these domains. Drawing on fifteen months of digital ethnography inside Feminine Magnetism™, this article theorizes how platform affordances and discursive pedagogies can invert common assumptions about the reality status of the digital. Members of this community treat Facebook as the site of emotional authenticity and ethical labor, while describing their offline lives as a virtual domain of counterfactual aspiration. In analyzing this usage, I develop the concept of offline virtual reality to describe how the physical world becomes a space for rehearsing and simulating an emergent digital self, cultivated through platform-mediated interaction. This conceptual reframing challenges both the scholarly focus on digital realism and the mainstream assumption of the online as curated. In doing so, it demonstrates an inversion of these ontological hierarchies, produced through platform-mediated ethical practice. In foregrounding the platform-mediated distribution of authenticity online and aspiration offline, this article offers a rethinking of online/offline distinctions and their implications for contemporary digital subjectivity.",
-    "abstract_zh": "",
+    "abstract_zh": "数字媒体研究者早已承认线上与线下彼此关联，相关争论主要围绕二者交织的程度与性质展开。早期及后续研究持续着重凸显数字领域的现实性，因此，对于用户自身如何赋予这些领域以本体论分量，关注相对较少。本文基于在 Feminine Magnetism™ 内开展的十五个月数字民族志，探讨平台可供性与话语教学法如何颠覆关于数字领域现实地位的常见假设。该社群成员将 Facebook 视为情感真实性与伦理实践的场所，同时把自己的线下生活描述为一个承载反事实愿望的虚拟领域。通过分析这一用法，我提出“线下虚拟现实”这一概念，用以描述物理世界如何成为一个空间，让人们排演和模拟一种新兴的数字自我；这种自我通过平台介导的互动得到培育。这一概念重构既挑战了学界对数字现实主义的关注，也挑战了主流观点将线上视为经策展呈现的假设。由此，本文展示了平台介导的伦理实践如何颠倒这些本体论层级。通过凸显平台介导的真实性在线上与愿望在线下的分布，本文为重新思考线上／线下区分及其对当代数字主体性的影响提供了新的视角。",
     "summary": "论文探讨线下生活作为虚拟现实，分析平台伦理与数字自我修养中的本体论反转，属理论性思辨。",
     "reason": "标题显示为哲学思辨，讨论本体论反转与数字自我修养，无经验数据与计算方法。",
     "tags": [
@@ -13358,7 +13397,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Although substantial evidence suggests that sexual minorities are more susceptible to e-cigarettes than heterosexual individuals, it is unclear how and when exposure to e-cigarette advertisements longitudinally influences e-cigarette susceptibility among sexual minority young adults (SMYAs). This study examined the effect of exposure to e-cigarette ads from traditional media, out-of-home (OOH) media, and online sources on susceptibility among SMYAs and explored the mediating roles of curiosity and harm perception. Using the Population Assessment of Tobacco and Health (PATH) Study, we followed sexual minority non-e-cigarette users aged 18–24 at Wave 6 (T1, 2021) through Wave 7 (T2, 2022–2023) (N = 581). SMYAs reported higher curiosity and susceptibility to e-cigarettes than heterosexual young adults. Results revealed a source-specific effect. Only online e-cigarette ad exposure increased e-cigarette susceptibility by improving curiosity and decreasing perceived harm. Curiosity also played a discrete mediating role. A further moderated mediation analysis revealed that the positive effect of online e-cigarette ad exposure on curiosity was stronger among SMYAs than among heterosexual young adults. Our findings identify online e-cigarette ad exposure as a key driver of e-cigarette susceptibility and call for tailored advertising regulation and anti-e-cigarette campaigns through digital channels to curtail tobacco-related health disparities faced by SMYAs.",
-    "abstract_zh": "",
+    "abstract_zh": "尽管大量证据表明，与异性恋者相比，性少数群体更易受到电子烟的影响，但目前尚不清楚电子烟广告的接触如何以及何时会纵向影响性少数青年（SMYAs）对电子烟的易感性。本研究考察了接触传统媒体、户外媒体（OOH）和网络来源的电子烟广告对SMYAs易感性的影响，并探讨好奇心和危害感知的中介作用。我们使用烟草与健康人口评估研究（PATH Study），对第6波（T1，2021年）时年龄为18–24岁、属于性少数群体且未使用电子烟的参与者进行追踪，直至第7波（T2，2022–2023年）（N = 581）。SMYAs对电子烟表现出的好奇心和易感性均高于异性恋青年。结果显示，广告来源具有特异性影响：只有接触网络电子烟广告会通过增强好奇心、降低感知危害来提高对电子烟的易感性。好奇心还发挥了独立的中介作用。进一步的调节中介分析表明，网络电子烟广告接触对好奇心的正向影响在SMYAs中强于异性恋青年。我们的研究结果指出，网络电子烟广告接触是推动电子烟易感性的关键因素，并呼吁通过数字渠道制定有针对性的广告监管措施和反电子烟宣传活动，以减少SMYAs面临的烟草相关健康差异。",
     "summary": "研究在线电子烟广告暴露如何影响美国性少数青年对电子烟的易感性，关注数字广告的传播效果。",
     "reason": "选题涉及在线广告暴露对特定群体的影响，但无摘要佐证，方法不明确，可能偏传统。",
     "tags": [
@@ -13392,7 +13431,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "Does news coverage stimulate curiosity in state high court candidates? Data compiled from the Associated Press and Google Trends from 2004 to 2020 suggest that as media coverage increases on candidates, people are more likely to seek information about the candidates on Google. Furthermore, reports about the candidates’ off-bench behavior are more likely to promote information-seeking behavior. State judicial selection method also plays a crucial role in information-seeking behavior, as coverage of nonpartisan justices motivates information-seeking regardless of the type of coverage. This study suggests that information about the campaigns of incumbent officeholders increases information-seeking behavior, but information about their job performance does not.",
-    "abstract_zh": "",
+    "abstract_zh": "新闻报道会激发人们对州高等法院候选人的好奇心吗？对美联社和 Google Trends 在 2004 至 2020 年间汇编的数据进行分析后发现，媒体对候选人的报道越多，人们越可能通过 Google 搜索候选人的相关信息。此外，有关候选人在法庭外行为的报道更有可能促使人们主动寻求信息。州司法人员遴选方式对信息寻求行为也起着关键作用：无论报道内容为何，对非党派法官的报道都会促使人们寻求信息。本研究表明，有关现任公职人员竞选活动的信息会增加人们的信息寻求行为，但有关其工作表现的信息则不会。",
     "summary": "研究媒体覆盖对司法候选人信息寻求行为的影响，无摘要，方法未知，可能为传统调查或实验。",
     "reason": "标题显示传统媒体效应研究，无计算元素，议题非计算传播核心。",
     "tags": [
@@ -13570,7 +13609,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "The digital transformation has introduced unique ethical challenges for corporations. In response, the concept of Corporate Digital Responsibility (CDR) has emerged as an extension of Corporate Social Responsibility (CSR) that foregrounds the environmental, social, and governance (ESG) responsibilities that organizations face in the digital society. This study investigates public expectations towards CDR across the ESG dimensions compared to other societal actors, and examines how individuals’ environmental and social consciousness, digital competence, and corporate trust shape these expectations. Drawing on a pre-registered survey of a representative sample of Dutch citizens (n = 2196) we develop and validate a measurement scale capturing ESG-related CDR expectations. Results show that citizens consistently attribute digital responsibility to companies across all ESG domains. Environmental and social consciousness, and digital competence significantly predict CDR expectations, positioning CDR as a socially constructed expectations system shaped by moral orientations and technological literacy. Corporate trust moderates these relationships: it amplifies value-based expectations while reducing competence-driven demands. Our findings advance CDR scholarship beyond technical, managerial, and conceptual accounts by empirically grounding CDR in citizens’ responsibility attributions and situating it within broader debates of digital governance and accountability. Our study highlights key implications of CDR communication: aligning corporate practices with public expectations is central to negotiating accountability and shaping responsible digital governance.",
-    "abstract_zh": "",
+    "abstract_zh": "数字化转型为企业带来了独特的伦理挑战。为此，企业数字责任（CDR）这一概念应运而生，作为企业社会责任（CSR）的延伸，凸显组织在数字社会中面临的环境、社会和治理（ESG）责任。本研究考察公众对企业在各个 ESG 维度上承担 CDR 的期待，并将其与对其他社会行动者的期待进行比较；同时探讨个体的环境与社会意识、数字能力以及对企业的信任如何影响这些期待。基于一项预注册调查，该调查对象为具有代表性的荷兰公民样本（n = 2196），我们开发并验证了一套衡量与 ESG 相关的 CDR 期待的量表。研究结果表明，公民始终认为企业在所有 ESG 领域都应承担数字责任。环境与社会意识以及数字能力均能显著预测 CDR 期待，这表明 CDR 是一种由道德取向和技术素养共同塑造的社会建构型期待体系。企业信任会调节这些关系：它会强化基于价值观的期待，同时减弱由能力驱动的要求。我们的研究通过实证揭示公民对责任的归属判断，并将 CDR 置于数字治理与问责制的广泛讨论中，推动 CDR 研究超越技术、管理和概念层面的论述。研究凸显了 CDR 沟通的关键意义：使企业实践与公众期待相一致，是协商问责并塑造负责任数字治理的核心。",
     "summary": "研究公众对企业数字责任角色的期望，探讨企业在数字社会中的责任认知，但缺乏具体方法与数据信息。",
     "reason": "主题涉及数字社会与企业责任，但无摘要，无法确认是否使用计算方法，边缘相关。",
     "tags": [
@@ -13709,7 +13748,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "This commentary draws on the long-established concept of militant democracy\" to outline ‘democracy-worthy principles’ for commercial platform content moderation. First developed during democratic struggles against fascism in the 1930s, the central idea of militant democracy is that democratic states can and should preemptively restrict the rights of individuals, groups, and parties who threaten democratic institutions. We apply insights from militant democracy to platforms at a time of global democratic backsliding and argue that they should proactively define their normative commitment to protecting democracy. We propose that they adopt eight ‘democracy-worthy principles’ to protect and strengthen democratic norms, institutions, and publics. These principles include elevating the democratic public’s rights over individual expressive rights to use commercial services, drawing a red line around strategic attempts to undermine public faith in elections, placing foremost responsibility for democratic norms on political leaders and candidates, accounting for the differential status of social groups, protecting against political violence, and addressing country-specific threats to democracy. Drawing on case studies from Brazil, India, and the United States, we show how these principles would help protect against democratic threats, especially from anti-democratic political leaders.",
-    "abstract_zh": "",
+    "abstract_zh": "本文评论借鉴历史悠久的“防卫性民主”概念，为商业平台的内容审核提出“符合民主价值的原则”。防卫性民主的核心思想最早形成于20世纪30年代民主力量反抗法西斯主义的斗争中，即民主国家可以且应当预先限制威胁民主制度的个人、团体和政党的权利。在全球民主倒退之际，我们将防卫性民主的见解应用于平台，并主张平台应主动明确其保护民主的规范性承诺。我们建议平台采纳八项“符合民主价值的原则”，以保护并强化民主规范、制度和公众。这些原则包括：将民主公众的权利置于个人使用商业服务的表达权之上；针对蓄意削弱公众对选举信心的行为划定红线；明确政治领导人和候选人对民主规范负有首要责任；考虑不同社会群体的地位差异；防范政治暴力；以及应对各国特有的民主威胁。通过巴西、印度和美国的案例研究，我们说明这些原则如何有助于抵御民主威胁，尤其是来自反民主政治领导人的威胁。",
     "summary": "论文提出一个关于平台民主政策的理论框架，讨论如何制定符合民主价值的平台政策，无实证数据。",
     "reason": "标题显示为理论框架探讨平台民主政策，无经验数据或计算方法，属理论分析。",
     "tags": [
@@ -13747,7 +13786,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Persistent inequalities in political knowledge are a central concern in political communication. We organize the mechanisms underlying the knowledge-gap literature by distinguishing between individual preconditions, structural features of the information environment, and topic characteristics. Within this framework, we note that self-directed information seeking, a prototypical form of intentional exposure, has received little attention despite its importance in navigating today’s complex information environment. We conducted a field experiment in Germany, combining randomized encouragements and passive browser tracking, to examine how individuals with varying education levels acquire policy-specific knowledge through online search. Participants were randomly assigned to one of three conditions (verbal encouragement, financial encouragement, or control) to seek information on three salient policy topics differing in divisiveness and complexity (child support, energy transition, and cannabis legalization). We estimated both intention-to-treat (ITT) and local average treatment effects (LATE) of information seeking on post-search knowledge outcomes, with a focus on education and civic knowledge as moderators. While the interventions equalized information-seeking behavior, the results provide some support for the knowledge gap hypothesis: knowledge gains were concentrated among participants with higher education or baseline civic knowledge, who, according to our post-hoc exploratory analyses, appeared more effective at navigating search results. These findings indicate that a narrowing of knowledge inequalities goes beyond motivation: it calls for both individual-level interventions to strengthen citizens’ skills and structural-level adaptations to foster more equitable learning environments.",
-    "abstract_zh": "",
+    "abstract_zh": "政治知识方面持续存在的不平等，是政治传播领域关注的核心问题。我们通过区分个体的先决条件、信息环境的结构特征以及议题特征，对知识鸿沟研究的内在机制进行了梳理。在这一框架下，我们指出，尽管自主信息搜索是有意接触信息的一种典型形式，且对人们应对当今复杂的信息环境至关重要，但这一过程却鲜少受到关注。我们在德国开展了一项实地实验，结合随机鼓励干预与被动浏览器追踪，考察不同教育水平的个体如何通过在线搜索获取特定政策知识。参与者被随机分配至三个条件之一（言语鼓励、经济鼓励或控制组），以获取有关三个重要政策议题的信息，这些议题在争议程度和复杂性方面各不相同（子女抚养费、能源转型和大麻合法化）。我们估计了信息搜索对搜索后知识结果的意向治疗效应（ITT）和局部平均处理效应（LATE），重点考察教育程度和公民知识的调节作用。尽管干预使各组的信息搜索行为趋于一致，研究结果仍在一定程度上支持知识鸿沟假说：知识增益主要集中在受教育程度较高或基线公民知识水平较高的参与者中。根据我们的事后探索性分析，这些参与者似乎更善于筛选搜索结果。这些发现表明，缩小知识不平等不能仅依靠提升动机：还需要在个体层面采取干预措施以增强公民技能，并在结构层面进行调整，从而营造更加公平的学习环境。",
     "summary": "通过在线搜索实验探究高选择媒体环境中的知识差距，属于政治传播与数字媒介交叉研究。",
     "reason": "研究在线搜索环境下的知识差距，涉及数字媒体但方法为实验，计算元素有限。",
     "tags": [
@@ -13818,7 +13857,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Online targeted advertising has seen increasing use by political actors. With this technique, messages can be tailored to align with the preferences of individual recipients. In this study, we address the lack of understanding about the factors that influence voters' perceptions of political ads as tailored, as well as the extent to which tailoring perceptions (e.g., the extent to which an individual experiences a message as fitting to them) influence ad evaluation. We first argue that the issue content and the sending parties are the main drivers behind the perception of a political ad as tailored. Subsequently, we hypothesize that perceived tailoring influences ad evaluation positively. Lastly, we test what drives tailoring effects: actual tailoring or perceptions of it. To test these hypotheses, we employ an innovative design to capture ad exposure and responses. We combine the mobile experience sampling method (mESM) with data donations in the form of screenshots of actual ads received by respondents during election campaigns in the United States (2022) and Germany (2021). Our findings confirm that partisan alignment enhances the perception of the ad as tailored. We have mixed results for the effect of issue alignment, which only increases tailoring perceptions in Germany. Furthermore, ads perceived as tailored are evaluated more positively in both the US and Germany. Lastly, we find evidence for partial mediation through tailoring perceptions. Our findings have important implications for understanding the mechanisms of how targeted political ads on social media could impact society.",
-    "abstract_zh": "",
+    "abstract_zh": "政治行为体越来越多地使用在线定向广告。借助这一技术，信息可以根据个体接收者的偏好进行定制。本研究旨在弥补我们对以下问题理解不足的现状：哪些因素会影响选民认为政治广告是为其量身定制的，以及这种定制感知（例如，个体觉得某条信息与自身契合的程度）会在多大程度上影响广告评价。我们首先提出，议题内容和发送方是影响政治广告定制感知的主要因素。随后，我们假设，感知到的定制会正向影响广告评价。最后，我们检验定制效应究竟由什么驱动：实际定制，还是对定制的感知。为检验这些假设，我们采用一种创新设计来捕捉广告曝光及受众反应。我们将移动体验抽样法（mESM）与数据捐赠相结合，收集受访者在美国（2022年）和德国（2021年）选举期间收到的实际广告截图。研究结果证实，党派立场一致会增强受众对广告为其量身定制的感知。关于议题立场一致性的影响，我们得到的结果并不一致：它仅在德国提高了定制感知。此外，在美国和德国，被认为是量身定制的广告都获得了更积极的评价。最后，我们发现了定制感知发挥部分中介作用的证据。本研究结果对于理解社交媒体上的定向政治广告可能影响社会的机制具有重要意义。",
     "summary": "跨国研究个体对在线政治广告定制化程度的感知及其影响，属于政治传播领域。",
     "reason": "议题涉及在线政治广告个性化，但无摘要显示方法，可能为传统调查实验，计算元素不明确。",
     "tags": [
@@ -14280,7 +14319,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Political elites demonstrate that they belong in power through a wide set of actions, including communicating that they can express emotions like happiness. In this paper, we argue that happiness is a central tool of political communication and examine how and when politicians present as happy through facial images. We argue that women in power will express happiness more frequently as it is a dominance display that is acceptable for both women and leaders. We evaluate over 460,000 Facebook posts by Members of Congress (MOCs), extracting images and then faces from these posts, and identifying images of MOCs out of those faces. We then use a deep learning-based face analysis framework to detect happiness in facial emotions and combine this with affiliative language from automated text analysis. Women MOCs express 15% more happiness than men across all images but are not more positive in text. We use Facebook’s unique emotional reactions to show that, despite women’s higher level of happiness, this is not rewarded with more engagement by the audience. Through these evaluations, we provide evidence that gender shapes the political communication choices of political elites and the importance of images and happiness in communication.",
-    "abstract_zh": "",
+    "abstract_zh": "政治精英通过一系列举措证明自己理应掌握权力，其中包括传达自己能够表达快乐等情绪。在本文中，我们认为，快乐是政治传播的一种核心工具，并考察政治人物会在何种情况下、以何种方式通过面部图像展现快乐。我们认为，掌权女性会更频繁地表达快乐，因为快乐是一种既为女性所接受、也为领导者所接受的支配性展示。我们评估了美国国会议员（MOCs）发布的超过460,000条Facebook帖子，从中提取图像，再从图像中提取人脸，并从这些人脸中识别出国会议员的图像。随后，我们采用基于深度学习的人脸分析框架检测面部情绪中的快乐，并将检测结果与自动文本分析识别出的亲和性语言相结合。女性国会议员在所有图像中表达快乐的程度比男性高15%，但其文本表达并没有更积极。我们利用Facebook独有的情绪反应功能发现，尽管女性表现出更高程度的快乐，观众并未因此给予更多互动。通过这些评估，我们为性别会影响政治精英的政治传播选择，以及图像和快乐在传播中的重要性，提供了证据。",
     "summary": "研究美国国会男女议员政治传播中的幸福感差异，可能基于文本分析，但具体方法未明示。",
     "reason": "议题涉及政治传播，但摘要缺失，无法确认计算方法；作者常使用文本分析，但证据不足。",
     "tags": [
@@ -15001,7 +15040,7 @@
     "relevance": "High",
     "score": null,
     "abstract": "This study examines the formation of a Spanish-language digital community on YouTube aligned with Russian narratives during the Ukraine war, following the March 2022 EU and YouTube bans on RT and Sputnik. We focus on eight channels that presented themselves as independent alternatives to mainstream media narratives about the conflict. Through computational analysis of 909,913 comments from 226,038 users (February 2022–February 2025), we document this community through three converging lines of evidence: substantial subscriber growth from minimal prior audiences, significant cross-channel audience interconnection, and discursive alignment supporting Russia while expressing hostility toward Ukraine, Western allies, and mainstream media censorship. The findings suggest platform restrictions may have inadvertently strengthened this community by providing mobilizing persecution narratives. Notably, Spanish functioned as a transnational bridge, enabling European-based creators to reach both restricted European audiences and other Spanish-speaking viewers worldwide, undermining the geographic specificity of content bans and amplifying the reach of these narratives. This research illustrates challenges of content moderation in multilingual, globally connected digital ecosystems.",
-    "abstract_zh": "",
+    "abstract_zh": "本研究考察了俄乌战争期间，一个与俄罗斯叙事相呼应的西班牙语 YouTube 数字社群如何形成；此前，欧盟和 YouTube 于 2022 年 3 月封禁了 RT 和 Sputnik。我们聚焦于八个频道，这些频道将自身定位为主流媒体冲突叙事的独立替代来源。通过对 226,038 名用户在 909,913 条评论（2022 年 2 月至 2025 年 2 月）进行计算分析，我们从三条相互印证的证据线索描绘了这一社群：订阅者人数从此前极少的受众基础上大幅增长；各频道受众之间存在显著的跨频道联结；话语立场趋同，表现为支持俄罗斯，同时对乌克兰、西方盟友以及主流媒体审查表达敌意。研究结果表明，平台限制可能无意中借助迫害叙事强化了这一社群。值得注意的是，西班牙语发挥了跨国桥梁作用，使位于欧洲的创作者能够触达受限制的欧洲受众以及全球其他西班牙语使用者，从而削弱了内容禁令的地域针对性，并扩大了这些叙事的传播范围。本研究揭示了在多语言、全球互联的数字生态系统中内容审核所面临的挑战。",
     "summary": "探讨西班牙语圈亲俄数字社区如何从边缘走向动员，分析其形成机制与传播动态。",
     "reason": "研究数字社区的形成与动员，涉及社交媒体和政治传播，符合计算传播议题。",
     "tags": [
@@ -15443,7 +15482,7 @@
     "relevance": "High",
     "score": null,
     "abstract": "This was mixed-methods longitudinal study where ninety-eight participants were randomly assigned to receive a smart speaker immediately (intervention group) or after three months (wait-list control). Wellbeing (ONS4) and loneliness (De Jong Gierveld Loneliness Scale) were measured at baseline, three, and nine months, alongside in-depth qualitative interviews. Voice-recordings from the devices were also collected. Participants primarily used smart speakers for entertainment, information, and reminders, reporting benefits associated with autonomy (convenient control of routines, access to entertainment), competence (confidence and cognitive stimulation, health behaviours), and relatedness (device-based companionship). However, no significant changes were found in quantitative measures of wellbeing or loneliness. Barriers included technology apprehension, low self-efficacy, and accessibility challenges, while facilitators included gradual learning, peer support, and supportive staff. Findings suggest that smart speakers support technologically mediated companionship, which is not captured well by standard interpersonal measures of loneliness. Furthermore, smart speaker engagement creates bidirectional feedback loops, where use fosters confidence and perceived autonomy, which in turn promotes further use. Our findings from a social housing population are consistent with broader socio-technical perspectives, where digital inclusion is relational and context-dependent, requiring social scaffolding and organisational support.",
-    "abstract_zh": "",
+    "abstract_zh": "这是一项混合方法纵向研究，98名参与者被随机分配为立即获得智能音箱（干预组）或三个月后获得智能音箱（等待名单对照组）。研究在基线、3个月和9个月时测量了幸福感（ONS4）和孤独感（De Jong Gierveld Loneliness Scale），并开展了深入的定性访谈。研究还收集了设备的语音录音。参与者主要将智能音箱用于娱乐、获取信息和设置提醒，并报告了与自主性（便捷地控制日常事务、获取娱乐内容）、胜任感（增强信心和认知刺激、促进健康行为）以及关系感（通过设备获得陪伴）相关的益处。然而，幸福感或孤独感的定量测量结果均未出现显著变化。使用障碍包括对技术的顾虑、自我效能感较低以及无障碍使用方面的挑战；促进因素则包括循序渐进地学习、同伴支持和工作人员的支持。研究结果表明，智能音箱能够支持技术媒介的陪伴，而这种陪伴难以通过标准的人际孤独感测量充分捕捉。此外，使用智能音箱会形成双向反馈循环：使用可以增强信心和感知到的自主性，而这些反过来又会促进进一步使用。我们对社会住房人群的研究结果与更广泛的社会技术视角相一致：数字包容具有关系性且依赖具体情境，需要社会支持和组织层面的支持。",
     "summary": "探讨智能音箱如何支持处于数字排斥风险的老年人的独立性、能力感和关联性，属于AI技术在社会情境中的应用研究。",
     "reason": "研究智能音箱（AI设备）对老年人数字排斥的影响，涉及AI社会影响与使用行为，符合AI特别条款。",
     "tags": [
@@ -15936,7 +15975,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Recent debates about misinformation often assume that repeated media exposure reinforces inaccurate beliefs over time. Using a four-wave panel survey in Sweden (N = 3,530), this study examines cross-sectional and longitudinal intra-individual dynamics linking media use and misperceptions across multiple issue domains. Random Intercept Cross-Lagged Panel Models reveal small but consistent reciprocal within-person associations between right-wing alternative media use and misperceptions, indicating short-term reinforcing processes. However, parallel-process latent growth curve models suggest a lack of long-term linear co-evolution of media use and misperceptions. Instead, misperceptions decline on average over time and trajectories vary substantially across individuals. Together, these findings suggest short-term reinforcing dynamics without evidence of sustained linear escalation, highlighting a potential boundary condition for the Reinforcing Spirals Model (RSM) and clarifying when media exposure is most likely to shape belief trajectories in high-choice information environments.",
-    "abstract_zh": "",
+    "abstract_zh": "近期关于虚假信息的争论往往假定，反复接触媒体内容会随着时间推移强化不准确的信念。本研究采用瑞典一项包含四波调查的面板调查（N = 3,530），考察多个议题领域中媒体使用与误判之间的横断面及纵向个体内动态。随机截距交叉滞后面板模型（Random Intercept Cross-Lagged Panel Models）揭示，右翼另类媒体使用与误判之间存在幅度较小但稳定的相互个体内关联，表明存在短期强化过程。然而，并行过程潜在增长曲线模型（parallel-process latent growth curve models）显示，媒体使用与误判并未呈现长期线性共同演变。相反，误判总体上随时间推移而减少，且个体间的发展轨迹差异显著。综合而言，这些发现表明存在短期强化动态，但没有证据显示其会持续线性升级；这凸显了强化螺旋模型（Reinforcing Spirals Model，RSM）可能存在的边界条件，并阐明在高选择性信息环境中，媒体接触最有可能在何种情况下塑造信念的发展轨迹。",
     "summary": "论文通过纵向数据分析媒体使用与错误认知的关系，探讨媒体效应与选择效应，但未说明计算方法。",
     "reason": "议题涉及媒体使用与错误认知，属传播学核心，但未明确计算元素，方法可能为传统纵向调查。",
     "tags": [
@@ -16217,7 +16256,7 @@
     "relevance": "High",
     "score": null,
     "abstract": "Studies show AI can reproduce societal stereotypes and stigmas, including those related to ability. Intrinsically, there is conflict between AI’s standardization and disability studies’ critique of how technologies concretize ideas about ‘normal’ bodies, activities, pace, and movement. This article utilizes dimensions of ‘hybrid space,’ including access, agency, and awareness, as a framework to evaluate the politics of AI in smart cities from a disability perspective. We acknowledge urban AI presents differential experiences for people with various disabilities, despite espousing accessibility and/or optimization as an underlying goal. Our critique of urban AI considers the implications for perpetuating inequities with smart cities, as well as stakeholders’ capacities to help address these concerns moving forward.",
-    "abstract_zh": "",
+    "abstract_zh": "研究表明，人工智能能够再现社会刻板印象与污名，其中包括与能力相关的刻板印象和污名。从本质上说，人工智能的标准化倾向与残障研究对技术如何将关于“正常”身体、活动、节奏和移动方式的观念具体化的批判之间存在冲突。本文以“混合空间”的若干维度——包括可及性、能动性和认知——为框架，从残障视角评估智慧城市中的人工智能政治。我们指出，尽管城市人工智能声称以可及性和／或优化为根本目标，但不同残障人士的体验各不相同。我们对城市人工智能的批判，既考察其对智慧城市延续不平等现象的影响，也关注利益相关方今后应对这些问题的能力。",
     "summary": "探讨智能城市中AI系统对残障人士的无障碍、能动性与意识的影响，关注混合空间中的技术使用与社会公平问题。",
     "reason": "选题聚焦智能城市中的AI与残障群体，属于AI社会影响议题，符合计算传播纳入标准。",
     "tags": [
@@ -16390,7 +16429,7 @@
     "relevance": "High",
     "score": null,
     "abstract": "This study investigates the motivations and political correlates of large-scale platform migration in a transnational context. While prior research has emphasized social and technological drivers, the political significance of migration remains underexplored. Building on theories of alternative political expression, political and media trust, and political efficacy, this study conceptualizes platform migration as an alternative political expression. Using an online survey of a group of users with sustained adoption of RedNote, we analyze the case of “TikTok refugees,” examining five motivational mechanisms – social influence, platform-use orientation, political expression, cultural openness, and collective identity frames – and a series of political characteristics with migration. The results show that lower political and media trust, lower external efficacy, and higher internal efficacy are significantly associated with affective and perceptual dimensions of migration. In addition, political expression and cultural openness emerge as the strongest motivators, while well-recognized motivations of social influence and platform-use orientation do not show statistically significant correlation. Taken together, the findings highlight platform migration as a complex, multidimensional behavior situated at the intersection of technological change and (geo)political dynamics.",
-    "abstract_zh": "",
+    "abstract_zh": "本研究考察了跨国情境下大规模平台迁移的动机及其政治关联因素。尽管既有研究强调了社会和技术驱动因素，但迁移的政治意义仍未得到充分探讨。本研究基于替代性政治表达、政治与媒体信任以及政治效能感理论，将平台迁移概念化为一种替代性政治表达。我们通过在线问卷调查一组持续使用 RedNote 的用户，分析“TikTok 难民”这一案例，考察五种动机机制——社会影响、平台使用取向、政治表达、文化开放性和集体认同框架——以及一系列政治特征与迁移之间的关联。结果表明，较低的政治与媒体信任、较低的外部效能感以及较高的内部效能感，均与迁移的情感和感知维度显著相关。此外，政治表达和文化开放性是最强的动机，而广为认可的社会影响和平台使用取向动机则未显示出统计学上的显著相关性。总之，研究发现凸显了平台迁移是一种复杂的多维行为，处于技术变迁与（地缘）政治动态的交汇处。",
     "summary": "探讨国际用户从TikTok迁移至其他平台的动机及其政治相关因素，属于社交媒体平台与政治传播交叉研究。",
     "reason": "研究涉及社交媒体平台迁移（TikTok）及政治相关性，属于计算传播领域议题。",
     "tags": [
@@ -19296,7 +19335,7 @@
     "relevance": "High",
     "score": null,
     "abstract": "Extending diverse strands of scholarship on technology, AI, and mass/social media, we advance a multilevel framework for understanding trust in generative AI (GAI). This framework comprises three propositions: 1) trust is compartmentalized, with trust at output, agent, system, provider, and phenomenon levels anchored by distinct primary antecedents; 2) trust can spill over across levels, with trust in GAI more transferable than trust in mass/social media; 3) whether trust remains compartmentalized or spills over across levels depends on individual and contextual factors. The framework provides a theoretical foundation for future research on GAI and for designing GAI literacy interventions, systems, and policies.",
-    "abstract_zh": "",
+    "abstract_zh": "在拓展技术、人工智能以及大众／社交媒体领域的多种学术研究脉络基础上，我们提出一个多层次框架，以理解人们对生成式人工智能（GAI）的信任。该框架包含三项命题：1）信任具有区隔性：输出、智能体、系统、提供者和现象层面的信任分别由不同的主要前因支撑；2）信任能够跨层级溢出，且人们对 GAI 的信任比对大众／社交媒体的信任更容易迁移；3）信任是保持区隔还是跨层级溢出，取决于个体因素和情境因素。该框架为未来关于 GAI 的研究，以及 GAI 素养干预措施、系统和政策的设计提供了理论基础。",
     "summary": "论文提出一个多层次框架，从大众媒体、社交媒体到AI，系统理解用户对生成式AI的信任形成机制。",
     "reason": "主题聚焦生成式AI信任，属于AI社会影响与传播议题，符合AI特别条款。",
     "tags": [
@@ -21423,7 +21462,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "Mis- and disinformation are increasingly recognized in academia as threats to democracy and societal well-being. There is also a growing interest in mis- and disinformation in strategic communication research, as these are also pressing issues for major organizations. However, sociopolitical perspectives on the topic are underrepresented in the field. Moreover, many areas of disinformation research and its application in strategic communication lack an integrative concept for capturing the complexity of online disinformation and related phenomena, as well as the interplay of relevant dimensions. To close this gap in the literature, the present conceptual paper introduces the concept of information manipulation as a form of strategic political communication from the field of international relations into strategic communication research. Based on this, the paper offers an innovative perspective on how domestic and foreign information manipulation interlink. The paper endorses a whole-of-society approach to information resilience and discusses the role of strategic communication research and practice in the analysis and mitigation of information manipulation.",
-    "abstract_zh": "",
+    "abstract_zh": "学术界日益认识到，错误信息与虚假信息会威胁民主和社会福祉。战略传播研究对错误信息与虚假信息的关注也日益增加，因为它们同样是各大组织亟须应对的问题。然而，该领域对这一议题的社会政治视角仍重视不足。此外，虚假信息研究的许多领域及其在战略传播中的应用，缺乏一种整合性概念，用以把握网络虚假信息及相关现象的复杂性，以及相关维度之间的相互作用。为弥补这一文献空白，本文作为一篇概念性论文，将国际关系领域的“信息操纵”概念引入战略传播研究，并将其视为一种战略性政治传播形式。在此基础上，本文提出一种创新视角，探讨国内与外国信息操纵如何相互关联。本文倡导采取全社会路径增强信息韧性，并讨论战略传播研究与实践在分析和缓解信息操纵方面所发挥的作用。",
     "summary": "论文提出“信息操纵”概念并引入战略传播研究，探讨民主面临的内外压力，无经验数据或计算方法。",
     "reason": "概念性论文，讨论信息操纵与战略传播，无计算方法或计算议题，纯理论思辨。",
     "tags": [
@@ -21503,7 +21542,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Trust in the health sector has been declining, leading the public and organizations to turn to health influencers in their marketing strategies. As such, this study aims to investigate how patient and physician influencers, who are either generalists or specialists in chronic migraine, influence source credibility, trust in message, and purchase and sharing intentions. Guided by the social media influencer value model, we conducted a 2 (Influencer type: patient/physician) × 2 (Area of expertise: generalist/specialist) + 1 control between-subjects factorial experiment with a sample of 485 U.S. residents living with chronic or episodic migraine. We found that participants rated physician influencers as having higher levels of source expertise and rated both physician and patient influencers higher than the control on source authenticity. Specialist influencers were also rated as having higher source expertise compared to generalists and the control, but both specialist and generalist influencers were rated higher on source authenticity compared to the control. Expertise, similarity, and trustworthiness positively impacted sharing and purchase intentions. Trust in the message fully mediated the relationship between credibility components and both sharing and purchase intentions.",
-    "abstract_zh": "",
+    "abstract_zh": "医疗卫生领域的信任度持续下降，促使公众和各类组织在营销策略中转向健康领域的影响者。因此，本研究旨在考察慢性偏头痛领域的患者影响者和医生影响者（无论是全科型还是专科型）如何影响来源可信度、对信息的信任，以及购买和分享意愿。研究以社交媒体影响者价值模型为指导，针对485名居住在美国、患有慢性或发作性偏头痛的居民，开展了一项2（影响者类型：患者/医生）× 2（专业领域：全科/专科）+ 1个对照组的被试间析因实验。结果发现，参与者认为医生影响者的来源专业性更高；与对照组相比，参与者也认为医生影响者和患者影响者的来源真实性更高。与全科型影响者和对照组相比，参与者认为专科型影响者的来源专业性更高；而与对照组相比，专科型和全科型影响者的来源真实性均更高。专业性、相似性和可信赖性对分享意愿和购买意愿均有正向影响。对信息的信任完全中介了可信度各构成因素与分享意愿及购买意愿之间的关系。",
     "summary": "研究健康影响者类型和专业知识对可信度、信任及行为意图的影响，属于战略传播领域，但计算方法未知。",
     "reason": "主题涉及社交媒体影响者，但无摘要，方法未知，可能为传统调查",
     "tags": [
@@ -21714,7 +21753,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "With the ongoing digitization of communication, older adults are increasingly integrating social media and messenger apps into their everyday information repertoires. However, fine-grained knowledge of their information use on these services remains scarce. This study investigates how older adults perceive social media and messenger apps as sources of information and news (RQ1), and what types of information they use, as well as the underlying information needs (RQ2). It reports findings from an innovative within-method qualitative interview study conducted with n = 41 German users of these services aged 60 and over. The study reveals older adults’ distinct perceptions of these services’ characteristics, such as personalization and incidental exposure, as well as their diverse information uses, extending well beyond domains like health or family. Having implications for both the use and production of digital messages aimed at older adults, our study offers valuable insights for communication researchers and practitioners across various subfields.",
-    "abstract_zh": "",
+    "abstract_zh": "随着通信持续数字化，老年人日益将社交媒体和即时通讯应用纳入日常信息获取渠道。然而，对于他们如何在这些服务上使用信息，目前仍缺乏细致了解。本研究探讨老年人如何看待社交媒体和即时通讯应用作为信息与新闻来源（RQ1），以及他们使用哪些类型的信息、其背后的信息需求是什么（RQ2）。研究报告了一项创新的同方法定性访谈研究的发现，受访者为 41 名德国用户，年龄均在 60 岁及以上。研究揭示了老年人对这些服务特征（如个性化和偶然接触信息）的独特认知，也展现了他们多样化的信息使用方式，其范围远不止健康或家庭等领域。本研究对面向老年人的数字信息的使用与制作均具有启示意义，并为多个子领域的传播研究者和从业者提供了宝贵见解。",
     "summary": "研究老年人对社交媒体和即时通讯应用作为新闻信息源的看法、需求和使用，采用定性多方法，无计算手段。",
     "reason": "主题涉及社交媒体但采用定性多方法，无计算元素，属传统传播研究。",
     "tags": [
@@ -21858,7 +21897,7 @@
     "relevance": "High",
     "score": null,
     "abstract": "Influencer marketing is a core monetisation practice within the creator economy, which contributes to the presence of commercial content on platforms. To ensure audiences are informed, influencers are legally and platform-mandated to disclose when their content is advertising. This article examines how disclosure, as a form of governance, is negotiated on TikTok by influencers who call out and are called out for undisclosed ads, as well as by users whom disclosure allegedly aims to protect. By analysing callout videos, their comments, and comments on the alleged undisclosed ads, the study explores interpretations of disclosure – relying on and extending beyond legal frameworks – and the strategic use of regulation by actors who position themselves as governors of influencer culture. I unpack how the absence of disclosure is constructed as (1) meaningful, aligning with the influencer's commercial goals, and leaving certain groups vulnerable because they are presumed to be unable to decode its commercial nature; and (2) unnecessary due to ambivalence toward governance through disclosure. Building on research about informal governance via calling out in influencer culture, I demonstrate how calling out is mobilised for engagement, contributes to the gendered policing of feminised digital labour, and oscillates between condemning harmful behaviour and causing harm.",
-    "abstract_zh": "",
+    "abstract_zh": "网红营销是创作者经济中的核心变现实践，促使平台上商业内容不断涌现。为确保受众知情，法律和平台规则均要求网红在内容属于广告时予以披露。本文考察披露作为一种治理形式，如何在 TikTok 上被协商：参与协商的既有揭露未披露广告行为的网红，也有被揭露此类行为的网红，还有据称披露机制旨在保护的用户。通过分析揭露视频、视频评论，以及对涉嫌未披露广告的评论，本研究探讨人们如何理解披露——这种理解既借助法律框架，也超越法律框架——并考察将自身定位为网红文化治理者的行动者如何策略性地运用监管机制。我剖析了未披露行为如何被建构为：(1) 有意义的，它契合网红的商业目标，并使某些群体处于易受伤害的境地，因为人们认为这些群体无法识别内容的商业属性；以及 (2) 没有必要的，这源于人们对通过披露实施治理持矛盾态度。在有关网红文化中通过揭露进行非正式治理的研究基础上，我阐明了揭露行为如何被用于提高互动、助长对女性化数字劳动的性别化规训，并在谴责有害行为与造成伤害之间摇摆。",
     "summary": "探讨TikTok上网红信息披露行为及其对关注者的保护，分析平台治理中的新机制。",
     "reason": "研究TikTok平台网红文化，涉及社交媒体平台治理与信息披露，属于计算传播领域。",
     "tags": [
@@ -21929,7 +21968,7 @@
     "relevance": "High",
     "score": null,
     "abstract": "In order for researchers and citizens to understand the significance of social media platforms to political campaigns and elections, it is necessary to maintain a transparent and responsible framework for researcher data access. However, inconsistent data access approaches have hindered global research on social media and elections. To explore this challenge and propose a set of policy recommendations, we compile a list of data access approaches and analyze them along two dimensions: (1) independent-versus-collaborative approaches; (2) consumption-versus-content data. We highlight the ephemeral nature of permission-based data access, the lack of support for consumption-based data access programs, and the need to support a plurality of data access approaches when studying elections. Finally, we argue that election researchers are uniquely situated to advocate for more researcher data access, build multi-institutional data archives, and leverage relatively new data access policies.",
-    "abstract_zh": "",
+    "abstract_zh": "为了使研究人员和公民理解社交媒体平台对政治竞选和选举的重要性，必须建立透明且负责任的研究者数据访问框架。然而，数据访问方式不一致，阻碍了全球范围内关于社交媒体与选举的研究。为探讨这一挑战并提出一系列政策建议，我们汇总了各种数据访问方式，并从两个维度对其进行分析：（1）独立方式与协作方式；（2）消费数据与内容数据。我们指出，基于许可的数据访问具有短暂性，基于消费数据的数据访问计划缺乏支持，并强调研究选举时需要支持多元的数据访问方式。最后，我们认为，选举研究者具有独特优势，可以倡导扩大研究者的数据访问权限、建立多机构数据档案库，并利用相对较新的数据访问政策。",
     "summary": "论文评估平台数据访问的价格、技能和权限因素，探讨其对选举研究的影响，关注平台API及数据可得性问题。",
     "reason": "研究平台数据访问对选举研究的影响，涉及社交媒体数据获取与计算传播方法，属于计算传播核心议题。",
     "tags": [
@@ -21965,7 +22004,7 @@
     "relevance": "High",
     "score": null,
     "abstract": "Search engines like Google have become major information gatekeepers that use artificial intelligence (AI) to determine who and what voters find when searching for political information. Yet there is concern that biases in algorithmically curated representation of women politicians in online search results mirror and amplify structural inequalities and therefore further reduce women’s electoral chances. We empirically assess the prevalence and consequences of algorithmic gender bias in political Google searches in a series of four studies. First, we conduct two multinational algorithm audits of political image searches (study 1: 56 countries and 6,363 images; study 2: 11 countries and 152,098 images) to assess women’s quantitative representation in search results. We find that women politicians’ algorithmic representation on average accurately mirrors the actual gender composition of legislative bodies while consistently remaining below absolute gender parity. Second, we show in two online experiments from three different samples (1,388 respondents in total) how more extreme cases of algorithmic underrepresentation can influence human perceptions of the political reality and actively reinforce a white and masculinized view of politics. These misperceptions act as a casual conduit through which algorithmic biases can not only diminish the perceived chances of winning an election for minoritized candidates but also result in voters feeling that their voices matter less. Together, the results highlight the risk that, under certain conditions, algorithmic systems like search engines can negatively impact electoral processes.",
-    "abstract_zh": "",
+    "abstract_zh": "Google 等搜索引擎已成为重要的信息把关者，运用人工智能（AI）决定选民在搜索政治信息时会看到哪些人和内容。然而，人们担忧，在线搜索结果中经算法筛选呈现的女性政治人物存在偏差，这种呈现既映照并加剧了结构性不平等，也因此进一步降低女性当选的机会。我们通过四项研究，实证评估政治类 Google 搜索中算法性性别偏见的普遍程度及其后果。首先，我们对政治人物图片搜索开展了两项跨国算法审计（研究 1：56 个国家、6,363 张图片；研究 2：11 个国家、152,098 张图片），以评估女性在搜索结果中的数量代表性。我们发现，平均而言，女性政治人物的算法呈现准确反映了立法机构的实际性别构成，但始终未能达到绝对性别平等。其次，我们通过来自三个不同样本的两项在线实验（共 1,388 名受访者），说明算法性代表不足在更为极端的情况下如何影响人们对政治现实的认知，并主动强化一种白人化、男性化的政治观。这些认知偏差构成了一种因果途径：算法偏见不仅会降低少数群体候选人被认为赢得选举的可能性，还会让选民感到自己的声音不那么重要。总体而言，研究结果凸显了这样一种风险：在特定条件下，搜索引擎等算法系统可能对选举进程产生负面影响。",
     "summary": "论文研究跨国政治Google搜索中女性算法代表性不足的现象及其后果，属于计算传播领域。",
     "reason": "研究算法搜索结果中的性别代表性，涉及算法偏差与政治传播，使用数字化方法。",
     "tags": [
@@ -22240,7 +22279,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "This article analyzes the software container as a device central to the rise of cloud capitalism. Firms like Google pioneered software containers internally as infrastructure for their own production, then externalized them as open-source standards, accelerating and modularizing the processes by which developers build, deploy, and circulate software to end users. Engineers and entrepreneurs themselves have consistently invoked the shipping container – through imagery, rhetoric, and technical strategy – to frame software containers as portable, modular units promising frictionless scalability. I read against these invocations to reinterpret the software container as part of a broader logistical regime, one that governs circulation and exchange alongside the infrastructural power of data centers and networks. Through a history of container technologies in software from Unix ‘jails’ and Sun’s Solaris Zones to Google’s Borg and the emergence of Docker and Kubernetes, I show how this rhetoric and standardization helped legitimate the expansion of hyperscalers and consolidate new forms of dependency. By bridging critical scholarship on infrastructure with critical logistics, I then argue that hyperscalers’ dominance rests not only on physical infrastructures but also on abstractions like software containers that standardize and format software as a commodity for global circulation. This logistical perspective reframes openness, dependency, and control in the cloud as problems of circulation, and opens new avenues for studying how logistical forms extend capitalist power into computational infrastructures.",
-    "abstract_zh": "",
+    "abstract_zh": "本文分析了软件容器这一技术装置如何成为云资本主义崛起的核心。Google 等公司率先在内部将软件容器用作自身生产的基础设施，随后又将其外化为开源标准，从而加速并模块化开发者构建、部署软件并将其交付给终端用户的流程。工程师和企业家始终借助意象、话语和技术策略援引海运集装箱，将软件容器描述为可移植、模块化的单元，承诺实现无摩擦扩展。我对这些说法提出质疑，重新将软件容器理解为更广泛物流体制的一部分：这一体制在数据中心和网络所构成的基础设施权力之外，也支配着流通与交换。通过梳理软件中容器技术的发展史——从 Unix“jails”和 Sun 的 Solaris Zones，到 Google 的 Borg，再到 Docker 和 Kubernetes 的兴起——我展示了这些话语与标准化如何助力大型超大规模云服务商（hyperscalers）的扩张获得正当性，并巩固新型依赖关系。通过将基础设施批判研究与物流批判研究结合起来，我进一步指出，超大规模云服务商的主导地位不仅依托物理基础设施，也依托软件容器这类抽象形式；它们将软件标准化、格式化为可在全球流通的商品。这一物流视角将云领域中的开放、依赖与控制重新界定为流通问题，并为研究物流形式如何将资本主义权力延伸至计算基础设施开辟了新的路径。",
     "summary": "论文探讨超大规模云服务商作为物流体制，分析软件容器与云资本流动，属于理论批判研究。",
     "reason": "标题聚焦云基础设施的资本流通，属于批判性政治经济学分析，无计算方法和经验数据。",
     "tags": [
@@ -22378,7 +22417,7 @@
     "relevance": "High",
     "score": null,
     "abstract": "This study investigates how Chinese gay men engage with LGBTQ+ content on social media and how such interactions shape their psychological well-being. In a context of stigma and censorship, platforms like Douyin and Rednote provide rare access to community, identity affirmation, and information. Drawing on semi-structured interviews (N = 23), the study explores the perceived importance of LGBTQ+ content and the ambivalent effects of different modes of engagement. While participants distinguished between active use and passive use, their accounts revealed that these modes often co-occur, and that algorithms crucially mediate what content is seen, amplifying both affirming and distressing material. Findings show that LGBTQ+ content is valued for fostering belonging, emotional support, and health-related knowledge, yet it can also generate anxiety and upward comparison. We conclude that these experiences constitute an asymmetrical ambivalence in which the structural pressures of the Chinese digital environment complicate the psychological benefits of community visibility.",
-    "abstract_zh": "",
+    "abstract_zh": "本研究考察中国男同性恋者如何在社交媒体上接触 LGBTQ+ 内容，以及此类互动如何影响其心理健康。在污名化与审查并存的背景下，抖音和小红书等平台提供了难得的机会，使人们能够建立社群联系、肯定身份并获取信息。本研究基于半结构式访谈（N = 23），探讨参与者认为 LGBTQ+ 内容的重要性，以及不同参与方式所带来的矛盾影响。尽管参与者区分了主动使用和被动使用，但他们的叙述表明，这两种方式往往同时出现；算法则对用户所看到的内容起着关键的中介作用，既放大肯定性内容，也放大令人痛苦的内容。研究发现，LGBTQ+ 内容有助于增强归属感、提供情感支持并传播健康相关知识，但也可能引发焦虑和向上比较。我们认为，这些体验构成一种不对称的矛盾性：在中国数字环境中，结构性压力使社群可见性带来的心理益处变得复杂。",
     "summary": "研究中国男同性恋者在社交媒体中算法矛盾心理及其对心理健康的影响，结合算法与社媒使用议题。",
     "reason": "选题涉及社交媒体与算法对心理健康的影响，属计算传播领域议题。",
     "tags": [
@@ -22413,7 +22452,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Recent glucagon-like peptide-1 receptor agonists, commonly known as Obesity Management Medications (OMMs), have disrupted clinical and public conversations about obesity. Although clinical outcomes are well studied, less is known about how online discussions influence acceptance, skepticism, and stigma. Using a netnographic approach with computational text analysis, we analysed Reddit discussions and identified four recurring themes: stigma and social perceptions of being overweight; privilege and access to treatment; online misinformation and brand confusion; and skepticism and perceived risks. We show how portrayals of OMMs as ‘miracle solutions’ coexist with concerns about side effects, relapse, and unequal access, and how these tensions circulate through peer interactions and media narratives. The study contributes to digital health communication by explaining how publics negotiate meaning, assess credibility, and form perceptions in online environments, with implications for governing online health information and reducing harm.",
-    "abstract_zh": "",
+    "abstract_zh": "近期的胰高血糖素样肽-1 受体激动剂（通常称为肥胖管理药物，OMMs）改变了临床和公众对肥胖的讨论。尽管其临床结局已得到充分研究，但人们对在线讨论如何影响公众的接受度、怀疑态度和污名化认知仍知之甚少。本研究采用网络民族志方法并结合计算文本分析，对 Reddit 上的讨论进行分析，识别出四个反复出现的主题：超重者面临的污名化和社会认知；治疗的特权与可及性；在线错误信息与品牌混淆；以及怀疑态度和感知风险。研究揭示了将 OMMs 描绘为“神奇疗法”的说法，如何与对副作用、病情复发和获取机会不平等的担忧并存，以及这些矛盾如何通过同伴互动和媒体叙事传播。本研究通过阐释公众如何在网络环境中协商意义、评估可信度并形成认知，为数字健康传播领域作出贡献，并对在线健康信息治理和减少危害具有启示意义。",
     "summary": "论文探讨在线消费者关于肥胖管理药物的叙事，分析从污名到怀疑的转变，可能基于社交媒体内容，但方法未明确。",
     "reason": "主题涉及在线消费者叙事，但无摘要无法确认是否使用计算方法，可能为传统质性分析。",
     "tags": [
@@ -22656,7 +22695,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Using a preregistered two-wave panel of Japanese young adults during the 2025 election, this study tests links between political-video viewing and (i) perceived intergenerational unfairness and (ii) distrust of mainstream media. Fixed-effects estimates show both directions non-significant, implying minimal short-term attitude conversion. A two-wave CLPM finds only the attitude→viewing path significant, consistent with demand-driven “sorting.” Declining political satisfaction consistently predicts higher media distrust. We propose an integrated framework: (i) a short-run upper bound on within-person change, (ii) video’s primary function as sorting, and (iii) a three-way linkage of demand, supply, and institutional evaluations.",
-    "abstract_zh": "",
+    "abstract_zh": "本研究利用2025年选举期间对日本年轻成年人开展的、预注册的两波面板调查，检验政治视频观看与（i）感知到的代际不公，以及（ii）对主流媒体的不信任之间的关联。固定效应估计显示，两个方向的关联均不显著，表明短期内态度转变极小。两波交叉滞后面板模型（CLPM）仅发现“态度→观看”路径显著，这与需求驱动的“选择性聚集”相符。政治满意度下降始终预示着更高的媒体不信任。我们提出一个整合框架：（i）个体内变化的短期上限；（ii）视频主要发挥选择性聚集的作用；以及（iii）需求、供给与制度评价之间的三方关联。",
     "summary": "研究日本2025选举中政治视频观看、代际不公平与媒体不信任之间的关系。",
     "reason": "主题涉及数字媒体政治传播，但未明确展示计算方法，方法传统或计算未知。",
     "tags": [
@@ -24595,7 +24634,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "When the Foundation for Internet Domain Registration in the Netherlands (SIDN) announced plans to migrate to Amazon Web Services (AWS) in 2024, it sparked intense political debate about critical internet infrastructure. This paper examines how hyperscale cloud migration changes the operational autonomy legitimating internet governance institutions. Drawing on document analysis and 13 interviews, I introduce ‘cloud drift’ to demonstrate what can happen when public interest institutions adopt Big Tech’s commercial, hyperscaler cloud computing environments. Internet governance organizations historically derive legitimacy from operational control over infrastructure. Cloud migration disrupts this through three dynamics: (1) expertise displacement as cloud-specific skills replace mission-focused knowledge, (2) systems change as control over ‘production environments’ and infrastructure transfers to proprietary clouds, and (3) purpose reorientation as local public stewards become globally scalable Software-As-A-Service (SaaS) providers. This case study shows how these three dynamics lead SIDN to prioritize vertical scalability over horizontal operational resilience, shifting organizational priorities from public interest stewardship metrics toward market-driven performance indicators. Even partial adoption or planning for such a migration can transform institutions, making the hyperscale cloud appear inevitable. SIDN’s case reveals patterns that likely extend to universities, media organizations, governments, and civil society institutions whose authority depends on operational independence. This research opens novel conversations about how hyperscaler cloud computing reshapes governance legitimacy and democratic control over essential digital services.",
-    "abstract_zh": "",
+    "abstract_zh": "当荷兰互联网域名注册基金会（SIDN）宣布计划于 2024 年迁移至亚马逊云科技（AWS）时，引发了围绕互联网关键基础设施的激烈政治辩论。本文考察超大规模云迁移如何改变互联网治理机构赖以获得正当性的运营自主权。基于文献分析和 13 次访谈，我提出“云漂移”（cloud drift）这一概念，以说明公共利益机构采用大型科技公司的商业化超大规模云计算环境时可能发生的变化。互联网治理组织历来通过对基础设施的运营控制来获得正当性。云迁移通过三种动态打破这种模式：（1）专业知识置换：云计算特定技能取代以使命为中心的知识；（2）系统变迁：对“生产环境”和基础设施的控制权转移至专有云；（3）目标重定向：本地公共利益管理者转变为可在全球扩展的软件即服务（SaaS）提供商。本案例研究表明，这三种动态促使 SIDN 优先考虑垂直扩展能力，而非横向运营韧性，使组织优先事项从公共利益管理指标转向市场驱动的绩效指标。即使只是部分采用或计划进行此类迁移，也可能改变机构，使超大规模云看似不可避免。SIDN 的案例揭示了一些可能同样适用于大学、媒体组织、政府和民间社会机构的模式，这些机构的权威取决于运营独立性。本研究开启了新的讨论，探讨超大规模云计算如何重塑治理正当性，以及对基本数字服务的民主控制。",
     "summary": "论文探讨超大规模云服务商如何塑造互联网治理，属于数字基础设施与治理研究，无计算方法。",
     "reason": "主题涉及云计算与互联网治理，但未体现计算传播的方法或议题，倾向批判性分析。",
     "tags": [
@@ -24696,7 +24735,7 @@
     "relevance": "High",
     "score": null,
     "abstract": "The Digital Services Act (DSA) creates unprecedented opportunities for research into platform-driven systemic risks, but researchers outside Europe face practical and theoretical constraints. This article examines these limitations and identifies pathways for productive engagement. For most non-European researchers, GDPR compliance creates a fundamental choice. They can work with non-personal data from anywhere, or work with personal data only within the EU – a choice with significant implications for research design. Article 40’s focus on systemic risk in Europe further limits which questions qualify for access. In this article, I identify three categories of research that fit within this scope while addressing globally relevant questions: studies of core platform characteristics, research on cross-border dynamics affecting European users, and comparative work contextualizing European risk. Researchers who want to take advantage of these opportunities also have a responsibility to engage with the DSA framework in good faith, both to maintain its legitimacy and to ensure this regulatory experiment generates knowledge that genuinely serves the European public.",
-    "abstract_zh": "",
+    "abstract_zh": "《数字服务法》（DSA）为研究平台驱动的系统性风险创造了前所未有的机遇，但欧洲以外的研究人员面临实际和理论上的限制。本文探讨了这些限制，并指出开展有效研究的途径。对于大多数非欧洲研究人员而言，遵守《通用数据保护条例》（GDPR）意味着必须作出一项根本性选择：可以在任何地点使用非个人数据开展研究，也可以仅在欧盟境内使用个人数据开展研究——这一选择对研究设计有重大影响。第40条聚焦欧洲的系统性风险，进一步限制了符合数据访问条件的研究问题。本文指出了三类既符合这一范围、又探讨具有全球相关性问题的研究：关于平台核心特征的研究、关于影响欧洲用户的跨境动态的研究，以及将欧洲风险置于背景中进行比较的研究。希望把握这些机遇的研究人员也有责任本着诚信参与DSA框架，既维护其合法性，也确保这一监管试验能够产生真正服务于欧洲公众的知识。",
     "summary": "论文探讨数字服务法案（DSA）对欧盟以外地区研究访问权限的影响及其限制，关注平台数据透明度与学术研究的跨国可及性。",
     "reason": "选题涉及平台数据访问与DSA监管，属于计算传播的治理与数据基础设施议题，直接关联数字平台研究。",
     "tags": [
@@ -24730,7 +24769,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "Most military organizations require a steady flow of volunteers to remain operationally effective. These volunteers are enticed to serve with advertising in newspapers and magazines, commercials on radio and television, and a plethora of online content. Considerable sums of money are spent on such promotion, but little is known about how it is developed or who develops it, with most existing studies devoted to the recruiting drives of the two world wars or Cold War. In this article, I shift focus to more recent times to show how recruiters use digital media to promote service, how the media industries are implicated in, and in many cases driving forces behind, such promotion, and why their work can be considered a form of strategic communications. The premise, spelled out at the outset, is that recruiters require varying forms of private expertise to operate. The evidence, which takes the form of a comparative case-study analysis of recent recruiting work in Germany, Japan, and Russia, suggests recruiters are “strategic actors” whose role in promoting and justifying service warrants close attention.",
-    "abstract_zh": "",
+    "abstract_zh": "大多数军事组织都需要持续的志愿者补充，才能保持有效运作。为吸引志愿者服役，相关机构会在报纸和杂志上刊登广告，在广播和电视上播放商业广告，并发布大量在线内容。这类宣传耗资巨大，但人们对其如何策划、由谁策划却知之甚少；现有研究大多聚焦于两次世界大战或冷战时期的招募活动。本文将目光转向近年，探讨招募人员如何利用数字媒体宣传服役，媒体产业如何参与其中，并在许多情况下成为推动此类宣传的力量，以及为何这类工作可被视为一种战略传播。本文开篇阐明的前提是：招募人员需要借助各种形式的私人专业知识才能开展工作。本文通过对德国、日本和俄罗斯近期招募工作的比较案例分析所获得的证据表明，招募人员是“战略行动者”，他们在宣传服役并为服役辩护方面所发挥的作用值得深入关注。",
     "summary": "论文探讨德国、日本、俄罗斯三国军队的招募策略，聚焦公共目标与私营企业关系，属传统战略传播研究，未涉及计算传播元素。",
     "reason": "主题为军事招募的战略传播，无计算方法和计算传播议题，属于传统传播研究。",
     "tags": [
@@ -25232,7 +25271,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "This study investigates the impact of stage-specific media sentiment on IPO underpricing in China’s A-share market during the transitional period of registration-based reform. Using computer-assisted content analysis of 5,988 news articles covering 239 IPOs in 2022, we identify pronounced temporal dynamics in financial media coverage. Media attention peaks before listing, while tone shifts from predominantly negative pre-IPO to markedly positive on the IPO day, before moderating post-IPO. Empirical results show that pre-IPO sentiment significantly predicts first-day returns: more negative coverage is associated with greater underpricing, whereas positive sentiment corresponds to lower initial returns. Sentiment reversal from the pre-IPO stage to the listing day is also positively related to first-day returns, suggesting that short-term expectation revisions may contribute to underpricing. By contrast, media attention exerts only limited and firm-size-contingent effects. These findings are consistent with ex-ante uncertainty and prospect theory, suggesting that pessimistic pre-IPO framing may elevate perceived uncertainty and lead to more conservative offer pricing in a retail-dominated market. While based on a transitional regulatory year, causal interpretation remains subject to potential endogeneity. Future research using multi-year data and stronger identification strategies could further clarify the causal and long-term valuation effects.",
-    "abstract_zh": "",
+    "abstract_zh": "本研究考察了注册制改革过渡期中国A股市场中，分阶段媒体情绪对IPO抑价的影响。我们运用计算机辅助内容分析，对2022年涉及239宗IPO的5,988篇新闻报道进行研究，发现财经媒体报道呈现显著的时间动态特征。媒体关注度在上市前达到峰值，而报道基调则从IPO前以负面为主，转为IPO当日明显偏正面，随后在IPO后有所回落。实证结果表明，IPO前的情绪能够显著预测首日回报：报道越负面，抑价程度越高；情绪越正面，初始回报则越低。从IPO前到上市日的情绪反转也与首日回报正相关，这表明短期预期修正可能助长抑价。相比之下，媒体关注度的影响有限，且取决于企业规模。这些发现与事前不确定性理论和前景理论相符，表明在散户占主导的市场中，IPO前的悲观报道可能提高感知不确定性，进而促使发行定价更为保守。尽管本研究基于监管过渡年份的数据，但因果解释仍可能受到内生性问题的影响。未来研究可利用多年数据和更有力的识别策略，进一步厘清因果关系及其对长期估值的影响。",
     "summary": "研究中国媒体情绪对IPO抑价的影响，属于媒体经济学领域，可能结合文本情感分析与计量方法，但计算传播属性较弱。",
     "reason": "主题涉及媒体情绪与金融市场，可能使用文本分析方法，但无摘要且议题偏向媒体经济学，计算传播特征不明确。",
     "tags": [
@@ -39453,7 +39492,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "Rapid development of highly sophisticated digital technology such as mobile technology has brought an unprecedented impact on corporate governance. Drawing on organisational information processing theory, we hypothesise that digital transformation affects cost behaviour. Through empirical analysis, we confirm that: a) digital transformation significantly reduces both cost stickiness and cost anti-stickiness; b) reducing resource adjustment costs and managerial opportunism serve as the intermediary factors linking digital transformation to cost stickiness and anti-stickiness. Additionally, digital transformation can help mitigate cost anti-stickiness by diminishing managerial pessimism; c) the influence of digital transformation in reducing asymmetric cost behaviour is particularly noticeable among companies operating in highly competitive industries and exhibiting a strong entrepreneurial orientation; d) cost asymmetry hampers corporate innovation, and digital transformation can bolster corporate innovation performance by mitigating cost asymmetry. Our findings underscore the significance of transitioning to digitalisation on business management decision making and offer valuable guidance for implementing digital transformation strategies.",
-    "abstract_zh": "",
+    "abstract_zh": "移动技术等高度复杂的数字技术迅速发展，对公司治理产生了前所未有的影响。基于组织信息处理理论，我们提出数字化转型会影响成本行为。通过实证分析，我们确认：（a）数字化转型显著降低了成本粘性和成本反粘性；（b）降低资源调整成本和管理者机会主义，是连接数字化转型与成本粘性及成本反粘性的中介因素。此外，数字化转型还可通过减轻管理者悲观情绪来缓解成本反粘性；（c）对于身处竞争激烈行业且具有较强创业导向的企业而言，数字化转型降低成本非对称性的作用尤为显著；（d）成本非对称性会阻碍企业创新，而数字化转型能够通过缓解成本非对称性提升企业创新绩效。我们的研究结果凸显了企业管理决策向数字化转型的重要意义，并为实施数字化转型战略提供了有价值的指导。",
     "summary": "论文研究数字化转型中不对称成本行为的变化，属于管理会计领域，未使用计算传播方法。",
     "reason": "主题为管理会计中的成本行为与数字化转型，不涉及传播议题和计算方法。",
     "tags": [
@@ -40287,7 +40326,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "This study examines the impact of three types of information provided by live streamers on the trust and purchase intentions of new and experienced viewers. The findings suggest that live streamers' personal information does not significantly affect first-time viewers' trust or purchase intentions. Conversely, it positively influences cognitive rather than affective trust, and subsequent purchase intentions among repeat viewers. Product comparisons strongly affect viewers' purchase intentions by fostering cognitive trust. Furthermore, product comparison information exerts the most significant direct impact on purchase intentions among repeat viewers. In contrast, product customisation information demonstrates the strongest effect on purchase intentions among first-time viewers. Notably, the relationship between information and purchase intentions for both first-time and repeat viewers is not fully mediated by trust in the live streamer.",
-    "abstract_zh": "",
+    "abstract_zh": "本研究考察了直播主播提供的三类信息对新观众和有观看经验的观众的信任与购买意愿的影响。研究结果表明，直播主播的个人信息不会显著影响首次观看者的信任或购买意愿。相反，这类信息会正向影响回访观众的认知信任（而非情感信任）及其后续购买意愿。产品对比通过促进认知信任，显著影响观众的购买意愿。此外，在回访观众中，产品对比信息对购买意愿的直接影响最为显著。与之相反，产品定制信息对首次观看者购买意愿的影响最强。值得注意的是，对于首次观看者和回访观众而言，信息与购买意愿之间的关系并未完全由其对直播主播的信任所中介。",
     "summary": "探讨个人信息、产品比较和定制化信息如何影响首次与重复观看者的信任及购买意愿，属于移动商务领域。",
     "reason": "研究聚焦电商信息对信任和购买意愿的影响，无社交媒体、AI或计算方法，属传统消费者行为研究。",
     "tags": [
@@ -40321,7 +40360,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Podcasts have emerged as a popular mobile media in China, yet factors driving sustained user engagement remain underexplored. This study extends the ECM-UTAUT2 model by introducing a novel internal factor, perceived concomitance, which captures users' ability to integrate podcast listening into daily routines and psychological accompaniment. In addition, two external factors, content gratification and social gratification, derived from uses and gratifications theory, are incorporated. Analysis of survey data from Chinese podcast users highlights the critical roles of perceived concomitance, content gratification, user satisfaction, performance expectancy, and confirmation in sustaining engagement. However, social gratification and social influence do not exhibit significant impacts, reflecting cultural and contextual differences in Chinese podcast consumption compared to Western contexts. Our research offers practical insights for fostering sustained engagement in the Chinese podcast market.",
-    "abstract_zh": "",
+    "abstract_zh": "播客已成为中国颇受欢迎的移动媒体，但推动用户持续参与的因素仍未得到充分探讨。本研究扩展了 ECM-UTAUT2 模型，引入一种新型内部因素——感知伴随性，用以衡量用户将播客收听融入日常生活并获得心理陪伴的能力。此外，本研究还纳入了源自使用与满足理论的两种外部因素：内容满足和社交满足。对中国播客用户调查数据的分析表明，感知伴随性、内容满足、用户满意度、绩效期望和确认对维持用户参与至关重要。然而，社交满足和社会影响并未表现出显著作用，这反映了中国播客消费与西方情境之间的文化和情境差异。本研究为促进中国播客市场中的持续参与提供了实践启示。",
     "summary": "基于ECM-UTAUT2框架，探讨中国听众持续使用播客的影响因素。",
     "reason": "议题涉及数字媒体播客使用，但采用传统量化模型，无计算元素。",
     "tags": [
@@ -46598,7 +46637,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Incidental exposure has become a central concept in political communication research. Scholars have argued that individuals may learn about politics even without intending to do so due to mixing political information with non-political information. However, scholars focused solely on political information and ignored the fact that individuals can encounter non-political information incidentally. Incidental exposure to non-political content (IENP) may distract from political information. We distinguish between first-(scanning incidentally encountered content) and secondlevel IENP (effortful processing of incidentally encountered content). In an online experiment, respondents (N = 329) were instructed to learn about political news intentionally. We manipulated high (second-level) vs. low (first-level IENP) relevance of incidentally encountered non-political information. The control group experienced no IENP. Findings suggest that (a) first-level IENP reduces the selection of and time spent with political news, and (b) second-level IENP increases the selection of and time spent with non-political content. Learning was not affected. Implications are discussed.",
-    "abstract_zh": "",
+    "abstract_zh": "偶然接触已成为政治传播研究中的核心概念。学者们认为，由于政治信息与非政治信息混杂，个体即使没有主动意图，也可能了解政治。然而，学者们只关注政治信息，忽视了个体也可能偶然接触非政治信息。偶然接触非政治内容（IENP）可能会分散个体对政治信息的注意力。我们区分了第一层级（浏览偶然遇到的内容）和第二层级 IENP（对偶然遇到的内容进行费力加工）。在一项在线实验中，受访者（N = 329）被要求主动了解政治新闻。我们操纵了偶然接触的非政治信息的相关性高低（分别对应第二层级和第一层级 IENP）。控制组未经历 IENP。研究结果表明：（a）第一层级 IENP 会减少对政治新闻的选择及其接触时间；（b）第二层级 IENP 会增加对非政治内容的选择及其接触时间。学习效果未受影响。文末讨论了研究启示。",
     "summary": "研究在线偶然接触非政治内容对政治学习的干扰效果，探讨数字平台信息接触的传播影响。",
     "reason": "涉及在线偶然接触与政治学习，属数字媒体传播议题，但方法可能为传统调查或实验，计算方法不明确。",
     "tags": [
@@ -51653,7 +51692,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "We apply relational turbulence theory to identify relationship characteristics and features of interpersonal interactions that contribute to relational turbulence for couples experiencing infertility. This study identified relational uncertainty and interference from partners as relationship characteristics associated with perceived partner responsiveness and negative emotions, which in turn correspond with topic avoidance and relationship talk in interpersonal episodes, which contribute to perceptions of relational turbulence. Women (N = 152) who were experiencing infertility completed an online survey about their perceptions of their relationship and communication with their partner. Data were analyzed using structural equation modeling. Results are consistent with the theorized cognitive pathways to turbulence but offer less support for emotional pathways. The theoretical and practical implications of these findings are discussed.",
-    "abstract_zh": "",
+    "abstract_zh": "我们运用关系动荡理论，识别导致经历不孕症的伴侣产生关系动荡的关系特征及人际互动特点。本研究发现，关系不确定性和伴侣干扰是与感知到的伴侣回应性及负面情绪相关的关系特征；这些因素进而与人际互动中的话题回避和关系讨论相对应，并导致对关系动荡的感知。经历不孕症的女性（N = 152）完成了一项在线调查，报告她们对自身关系及与伴侣沟通的看法。研究采用结构方程模型分析数据。结果与理论提出的认知路径相符，但对情绪路径的支持较弱。本文讨论了这些发现的理论与实践意义。",
     "summary": "基于关系动荡理论，考察不孕女性在认知、情感和传播层面的因素对关系动荡的预测作用。",
     "reason": "主题为人际传播与健康传播，未涉及AI、社交媒体或计算方法，属于传统研究。",
     "tags": [
@@ -56479,7 +56518,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "Nostalgic consumption among youth has gained increased attention in the digital age, yet few studies have explored how online communities collectively reshape personal memories. This study addresses that gap by examining how Chinese youth develop identity and community through the animated character GG Bond, which was originally aimed at children but was reappropriated in adulthood. Using qualitative data gathered from social media platforms during 2024, thematic and narrative analyses are employed to uncover how personal childhood reminiscences are converted into shared cultural experiences. The findings demonstrate that second-creation practices, interactive commentary, and merchandise engagement foster collective identity, emotional relief, and a sense of belonging among Gen Z consumers. By highlighting how digital infrastructure transforms nostalgia into an active, networked phenomenon, this study advances our understanding of participatory culture and youth identity. The results offer broader implications for consumer culture theory, media studies, and digital marketing, illustrating the potential of nostalgia to drive community formation and brand resonance in online environments.",
-    "abstract_zh": "",
+    "abstract_zh": "在数字时代，青年群体的怀旧消费日益受到关注，但鲜有研究探讨网络社群如何共同重塑个人记忆。本研究通过考察中国青年如何借助动画角色猪猪侠建构身份认同与社群关系，填补了这一研究空白。猪猪侠最初面向儿童创作，后被人们在成年后重新挪用。本研究采用2024年从社交媒体平台收集的定性数据，并运用主题分析与叙事分析，揭示个人童年回忆如何转化为共享的文化体验。研究结果表明，二次创作实践、互动评论以及商品消费，能够促进Z世代消费者形成集体认同、获得情感慰藉并增强归属感。本研究凸显了数字基础设施如何将怀旧转变为一种积极参与、彼此联结的现象，从而深化了我们对参与式文化与青年身份认同的理解。研究结果对消费者文化理论、媒体研究和数字营销具有更广泛的启示，展现了怀旧在网络环境中推动社群形成、增强品牌共鸣的潜力。",
     "summary": "探讨数字空间中怀旧消费与青年网络身份认同的关系，以GG bonds为案例。",
     "reason": "选题涉及数字空间与网络身份，但未体现计算方法，偏向文化/质性分析",
     "tags": [
@@ -56839,7 +56878,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Over the last two decades political parties and candidates have shifted many of their functions and activities online. As individuals differ greatly in their technological competence, this shift generates a democratic digital divide. Most of the research focuses on the characteristics of those who are disadvantaged by this divide, exploring the role of Internet literacy programs to ameliorate the problem. However, little attention has been paid to an alternative solution: improving the infrastructure of online communication itself. Employing hidden eye tracking technology, randomly assigned participants (N = 21) were asked to conduct several tasks on parties' websites. Through observation flow and heat maps, mouse movements and retroscope questioning, we found that political parties' websites were not optimally designed to facilitate participation. In fact, they hampered participation, especially among those with low technological competence. Based on our findings, we modified the parties' websites and asked a second group of randomly assigned volunteers (N = 21) to conduct the very same tasks. A cross-group comparison shows that the digital divide may be significantly reduced by following simple web-design best practices.",
-    "abstract_zh": "",
+    "abstract_zh": "在过去二十年里，政党和候选人已将许多职能和活动转移到线上。由于个人的技术能力差异很大，这一转变造成了民主领域的数字鸿沟。现有研究大多关注受到这一鸿沟影响的人群特征，并探讨互联网素养项目在缓解这一问题中的作用。然而，对于另一种解决方案——改进在线交流基础设施本身——人们关注甚少。本研究运用隐藏式眼动追踪技术，随机分配参与者（N = 21），要求他们在政党网站上完成若干任务。通过观察视线轨迹和热图、鼠标移动记录以及回溯式提问，我们发现，政党网站的设计并未充分促进参与。事实上，这些网站阻碍了参与，尤其是对技术能力较弱的人群而言。根据研究发现，我们对政党网站进行了改进，并邀请第二组随机分配的志愿者（N = 21）完成完全相同的任务。组间比较表明，遵循简单的网页设计最佳实践，或可显著缩小数字鸿沟。",
     "summary": "研究网站设计如何影响政治参与中的数字鸿沟，探讨设计因素对不同群体的参与差异影响。",
     "reason": "主题涉及数字鸿沟与网站设计，但无摘要，方法不确定。",
     "tags": [
@@ -80983,7 +81022,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "Social media payment recently has arisen to be a new form of digital payment and has the characteristics of both mobile payment and social media. This paper develops a model to investigate the trust transfer mechanism from social media and mobile payment to social media payment, the calculus of risks and benefits as key factors on users' intention to disclose information on social media payment and the moderating roles of trust on the relationships between perceived risks and intention and between perceived benefits and intention. A two-stage experiment was conducted to collect data to empirically test the research model. The results show that the structural assurance trust of social media and the competence, benevolence, and integrity trust of mobile payment successfully transfer into trust in social media payment. Trust in social media payment, perceived risks, and perceived benefits are found to significantly lead to the intention to disclose information to social media payment. However, trust in social media payment does not influence the relationships between perceived risks and intention and between perceived benefits and intention. This hints that users would judge based more on objective information rather than be influenced by subjective trust.",
-    "abstract_zh": "",
+    "abstract_zh": "社交媒体支付近年来已成为一种新型数字支付方式，兼具移动支付和社交媒体的特征。本文构建了一个模型，探究信任如何从社交媒体和移动支付转移至社交媒体支付；探讨风险与收益的权衡如何作为关键因素影响用户在社交媒体支付中披露信息的意愿；并分析信任在感知风险与意愿、感知收益与意愿之间关系中的调节作用。研究采用两阶段实验收集数据，对研究模型进行实证检验。结果表明，社交媒体的结构保障信任，以及移动支付的能力、善意和正直信任，均成功转移为对社交媒体支付的信任。研究还发现，对社交媒体支付的信任、感知风险和感知收益，均会显著影响用户向社交媒体支付披露信息的意愿。然而，对社交媒体支付的信任并未影响感知风险与意愿、感知收益与意愿之间的关系。这表明，相较于主观信任，用户的判断可能更多地依据客观信息。",
     "summary": "研究探讨信任转移与隐私计算如何影响用户在社交媒体支付平台上的信息披露意愿，属于信息系统隐私行为研究。",
     "reason": "主题涉及社交媒体支付，但研究聚焦信任与隐私计算，方法多为传统问卷调查，无计算元素。",
     "tags": [
@@ -81088,7 +81127,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "Local-based advertising (LBA) service is the newest application of mobile advertising; it can transmit the advertisement concerning consumers' geographical location, and can more effectively achieve the marketing effect. However, LBA service is still a newly emerged mobile application service. As a result, there are not yet many consumers who are willing to enable the positioning function in their mobile devices to receive and click the LBA. Therefore, it would be essential for the future development of LBA services to know what evaluation factors would make the consumers willing to enable the mobile positioning function to receive LBA and to click the received LBA. Accordingly, this study combined FAHP and DEMATEL to conduct a two-phase analysis: 1) the factors evaluated by consumers to receive the LBA; 2) the factors to click for watching the received LBA. The most critical evaluation factors were reported.",
-    "abstract_zh": "",
+    "abstract_zh": "基于位置的广告（LBA）服务是移动广告领域最新的应用，可根据消费者的地理位置向其推送相关广告，从而更有效地实现营销效果。然而，LBA 服务仍是一种新兴的移动应用服务。因此，目前愿意启用移动设备定位功能以接收并点击 LBA 的消费者并不多。要推动 LBA 服务未来的发展，了解哪些评价因素会促使消费者启用移动定位功能以接收 LBA，以及点击收到的 LBA，至关重要。因此，本研究结合 FAHP 和 DEMATEL，开展了两阶段分析：1）消费者接收 LBA 时考量的因素；2）消费者点击已接收 LBA 进行观看时考量的因素。研究报告了最关键的评价因素。",
     "summary": "研究探讨消费者开启移动定位功能并点击基于位置广告的评估因素，关注移动营销中的用户决策影响因素。",
     "reason": "标题聚焦消费者行为影响因素，可能采用传统问卷调查，未见计算传播方法或核心数字平台议题。",
     "tags": [
@@ -81264,7 +81303,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "In order to optimally allocate power among EE-SE, NOMA requires more computational time and transmission signals. The hybrid heuristic-based multi-objective function model is a prop to maximise such efficiencies in the NOMA systems. The major aspect of this novel approach is increasing the energy efficiency (EE) and spectral efficiency (SE) without any degradation or loss of information. Over the NOMA system, factors like beam forming vectors optimised the time and power allocation using the newly designed hybrid algorithm hybrid black widow and rat swarm optimiser (HBWRSO) for maximising efficiency. Further, the proposed algorithm is employed to derive the fitness function with the help of three constraints: SE, EE, and outage probability. Lastly, the system's efficacy is examined, and the corresponding results are carried out. Therefore, the findings reveal that it has maximised the SE and EE compared to baseline methodologies.",
-    "abstract_zh": "",
+    "abstract_zh": "为了在 EE-SE 之间实现最优功率分配，NOMA 需要更多的计算时间和传输信号。基于混合启发式的多目标函数模型有助于最大限度地提升 NOMA 系统的效率。这种新方法的主要目标是在不造成性能下降或信息损失的情况下，提高能量效率（EE）和频谱效率（SE）。在 NOMA 系统中，波束成形向量等因素通过新设计的混合算法——混合黑寡妇与鼠群优化器（HBWRSO）——优化时间和功率分配，从而实现效率最大化。此外，所提出的算法借助 SE、EE 和中断概率这三个约束来求解适应度函数。最后，对系统性能进行了评估，并得出了相应结果。研究结果表明，与基准方法相比，该方法提高了 SE 和 EE。",
     "summary": "研究非正交多址系统的频谱和能量效率优化，属于通信工程领域。",
     "reason": "论文涉及通信系统优化设计，与计算传播学议题无关，无传播内容。",
     "tags": [
@@ -81367,7 +81406,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "In many cases, consumers' positive and negative attitudes towards technology often coexist, making it challenging to determine whether these attitudes encourage or deter adoption at any given moment, even if positive/negative factors are strong, some consumers may not adopt or abandon the technology due to the mooring effects of environmental factors. This study establishes an innovative A-M model. We evaluate the model using 306 valid samples for the structural equation modelling (SEM) analysis. The findings indicate that positive attitudes, negative attitudes, and mooring effects coexist in the user's mind because of the reflections of technology characteristics, individual perceptions, and environmental and contextual variables. Only the positive attitudes affect consumers' intentions to use m-payment significantly. Furthermore, the mooring effect's moderating effects were limited to the relationship between negative attitudes and usage intentions. This paper concludes by discussing the academic and practical implications and suggestions for further research.",
-    "abstract_zh": "",
+    "abstract_zh": "在许多情况下，消费者对技术的正面和负面态度往往并存，因此难以判断这些态度在特定时刻究竟会促进还是阻碍技术采用。即使正面或负面因素的影响很强，部分消费者仍可能由于环境因素的锚定效应而不采用或放弃该技术。本研究构建了一种创新的 A-M 模型，并采用 306 份有效样本进行结构方程模型（SEM）分析。研究结果表明，由于技术特征、个体感知以及环境和情境变量的作用，用户的心态中正面态度、负面态度和锚定效应并存。只有正面态度会显著影响消费者使用移动支付（m-payment）的意愿。此外，锚定效应的调节作用仅体现在负面态度与使用意愿之间的关系上。最后，本文讨论了研究的学术和实践意义，并提出了未来研究建议。",
     "summary": "探讨用户使用移动支付意愿的影响因素，关注态度和锚定效应，属传统量化行为研究。",
     "reason": "研究移动支付使用意愿，基于态度等传统行为理论，无计算方法和计算传播议题。",
     "tags": [
@@ -81400,7 +81439,7 @@
     "relevance": "Medium",
     "score": null,
     "abstract": "Due to the rapid advancement of internet technology in recent years, online shopping has become facilitated to users for selling and purchasing. The first step is to pre-process the data from Amazon's product recommendations before feeding it to an ensemble classifier made up of large scale pinball twin support vector machine (LSPTSVM), categorical gradient boosting (CGB) and integrated fuzzy decision tree (IFDT) that classifies the outcomes into three categories: good, bad, average. In general, the classifier does not adapt any optimisation models to define the optimum parameter and to achieve the exact classification. This manuscript proposes a chaotic equilibrium optimiser (CEO) technique to optimise the classifier that classifies precisely. The proposed approach is activated in MATLAB. The proposed method reaches a lower mean absolute error 28.32%, 22.82% and 23.56%, a higher mean absolute percentage error 28.62%, 19.82% and 22.36% and a mean square error 25.31%, 20.33% and 14.2% less than the existing systems.",
-    "abstract_zh": "",
+    "abstract_zh": "近年来，随着互联网技术的快速发展，网络购物为用户买卖商品提供了便利。首先，对亚马逊产品推荐数据进行预处理，然后将其输入由大规模弹球双支持向量机（LSPTSVM）、类别梯度提升（CGB）和集成模糊决策树（IFDT）组成的集成分类器，将结果分为三类：好、差、一般。通常，分类器不会采用任何优化模型来确定最优参数并实现精确分类。本文提出一种混沌平衡优化器（CEO）技术，用于优化分类器，从而实现精准分类。所提出的方法在 MATLAB 中实现。与现有系统相比，该方法的平均绝对误差分别降低了 28.32%、22.82% 和 23.56%，平均绝对百分比误差分别降低了 28.62%、19.82% 和 22.36%，均方误差分别降低了 25.31%、20.33% 和 14.2%。",
     "summary": "论文利用DECE优化器结合情感分析评估审稿人可靠性，发表于移动通信期刊。",
     "reason": "使用情感分析方法，但主题为审稿人可靠性，可能不直接涉及传播议题。",
     "tags": [
@@ -81735,7 +81774,7 @@
     "relevance": "Low",
     "score": null,
     "abstract": "The COVID-19 pandemic has profoundly impacted the peer-to-peer (P2P) accommodation sector and significantly affected P2P accommodation hosts. The substantial disruption of this sector calls for academic exploration of the mechanisms leading to resilience of P2P accommodation hosts during crises. This qualitative study involved interviews with 19 hosts who successfully navigated the challenges presented by the pandemic. Utilising coping theory and the concept of platform governance, we identified key determinants of host resilience, including threat appraisal, capability appraisal, problem-focused coping strategies, emotion-focused coping strategies, incentive, formal control, and informal control. Our findings revealed that host resilience stemmed from a complex interplay between internal mechanisms and external environment, a dynamic we described as the hosts' coping process. Furthermore, the governance mechanisms of P2P accommodation platform were found to potentially synergise with these coping processes and co-influence resilience outcomes. This study not only extends the application of coping theory to the resilience of micro-entrepreneurs but also provides practical insights for P2P platforms and their hosts to effectively manage and overcome the challenges induced by crises.",
-    "abstract_zh": "",
+    "abstract_zh": "COVID-19疫情深刻冲击了点对点（P2P）住宿行业，并对P2P住宿房东产生了重大影响。该行业遭受的严重扰动，促使学界探究危机期间促成P2P住宿房东韧性的机制。本定性研究访谈了19位成功应对疫情所带来挑战的房东。我们运用应对理论和平台治理概念，确定了房东韧性的关键决定因素，包括威胁评估、能力评估、问题聚焦型应对策略、情绪聚焦型应对策略、激励、正式控制和非正式控制。研究发现，房东韧性源于内部机制与外部环境之间复杂的相互作用，我们将这一动态过程描述为房东的应对过程。此外，研究发现，P2P住宿平台的治理机制可能与这些应对过程产生协同作用，并共同影响韧性结果。本研究不仅拓展了应对理论在微型创业者韧性研究中的应用，也为P2P平台及其房东有效管理和克服危机带来的挑战提供了实践启示。",
     "summary": "通过定性研究探讨COVID-19危机中P2P住宿主人韧性的影响因素与机制。",
     "reason": "研究P2P住宿主人韧性，定性方法，无计算元素，不属计算传播",
     "tags": [

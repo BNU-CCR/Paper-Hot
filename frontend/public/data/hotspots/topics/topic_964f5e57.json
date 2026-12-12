@@ -1,25 +1,24 @@
 {
   "topic_id": "topic_964f5e57",
-  "label": "社交媒体政治表达与竞选传播效果",
-  "description": "考察社交媒体上的政治表达、制度信任与政党竞选内容对用户参与的影响。",
-  "why_hot": "近30天日均发表速度较前期下降约68%，研究活动明显降温。",
-  "hot_score": 42,
-  "growth": -0.545,
-  "growth_rate": -0.545,
+  "label": "社交媒体中的政治表达与用户参与",
+  "description": "探讨社交媒体上的政治表达、制度信任与数字民粹实践，并分析政党传播内容如何引发用户互动。",
+  "why_hot": "近30天日均发表速度约为此前150天的0.43倍，近期活动降温。",
+  "hot_score": 41,
+  "growth": -0.571,
+  "growth_rate": -0.571,
   "recent_rate": 0.1,
-  "baseline_rate": 0.22,
+  "baseline_rate": 0.2333,
   "recent_count": 3,
-  "baseline_count": 33,
-  "total_count": 36,
+  "baseline_count": 35,
+  "total_count": 38,
   "journal_count": 6,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
     "political expression",
+    "social media",
     "institutional trust",
-    "campaign communication",
-    "user engagement",
-    "social media"
+    "user engagement"
   ],
   "papers": [
     {
@@ -84,6 +83,20 @@
       "journal": "The International Journal of Press/Politics",
       "published_date": "2026-10-12",
       "summary": "研究提出个人策展政治学（PPC）模型，基于美国全国代表性面板数据（N=1270），检验平台广度、内容异质性、新闻关注与来源归属四种社交媒体验证性策展行为对政治参与的影响，发现前两者提升参与，来源归属降低参与，认知精细化起中介作用，跨立场讨论起调节作用。"
+    },
+    {
+      "id": 2146,
+      "title": "Hearts for hating Activists: how far-right actors dominate polarized TikTok debates on climate protest",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-10-11",
+      "summary": "研究自动转录1700条德国政客TikTok视频及5.3万条评论，结合大模型框架分类、立场检测与网络分析，比较气候运动、改革派与破坏性抗议讨论的极化程度，发现极右翼政客主导对抗性网络并从极化中获益。"
+    },
+    {
+      "id": 2116,
+      "title": "Does the TikTok Feed Lean Right? Exposure to Political Content Among Non-Partisan Users in Germany",
+      "journal": "Political Communication",
+      "published_date": "2026-10-05",
+      "summary": "研究在德国三场州选与2025联邦选举前，用118个自动化非党派账号审计TikTok推荐流（26.6万条视频），发现政治内容占5%–7%，且非党派用户更易接触极右翼AfD相关内容，该党账号量与爆款视频也更多。"
     },
     {
       "id": 2109,
@@ -226,18 +239,18 @@
       "summary": "研究德国政党YouTube频道，用PopBERT检测反精英与人民中心修辞，分析其对视频观看量的影响，发现反精英主义更易获得高观看量。"
     },
     {
+      "id": 206,
+      "title": "Affective Publics in the YouTube Live Chat: Multimodal Emotional Contagion During the 2024 U.S. Presidential Debate",
+      "journal": "Political Communication",
+      "published_date": "2026-07-22",
+      "summary": "研究2024年美国总统辩论期间YouTube直播聊天中的多模态情绪传染，结合面部、语音、文本情绪识别与时间序列分析（N=53,095），发现候选人情绪影响观众，且效果因参与度和政治立场而异。"
+    },
+    {
       "id": 66,
       "title": "Measuring partisan community dynamics: a longitudinal analysis of affective engagement in pro-Bolsonaro Facebook networks",
       "journal": "Information Communication & Society",
       "published_date": "2026-07-08",
       "summary": "研究2021-2023年巴西亲博尔索纳罗Facebook群组的纵向情感参与模式，使用LLM分类和回归分析发现重大政治事件导致情感极化波动，挑战了传播极化稳定性的假设。"
-    },
-    {
-      "id": 251,
-      "title": "Disinformation, social inequalities and young people’s digital citizenship during conflict and crisis in Ethiopia",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-07-02",
-      "summary": "研究埃塞俄比亚冲突期间青年数字公民身份中的性别与地域不平等，探讨其如何影响虚假信息传播及政治参与。"
     },
     {
       "id": 1941,

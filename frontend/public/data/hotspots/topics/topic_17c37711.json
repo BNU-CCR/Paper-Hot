@@ -1,25 +1,25 @@
 {
   "topic_id": "topic_17c37711",
-  "label": "公众对人工智能的信任与接受机制",
-  "description": "探讨意识形态、政府信任与使用满足如何影响公众对人工智能技术的接受与态度。",
-  "why_hot": "近30天日均发表速度较前期下降约39%，但仍维持较高关注度。",
-  "hot_score": 42,
-  "growth": -0.531,
-  "growth_rate": -0.531,
+  "label": "人工智能治理与专业传播伦理",
+  "description": "关注人工智能在公共关系等传播实践中的规范、采纳与信任，并考察事实核查者对人工智能知识权威的审视。",
+  "why_hot": "近30天日均发表速度约为此前150天的0.43倍，近期活动降温。",
+  "hot_score": 41,
+  "growth": -0.595,
+  "growth_rate": -0.595,
   "recent_rate": 0.1,
-  "baseline_rate": 0.2133,
+  "baseline_rate": 0.2467,
   "recent_count": 3,
-  "baseline_count": 32,
-  "total_count": 35,
+  "baseline_count": 37,
+  "total_count": 40,
   "journal_count": 10,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
-    "AI trust",
-    "technology acceptance",
-    "surveillance",
-    "AI chatbot",
-    "human-machine communication"
+    "artificial intelligence",
+    "AI governance",
+    "public relations",
+    "professional guidelines",
+    "epistemic authority"
   ],
   "papers": [
     {
@@ -114,6 +114,13 @@
       "summary": "通过实验操纵165名美国成年人对算法效能的信任信念，评估同一组在线约会档案，检验信任信念如何影响约会评价与情绪。结果显示高信任组感知约会更成功，进而更自信愉悦、更少焦虑悲伤，提示算法信念存在自我实现预言效应。"
     },
     {
+      "id": 2153,
+      "title": "Algorithms of Injustice: An Ethnographic Content Analysis of Black Youth’s Experiences with Racial Trauma Online",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "研究以批判种族技术理论为框架，用民族志内容分析考察社交媒体上种族创伤性内容（黑人死亡、数字骚扰、深伪、战争内容）对黑人青少年心理的影响，指出算法放大此类内容并造成替代性创伤，同时平台也是行动主义与互助空间。"
+    },
+    {
       "id": 2287,
       "title": "Correctness Costs Credibility? The Emotional Loop in AI-Powered Fact-Checking",
       "journal": "Social Media + Society",
@@ -133,6 +140,13 @@
       "journal": "Journal of Language and Social Psychology",
       "published_date": "2026-09-30",
       "summary": "论文提出“叙事能动性”的心理学解释，刻画人类群体在数字情境中如何学习、传播与影响叙事，并据此讨论AI模型（如写作、在线共识形成）如何通过人的叙事能动性影响结果，主张围绕维护叙事能动性来设计人机系统。"
+    },
+    {
+      "id": 2099,
+      "title": "Writing the Situated Self: Intersectional and Geographic Patterning in College Admissions Essays",
+      "journal": "Journal of Language and Social Psychology",
+      "published_date": "2026-09-28",
+      "summary": "研究利用23万余篇大学申请文书及作者社会人口学与邮政编码元数据，通过机器阅读发现交叉性人口特征和地理社会经济指标显著塑造写作风格与内容，错误分类率亦随地区人口构成与社会资本变化，说明写作是社会与地理嵌入的过程。"
     },
     {
       "id": 2081,
@@ -184,6 +198,13 @@
       "summary": "通过大规模纵向实验（N=7188）检验准确性提醒能否增强事实核查效果的持久性，发现提醒可延长信念纠正至四周。"
     },
     {
+      "id": 1957,
+      "title": "Internalized Cultural Heuristics of Warmth and Competence in Identity Labels: The Indirect Indexicality of Stereotype and Emotional Reaction Activation as a Function of Social Media Exposure",
+      "journal": "Journal of Language and Social Psychology",
+      "published_date": "2026-08-18",
+      "summary": "实验研究社交媒体暴露于身份标签如何激活温暖和能力刻板印象及情绪反应，基于刻板印象内容模型。"
+    },
+    {
       "id": 1945,
       "title": "From Ally – Enemy Conflict to Emotional Communion: Exploring an Attitudinal Ambivalence Toward Emotional Artificial Intelligence",
       "journal": "Journal of Broadcasting & Electronic Media",
@@ -217,6 +238,20 @@
       "journal": "Social Media + Society",
       "published_date": "2026-07-01",
       "summary": "通过Twitter数据分析用户如何拟人化ChatGPT，识别出人格化、情感归因等五类拟人化形式，探讨社交媒体对拟人化叙事的形塑及其对信任和传播的影响。"
+    },
+    {
+      "id": 1908,
+      "title": "“Hearing My People, but Not Seeing My People”: Boundaries of Blackness on TikTok",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "研究黑人用户在TikTok上如何通过九种视频子类型维护群体边界，运用批判技术文化话语分析探讨新技术对种族化体验和身份形成的影响。"
+    },
+    {
+      "id": 1998,
+      "title": "“Turns Out My Paternal Grandmother has 16% Native Blood”: Racialized DNA, Race Destabilization, and Digital Race-(re)making on Social Media",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "研究Reddit r/23andMe用户如何结合基因检测结果进行数字种族重构，提出四阶段过程，分析话语策略与身份协商。"
     },
     {
       "id": 1999,

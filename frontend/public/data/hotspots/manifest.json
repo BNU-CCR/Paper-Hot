@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-12T04:17:47",
+  "generated_at": "2026-12-12T09:24:57",
   "embedding_model": "BAAI/bge-small-en-v1.5",
   "embedding_dimension": 384,
   "period": {
@@ -9,9 +9,9 @@
     "baseline_start": "2026-06-16",
     "baseline_end": "2026-11-12"
   },
-  "paper_count": 333,
-  "topic_count": 10,
-  "active_topic_count": 10,
-  "inactive_topic_count": 6,
-  "edge_count": 29
+  "paper_count": 334,
+  "topic_count": 9,
+  "active_topic_count": 9,
+  "inactive_topic_count": 5,
+  "edge_count": 24
 }

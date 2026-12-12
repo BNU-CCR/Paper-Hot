@@ -1,25 +1,25 @@
 {
   "topic_id": "topic_56f5bfc0",
-  "label": "危机情境下的媒体叙事与虚假信息",
-  "description": "分析战争与政治危机中媒体的情感叙事、阴谋论框架及虚假信息可信化策略。",
-  "why_hot": "近30天日均发表速度与前期基本持平（-3%），研究热度稳定。",
-  "hot_score": 70,
-  "growth": -0.032,
-  "growth_rate": -0.032,
+  "label": "危机与冲突中的新闻叙事和信息可信度",
+  "description": "探讨危机与冲突报道中的情绪表达、框架竞争、新闻回避及叙事适配，并关注虚假信息如何借助媒介获得可信外观。",
+  "why_hot": "近30天日均发表速度约为此前150天的0.86倍，整体略有降温。",
+  "hot_score": 66,
+  "growth": -0.143,
+  "growth_rate": -0.143,
   "recent_rate": 0.2,
-  "baseline_rate": 0.2067,
+  "baseline_rate": 0.2333,
   "recent_count": 6,
-  "baseline_count": 31,
-  "total_count": 37,
+  "baseline_count": 35,
+  "total_count": 41,
   "journal_count": 7,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
+    "crisis communication",
+    "media framing",
     "disinformation",
-    "war narratives",
-    "conspiracy theories",
     "news avoidance",
-    "framing"
+    "narratives"
   ],
   "papers": [
     {
@@ -63,6 +63,13 @@
       "journal": "Media War & Conflict",
       "published_date": "2026-11-20",
       "summary": "文章提出并扩展“压制—摧毁—引导”（SDD）框架，分析俄罗斯在瑞典加入北约过程中如何随“杠杆点”变化调整对抗性叙事策略，并归纳出“杠杆条件性叙事重校准”机制。"
+    },
+    {
+      "id": 2252,
+      "title": "Digital bystanders to genocide: Moral expectations, social media, and passive outrage online",
+      "journal": "Media War & Conflict",
+      "published_date": "2026-11-12",
+      "summary": "论文以维吾尔种族灭绝为例，采集Twitter数据并用数字文本分析构建数字旁观者行为矩阵，讨论技术道德变迁与旁观行为的媒介化。"
     },
     {
       "id": 2227,
@@ -126,6 +133,20 @@
       "journal": "Media War & Conflict",
       "published_date": "2026-09-25",
       "summary": "研究以色列的菲律宾住家看护在2023年10月7日哈马斯袭击及随后的战争期间如何使用Facebook。基于Facebook数字民族志，发现其帖文表达哀悼、赞颂英雄与团结，既强化菲社群内部的认同，又建构与以色列社会的联结，提出'数字表演性公民身份'概念，说明社交媒体可见性与联结性可供性如何让边缘移民在战时重构归属。"
+    },
+    {
+      "id": 2070,
+      "title": "Breeding conspiracy thinking? Investigating the longitudinal relationship between media use and conspiracy mindset",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-09-21",
+      "summary": "基于瑞典四波面板数据，考察社交媒体、主流新闻媒体与右翼替代媒体使用同阴谋论思维之间的纵向关系，发现右翼替代媒体与阴谋论思维存在双向关系，主流媒体或可缓解阴谋论思维。"
+    },
+    {
+      "id": 2049,
+      "title": "Generational differences in responses to disinformation: from ‘vulnerability’ to interpretive strategies",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-09-19",
+      "summary": "论文考察不同代际群体对虚假信息的回应方式，主张从'易感性'视角转向'解释性策略'视角。因无摘要，具体方法与数据不详，推测基于访谈或定性受众分析。"
     },
     {
       "id": 2052,
@@ -259,6 +280,13 @@
       "journal": "Journal of Information Technology & Politics",
       "published_date": "2026-07-06",
       "summary": "基于172国2003-2022年面板数据，发现数字压制能力与实际压制正相关，但强隐私保护和政治稳定削弱该关系，选举年无显著影响。"
+    },
+    {
+      "id": 251,
+      "title": "Disinformation, social inequalities and young people’s digital citizenship during conflict and crisis in Ethiopia",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-02",
+      "summary": "研究埃塞俄比亚冲突期间青年数字公民身份中的性别与地域不平等，探讨其如何影响虚假信息传播及政治参与。"
     },
     {
       "id": 490,

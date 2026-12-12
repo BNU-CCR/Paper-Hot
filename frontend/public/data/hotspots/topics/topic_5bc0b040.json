@@ -1,8 +1,8 @@
 {
   "topic_id": "topic_5bc0b040",
-  "label": "短视频内容特征与传播效果",
-  "description": "研究短视频的叙事结构、具身体验与平台网络结构对观看意愿和传播效果的影响。",
-  "why_hot": "近30天日均发表速度略高于前期（+7%），热度小幅上升。",
+  "label": "数字媒介使用与文化产业治理",
+  "description": "涉及健康短视频持续观看的具身体验，也关注影视产业中的网络中心性与治理机制。",
+  "why_hot": "近30天日均发表速度约为此前150天的0.71倍，近期活动降温。",
   "hot_score": 45,
   "growth": -0.286,
   "growth_rate": -0.286,
@@ -15,11 +15,11 @@
   "lineage_status": "continued",
   "status": "emerging",
   "keywords": [
-    "short video",
-    "narrative structure",
-    "engagement",
-    "platform governance",
-    "health communication"
+    "short videos",
+    "embodied experience",
+    "media use",
+    "network centrality",
+    "cultural industry"
   ],
   "papers": [
     {

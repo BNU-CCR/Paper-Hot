@@ -1,24 +1,25 @@
 {
   "topic_id": "topic_3281c774",
-  "label": "平台所有权变更与协作生产参与",
-  "description": "关注平台所有权与治理结构变化如何引发用户及志愿者协作生产的异质性反应。",
-  "why_hot": "近30天仅1篇发表，日均速度较前期下降约74%，热度显著降低。",
-  "hot_score": 39,
-  "growth": -0.474,
-  "growth_rate": -0.474,
+  "label": "政治信任与平台治理回应",
+  "description": "研究政治意识形态和政府信任如何关联公众对人工智能监控的支持，并考察平台所有权变动对协作贡献者的差异影响。",
+  "why_hot": "近30天日均发表速度约为此前150天的0.65倍，近期活动降温。",
+  "hot_score": 37,
+  "growth": -0.565,
+  "growth_rate": -0.565,
   "recent_rate": 0.0667,
-  "baseline_rate": 0.1267,
+  "baseline_rate": 0.1533,
   "recent_count": 2,
-  "baseline_count": 19,
-  "total_count": 21,
+  "baseline_count": 23,
+  "total_count": 25,
   "journal_count": 9,
   "lineage_status": "continued",
   "status": "emerging",
   "keywords": [
+    "political ideology",
+    "government trust",
+    "AI surveillance",
     "platform governance",
-    "peer production",
-    "ownership change",
-    "contributor motivation"
+    "peer production"
   ],
   "papers": [
     {
@@ -85,6 +86,13 @@
       "summary": "研究NGO在土耳其可持续性话语中如何针对不同利益相关者调整传播，结合社交网络与情感分析8万余条推文。"
     },
     {
+      "id": 1983,
+      "title": "When politics shapes technology adoption: a cross-national study of chatbot acceptance",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-23",
+      "summary": "基于四国调查，研究政治价值观、国家来源等对聊天机器人接受度的影响，验证TAM/UTAUT模型并发现政治感知作用。"
+    },
+    {
       "id": 1931,
       "title": "The Policy Umwelt: How AI Problem Representations Render Governance Alternatives Unthinkable",
       "journal": "The International Journal of Press/Politics",
@@ -97,6 +105,13 @@
       "journal": "Information Communication & Society",
       "published_date": "2026-08-03",
       "summary": "通过Kiwi Farms案例提出'replatformization'概念，分析另类平台如何在市场治理下通过社会、技术、组织策略规避去平台化，并揭示其扩展机制。"
+    },
+    {
+      "id": 14,
+      "title": "Feeling Informed and Feeling Heard: Recommender Systems Usage and Political Efficacy",
+      "journal": "Journal of Broadcasting & Electronic Media",
+      "published_date": "2026-07-29",
+      "summary": "基于荷兰样本（N=2930），分析推荐系统使用与政治内外部效能的关系，发现频繁使用通过感知信息接触和观点一致影响效能。"
     },
     {
       "id": 243,
@@ -118,6 +133,13 @@
       "journal": "Information Communication & Society",
       "published_date": "2026-07-07",
       "summary": "基于访谈和社交媒体语料，探讨中国数据限速如何作为速度分配机制治理数字公民身份，提出以可用最低速度定义数字不平等。"
+    },
+    {
+      "id": 613,
+      "title": "Exploring the forces driving ChatGPT diffusion on X: An integrated theoretical perspective",
+      "journal": "Global Media and Communication",
+      "published_date": "2026-07-02",
+      "summary": "该研究基于媒体效果与创新扩散理论，分析X平台上推动ChatGPT扩散的关键因素，发现感知有用性讨论多于政府监管，正面和中性情绪主导。"
     },
     {
       "id": 71,
@@ -153,6 +175,13 @@
       "journal": "Information Communication & Society",
       "published_date": "2026-06-26",
       "summary": "基于台湾环保NGO与公民科技社群合作的案例，探讨环境数据行动主义中NGO作为公民数据中介的角色，提出数据正义的实践理论。"
+    },
+    {
+      "id": 254,
+      "title": "Trust in ChatGPT for political information consumption: the roles of use, perceived threat, and political ideology",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-06-26",
+      "summary": "探讨ChatGPT使用频率、对大语言模型的威胁感知及政治意识形态如何影响用户对ChatGPT用于政治信息消费的信任，发现使用与信任正相关，威胁感知负相关，且存在交互效应。"
     },
     {
       "id": 405,

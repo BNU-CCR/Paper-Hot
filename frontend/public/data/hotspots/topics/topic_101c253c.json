@@ -1,27 +1,33 @@
 {
   "topic_id": "topic_101c253c",
-  "label": "数字媒体使用差异与数字不平等",
-  "description": "研究不同群体在数字媒体使用中的行为差异、数字鸿沟及媒介使用数据的测量方法。",
-  "why_hot": "近30天日均发表速度较前期下降约44%，研究活跃度明显降温。",
-  "hot_score": 36,
-  "growth": -0.655,
-  "growth_rate": -0.655,
-  "recent_rate": 0.0667,
-  "baseline_rate": 0.1933,
-  "recent_count": 2,
-  "baseline_count": 29,
-  "total_count": 31,
-  "journal_count": 4,
+  "label": "社交媒体中的身份表征与数字不平等",
+  "description": "关注社交媒体如何呈现群体刻板印象、回应污名与推动抵抗，并考察残障群体的互联网使用差距。",
+  "why_hot": "近30天日均发表速度约为此前150天的0.45倍，近期活动明显降温。",
+  "hot_score": 42,
+  "growth": -0.545,
+  "growth_rate": -0.545,
+  "recent_rate": 0.1,
+  "baseline_rate": 0.22,
+  "recent_count": 3,
+  "baseline_count": 33,
+  "total_count": 36,
+  "journal_count": 6,
   "lineage_status": "continued",
-  "status": "emerging",
+  "status": "hot",
   "keywords": [
-    "digital divide",
-    "media use",
-    "habit transfer",
-    "web-browsing data",
-    "marginalized groups"
+    "social media",
+    "identity representation",
+    "stigma",
+    "digital divide"
   ],
   "papers": [
+    {
+      "id": 2339,
+      "title": "Stereotypes of Americans and American Society on Chinese Social Media: A Content Analysis of RedNote Users’ Posts",
+      "journal": "Journal of Language and Social Psychology",
+      "published_date": "2026-12-09",
+      "summary": "对小红书美国TikTok难民帖子下571条评论进行内容分析，考察中国用户对美国人与美国社会的刻板印象类型及表达层次。"
+    },
     {
       "id": 2343,
       "title": "Subtle Resistance: How TikTokers Frame Women’s Childlessness and Respond to Stigma",
@@ -91,6 +97,20 @@
       "journal": "Social Media + Society",
       "published_date": "2026-10-01",
       "summary": "研究将TikTok概念化为补充性信息基础设施，通过访谈14位发布灵活工作内容的女性创作者，分析其关系性信息实践、可信度维护、平台风险与职场监视，揭示性别化条件下的创作者劳动与信息正义的不均衡。"
+    },
+    {
+      "id": 2276,
+      "title": "Managing Visibility in the Gray Zone: Quasi-Visibility and the Relational Practice of Algorithmic Resistance",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "文章提出“准可见性”概念，基于2093条微博文本分析与“裸童”事件参与观察，探讨用户在灰色地带中通过空间、话语和关系实践管理算法可见性并展开抵抗。"
+    },
+    {
+      "id": 2288,
+      "title": "Digital Migration and Cross-Cultural Adaptation: #CatTax Culture as a Bridge for TikTok Refugees on Rednote",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "研究TikTok被禁后美国用户迁移至小红书，以#CatTax现象分析其跨文化适应策略，发现用户通过分享猫图、混合语言和文化符号融入社区并改变互动礼仪。"
     },
     {
       "id": 2085,
@@ -163,6 +183,13 @@
       "summary": "探讨智能音箱如何支持处于数字排斥风险的老年人的独立性、能力感和关联性，属于AI技术在社会情境中的应用研究。"
     },
     {
+      "id": 395,
+      "title": "Tactics of the Weak: Digital Resistance and Identity Reconstruction of TikTok Refugees on RedNote",
+      "journal": "Journal of Broadcasting & Electronic Media",
+      "published_date": "2026-07-19",
+      "summary": "研究美国TikTok用户迁移至RedNote后的数字抵抗策略，基于de Certeau理论分析426个视频，总结情感动员、狂欢表演和基础设施抵抗三种战术。"
+    },
+    {
       "id": 63,
       "title": "Platforming pocket money: family finance apps and the datafication of child economies",
       "journal": "Information Communication & Society",
@@ -175,6 +202,13 @@
       "journal": "Information Communication & Society",
       "published_date": "2026-07-14",
       "summary": "探讨智能城市中AI系统对残障人士的无障碍、能动性与意识的影响，关注混合空间中的技术使用与社会公平问题。"
+    },
+    {
+      "id": 248,
+      "title": "“TikTok refugees”: motivations and political correlates of international platform migration",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-13",
+      "summary": "探讨国际用户从TikTok迁移至其他平台的动机及其政治相关因素，属于社交媒体平台与政治传播交叉研究。"
     },
     {
       "id": 284,

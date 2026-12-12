@@ -1,8 +1,8 @@
 {
   "topic_id": "topic_3650253d",
-  "label": "粉丝参与与数字文化档案实践",
-  "description": "研究视频平台上粉丝社群的参与式文化与参与式数字档案的建构及演化。",
-  "why_hot": "近30天日均发表速度约为前期的1.5倍，关注度上升。",
+  "label": "视频平台的数字参与与粉丝互动",
+  "description": "研究视频平台如何承载文化档案、粉丝社群参与，以及组织与受众之间的数字互动和承诺。",
+  "why_hot": "近30天日均发表速度约为此前150天的1.7倍，近期活动升温。",
   "hot_score": 76,
   "growth": 0.667,
   "growth_rate": 0.667,
@@ -15,11 +15,10 @@
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
-    "fandom",
-    "participatory culture",
-    "digital archive",
     "YouTube",
-    "engagement"
+    "digital engagement",
+    "fan participation",
+    "cultural archives"
   ],
   "papers": [
     {
