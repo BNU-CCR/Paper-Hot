@@ -2,7 +2,7 @@
 LLM topic labeling with fingerprint caching.
 
 Generates Chinese labels, descriptions, and "why hot" explanations for
-each topic cluster.  Uses the same Anthropic-compatible API as the
+each topic cluster.  Uses the same provider as the
 existing screening pipeline.
 """
 
@@ -14,9 +14,8 @@ import re
 import time
 from typing import Any, Dict, List, Optional
 
-import anthropic
-
 from .config import Config
+from .luna import analysis_client, Luna, TopicLabels, OpenAIServiceError
 
 
 DEFAULT_LABEL_SYSTEM_PROMPT = """你是计算传播研究的中文编辑。请为一组算法发现的论文主题生成中文名称和说明。
@@ -74,17 +73,11 @@ def normalize_keywords(value: Any) -> List[str]:
 
 
 class TopicLabeler:
-    """Label topic clusters via the Anthropic-compatible API."""
+    """Label topic clusters via the configured model."""
 
     def __init__(self, config: Config):
-        if not config.anthropic_api_key:
-            raise ValueError("ANTHROPIC_API_KEY is required for topic labeling")
         self.config = config
-        kwargs: Dict[str, Any] = {"api_key": config.anthropic_api_key}
-        if config.anthropic_base_url:
-            kwargs["base_url"] = config.anthropic_base_url
-        self.client = anthropic.Anthropic(**kwargs)
-        self.model = config.claude_model
+        self.client, self.model = analysis_client(config)
         self.system_prompt = config.hotspot_label_system_prompt or DEFAULT_LABEL_SYSTEM_PROMPT
 
     def label_topics(
@@ -136,25 +129,28 @@ class TopicLabeler:
         last_error: Optional[Exception] = None
         for attempt in range(3):
             try:
-                response = self.client.messages.create(
-                    model=self.model,
-                    max_tokens=4000,
-                    system=self.system_prompt,
-                    messages=[{
-                        "role": "user",
-                        "content": (
-                            f"请为以下 {len(needs_label)} 个研究主题生成中文名称和说明。\n\n"
-                            f"{batch_text}\n\n"
+                prompt = f"请为以下 {len(needs_label)} 个研究主题生成中文名称和说明。\n\n{batch_text}\n\n"
+                if isinstance(self.client, Luna):
+                    instructions = self.system_prompt.replace("严格只输出 JSON 数组：", "topics 数组格式示例：")
+                    text = self.client.complete(
+                        instructions, prompt + "结果放在 JSON 对象的 topics 数组中。", 8000, TopicLabels,
+                    )
+                else:
+                    response = self.client.messages.create(
+                        model=self.model, max_tokens=4000, system=self.system_prompt,
+                        messages=[{"role": "user", "content": prompt + (
                             "严格只输出 JSON 数组，每个元素包含 topic_index, label_zh, "
                             "description, why_hot, keywords。"
-                        ),
-                    }],
-                )
-                text = self._response_text(response)
+                        )}],
+                    )
+                    text = self._response_text(response)
                 labels = self._parse_label_response(text, len(needs_label))
                 if labels:
                     break
                 last_error = ValueError("LLM labeling response could not be parsed as JSON")
+            except OpenAIServiceError as exc:
+                last_error = exc
+                break
             except Exception as exc:
                 last_error = exc
             if attempt < 2:

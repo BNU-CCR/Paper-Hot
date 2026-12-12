@@ -49,9 +49,9 @@ Keyword search and Semantic Scholar are supplemental, not the primary ingestion 
 
 ## Cloud Secrets & LLM Runs
 
-**API keys live only in the cloud.** `ANTHROPIC_API_KEY` (DeepSeek Anthropic-compatible), `SEMANTIC_SCHOLAR_API_KEY`, and the repo variables (`ANTHROPIC_BASE_URL`, `AI_MODEL`) are GitHub Actions secrets / variables — they are **not** present in local `.env` or the sandbox. `backend/data/papers.db` is likewise only on the Actions cache.
+**API keys live only in the cloud.** Use the GitHub Actions secret `OPENAI_API_KEY` for GPT-6 Luna screening, method labeling, translation and hotspot generation. `SEMANTIC_SCHOLAR_API_KEY` is independent. `backend/data/papers.db` is likewise only on the Actions cache.
 
-`SILICONFLOW_API_KEY` is also GitHub-Actions-only. It powers title/abstract translation through `tencent/Hunyuan-MT-7B`; `translate-paper-library.yml` performs the one-time resumable backfill, while `weekly-update.yml` translates new or stale records automatically. Do not run the real translation workflow until the secret has been added.
+Set the Actions variable `PAPER_HOT_AI_PROVIDER=legacy` for manual rollback to DeepSeek (`ANTHROPIC_API_KEY`, `ANTHROPIC_BASE_URL`, `AI_MODEL`) and Hunyuan (`SILICONFLOW_API_KEY`). `translate-paper-library.yml` performs resumable backfill. `weekly-update.yml` translates new or stale records automatically. Do not run the real translation workflow until the secret has been added.
 
 Consequence for development:
 
@@ -64,7 +64,7 @@ Consequence for development:
 
 - `weekly-update.yml` runs `build-hotspot-network` on the weekly schedule and commits the refreshed `frontend/public/data/hotspots/`.
 - `rebuild-hotspot-network.yml` is a **dispatch-only** workflow to regenerate the hotspot data from the cached database without fetching/screening papers. Use it after changing hotspot pipeline code: push to git → GitHub → Actions → "Rebuild hotspot network" → Run workflow.
-- The workflows need the `ANTHROPIC_API_KEY` secret (topic labels) and restore `backend/data/papers.db` from the Actions cache; if the cache is empty they have no data to build from.
+- The workflows need `OPENAI_API_KEY` for topic labels by default and restore `backend/data/papers.db` from the Actions cache; if the cache is empty they have no data to build from.
 - Workflow commits made with the default `GITHUB_TOKEN` (the rebuild workflow's `git push`) do **not** re-trigger `ci.yml`/`deploy-pages.yml` — that's GitHub's anti-recursion rule. The rebuild workflow already validates + deploys itself, so this is fine; a later manual/push-triggered CI run checks the new data. Until the data is regenerated, a fresh-DB CI smoke test (`build-hotspot-network` then `validate-hotspot-data`) fails because `validate-hotspot-data` validates the **committed** `frontend/public/data/hotspots/` — stale schema-2 data fails the size/trend check.
 - Locally `python -m journal_tracker.main build-hotspot-network` needs the `.[analysis]` extras (fastembed / umap / igraph) and the API key — in a sandbox without them, prefer the CI workflow.
 - Config for the pipeline lives in `backend/config/settings.yaml` under `hotspot_network` (analysis_days / recent_days / min_recent_papers_for_display / min_recent_papers_for_hot / include_inactive_topics / ...). The display filter means topics with `recent_count <= 1` in the last 30 days stay out of the main graph but remain in `topics_meta` for lineage.

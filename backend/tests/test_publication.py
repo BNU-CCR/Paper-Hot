@@ -470,6 +470,9 @@ class PublicPaperExporterTests(unittest.TestCase):
                     ]
 
             class FakeFilter:
+                def __init__(self, *, config):
+                    self.config = config
+
                 def filter_papers(self, papers):
                     filtered = []
                     for paper in papers:

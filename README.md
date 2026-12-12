@@ -36,7 +36,7 @@ Paper HOT 是一个面向计算传播研究的论文情报站。项目目标是�
 - 本地 SQLite 存储和去重：`backend/data/papers.db`
 - 队列状态：`pending`、`screened`、`quarantined`
 - 历史废数据隔离：`repair-queue`
-- DeepSeek / Anthropic-compatible AI 筛选：`screen-pending`
+- OpenAI GPT-6 Luna 筛选、翻译、方法标注及热点生成（[云端配置与手动回退](docs/automation.md#github-repository-setup)）
 - 精选论文导出：`frontend/public/data/papers.json`
 - 红榜期刊全量更新导出：`frontend/public/data/all_papers.json`
 - Next.js / React 网站（TypeScript + Tailwind CSS v4 + shadcn/ui，RSC 构建时预渲染数据）：首页论文筛选与独立关于页
@@ -104,15 +104,7 @@ python -m pip install -e .
 
 On Windows, activate with `venv\\Scripts\\activate` and use `py -m pip install -e .`.
 
-Local secrets go in `.local/key.env`, which is ignored by git:
-
-```env
-ANTHROPIC_API_KEY=your DeepSeek API key
-ANTHROPIC_BASE_URL=https://api.deepseek.com/anthropic
-AI_MODEL=deepseek-v4-flash
-SEMANTIC_SCHOLAR_API_KEY=your Semantic Scholar API key
-SERVERCHAN_SCKEY=optional
-```
+Configure `OPENAI_API_KEY` only in [GitHub Actions secrets](https://github.com/BNU-CCR/Paper-Hot/settings/secrets/actions). All text generation defaults to `gpt-6-luna`. Local tests use mocked responses and disposable databases.
 
 OpenAlex and Crossref do not require local API keys.
 
@@ -222,7 +214,7 @@ pnpm --dir frontend typecheck
 - `CI` runs the Python test suite on Python 3.10 and 3.12, smoke-tests a fresh database, and builds the Next.js frontend on every push and pull request.
 - `Weekly paper update` runs every Monday at 13:00 GMT+8 (Asia/Shanghai), refreshes this README preview and statistics, and supports manual runs with smaller limits.
 - `Deploy frontend to GitHub Pages` publishes the static website after changes to the frontend or public paper JSON. Once GitHub Pages is enabled for the repository, the site is available at `https://bnu-ccr.github.io/Paper-Hot/`.
-- Configure the required `ANTHROPIC_API_KEY` Actions secret before starting the weekly workflow. See [`docs/automation.md`](docs/automation.md) for permissions, optional variables, database caching, and recovery details.
+- Configure the required `OPENAI_API_KEY` Actions secret before starting the weekly workflow. See [`docs/automation.md`](docs/automation.md) for permissions, optional variables, database caching, and recovery details.
 
 ## Git Notes
 

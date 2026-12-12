@@ -67,6 +67,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env:
+      PAPER_HOT_AI_PROVIDER: ${{ vars.PAPER_HOT_AI_PROVIDER || 'openai' }}
       ANTHROPIC_BASE_URL: ${{ vars.ANTHROPIC_BASE_URL }}
       AI_MODEL: ${{ vars.AI_MODEL }}
     steps:
@@ -108,17 +109,15 @@ jobs:
 
       - name: Check required configuration
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ vars.PAPER_HOT_AI_PROVIDER != 'legacy' && secrets.OPENAI_API_KEY || '' }}
+          ANTHROPIC_API_KEY: ${{ vars.PAPER_HOT_AI_PROVIDER == 'legacy' && secrets.ANTHROPIC_API_KEY || '' }}
         run: |
-          if [ -z "$ANTHROPIC_API_KEY" ]; then
-            echo "Missing repository secret: ANTHROPIC_API_KEY" >&2
-            exit 1
-          fi
           journal-tracker doctor
 
       - name: Run backfill workflow (fetch -> screen -> method-label -> publish)
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ vars.PAPER_HOT_AI_PROVIDER != 'legacy' && secrets.OPENAI_API_KEY || '' }}
+          ANTHROPIC_API_KEY: ${{ vars.PAPER_HOT_AI_PROVIDER == 'legacy' && secrets.ANTHROPIC_API_KEY || '' }}
         run: |
           journal-tracker backfill-run \
             --from-year "${{ inputs.from_year }}" \
@@ -131,7 +130,8 @@ jobs:
 
       - name: Build hotspot network data
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ vars.PAPER_HOT_AI_PROVIDER != 'legacy' && secrets.OPENAI_API_KEY || '' }}
+          ANTHROPIC_API_KEY: ${{ vars.PAPER_HOT_AI_PROVIDER == 'legacy' && secrets.ANTHROPIC_API_KEY || '' }}
         run: |
           journal-tracker build-hotspot-network \
             --analysis-days 180 \

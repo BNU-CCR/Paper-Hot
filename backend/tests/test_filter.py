@@ -5,6 +5,7 @@ from journal_tracker.filter import PaperFilter
 
 
 class FakeConfig:
+    ai_provider = "legacy"
     anthropic_api_key = "deepseek-test-key"
     anthropic_base_url = "https://api.deepseek.com/anthropic"
     claude_model = "deepseek-v4-flash"
@@ -18,7 +19,7 @@ class FakeConfig:
 class PaperFilterTests(unittest.TestCase):
     def test_filter_initializes_anthropic_client_with_deepseek_base_url(self) -> None:
         with patch("journal_tracker.filter.get_config", return_value=FakeConfig()):
-            with patch("journal_tracker.filter.anthropic.Anthropic", return_value=Mock()) as mock_client:
+            with patch("journal_tracker.luna.anthropic.Anthropic", return_value=Mock()) as mock_client:
                 paper_filter = PaperFilter()
 
         self.assertEqual(paper_filter.model, "deepseek-v4-flash")
@@ -37,7 +38,7 @@ class PaperFilterTests(unittest.TestCase):
         client.messages.create.return_value = Mock(content=[thinking_block, text_block])
 
         with patch("journal_tracker.filter.get_config", return_value=FakeConfig()):
-            with patch("journal_tracker.filter.anthropic.Anthropic", return_value=client):
+            with patch("journal_tracker.luna.anthropic.Anthropic", return_value=client):
                 paper_filter = PaperFilter()
 
         return paper_filter.filter_paper(
@@ -75,7 +76,7 @@ class PaperFilterTests(unittest.TestCase):
         client = Mock()
         client.messages.create.return_value = Mock(content=[text_block])
         with patch("journal_tracker.filter.get_config", return_value=config):
-            with patch("journal_tracker.filter.anthropic.Anthropic", return_value=client):
+            with patch("journal_tracker.luna.anthropic.Anthropic", return_value=client):
                 paper_filter = PaperFilter()
         result = paper_filter.filter_paper(title="T", abstract="A")
         self.assertEqual(result["method"], "计算传播学")
@@ -96,7 +97,7 @@ class PaperFilterTests(unittest.TestCase):
         client = Mock()
         client.messages.create.return_value = Mock(content=[text_block])
         with patch("journal_tracker.filter.get_config", return_value=config):
-            with patch("journal_tracker.filter.anthropic.Anthropic", return_value=client):
+            with patch("journal_tracker.luna.anthropic.Anthropic", return_value=client):
                 paper_filter = PaperFilter()
         result = paper_filter.filter_paper(title="T", abstract="A")
         self.assertEqual(result["method"], "")
@@ -110,7 +111,7 @@ class PaperFilterTests(unittest.TestCase):
         client = Mock()
         client.messages.create.return_value = Mock(content=[text_block])
         with patch("journal_tracker.filter.get_config", return_value=config):
-            with patch("journal_tracker.filter.anthropic.Anthropic", return_value=client):
+            with patch("journal_tracker.luna.anthropic.Anthropic", return_value=client):
                 paper_filter = PaperFilter()
         return paper_filter.label_method(title="T", abstract="A")
 
@@ -130,7 +131,7 @@ class PaperFilterTests(unittest.TestCase):
             client = Mock()
             client.messages.create.return_value = Mock(content=[text_block])
             with patch("journal_tracker.filter.get_config", return_value=config):
-                with patch("journal_tracker.filter.anthropic.Anthropic", return_value=client):
+                with patch("journal_tracker.luna.anthropic.Anthropic", return_value=client):
                     paper_filter = PaperFilter()
             self.assertEqual(paper_filter.label_method(title="T", abstract="A"), "")
 
@@ -143,7 +144,7 @@ class PaperFilterTests(unittest.TestCase):
         config = FakeConfig()
         config.method_labels = ["质性分析", "量化分析", "理论分析", "综述", "计算传播学"]
         with patch("journal_tracker.filter.get_config", return_value=config):
-            with patch("journal_tracker.filter.anthropic.Anthropic", return_value=client):
+            with patch("journal_tracker.luna.anthropic.Anthropic", return_value=client):
                 paper_filter = PaperFilter()
         method = paper_filter.label_method(title="T", abstract="A")
         self.assertEqual(method, "计算传播学")
@@ -171,7 +172,7 @@ class PaperFilterTests(unittest.TestCase):
         config = FakeConfig()
         config.method_labels = ["质性分析", "量化分析", "理论分析", "综述", "计算传播学"]
         with patch("journal_tracker.filter.get_config", return_value=config):
-            with patch("journal_tracker.filter.anthropic.Anthropic", return_value=client):
+            with patch("journal_tracker.luna.anthropic.Anthropic", return_value=client):
                 paper_filter = PaperFilter()
         method = paper_filter.label_method(title="T", abstract="A")
         self.assertEqual(method, "综述")

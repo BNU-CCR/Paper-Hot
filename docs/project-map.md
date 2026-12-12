@@ -28,7 +28,9 @@
 | `backend/journal_tracker/main.py` | CLI 入口。负责 fetch、repair、screen、publish、export、coverage、build-hotspot-network 等命令编排。 |
 | `backend/journal_tracker/config.py` | 读取 `backend/config/` 和 `.local/key.env`，提供数据库路径、模型、API key、红榜期刊列表、热点网络参数。 |
 | `backend/journal_tracker/discovery.py` | 论文发现。包含 Semantic Scholar 关键词检索和 OpenAlex source/ISSN 期刊抓取；OpenAlex 抓取附带 topics/keywords/referenced_works。 |
-| `backend/journal_tracker/filter.py` | AI 筛选。通过 DeepSeek/Anthropic-compatible API 生成 relevance、reason、tags、summary。 |
+| `backend/journal_tracker/luna.py` | OpenAI Responses 客户端、结构化输出校验与分析服务选择。 |
+| `backend/journal_tracker/filter.py` | 论文筛选和研究方法标注。 |
+| `backend/journal_tracker/translation.py` | 标题、摘要翻译与断点续跑。 |
 | `backend/journal_tracker/storage.py` | SQLite 存储。维护 papers 表、paper_features 表（向量/OpenAlex 增强）、去重、队列状态、发布状态和统计。 |
 | `backend/journal_tracker/publication.py` | 公开 JSON 导出：精选论文和全量期刊更新。 |
 | `backend/journal_tracker/coverage.py` | OpenAlex 本地库存与 Crossref DOI 覆盖验证。 |
@@ -90,7 +92,8 @@
 | `backend/tests/test_config.py` | 配置读取、key.env、红榜期刊优先级。 |
 | `backend/tests/test_discovery.py` | Semantic Scholar 发现、限流、重试和报告。 |
 | `backend/tests/test_openalex_discovery.py` | OpenAlex source/ISSN 抓取。 |
-| `backend/tests/test_filter.py` | DeepSeek/Anthropic-compatible AI 响应解析。 |
+| `backend/tests/test_luna.py` | OpenAI 请求、工作流、异常和手动回退。 |
+| `backend/tests/test_filter.py` | 旧版 DeepSeek 接口的响应解析。 |
 | `backend/tests/test_storage_workflow.py` | 存储字段、队列状态、隔离、CSV 导出。 |
 | `backend/tests/test_publication.py` | 发布、公开 JSON、全量 JSON、CLI 发布命令。 |
 | `backend/tests/test_journal_workflow.py` | 红榜抓取、coverage CLI 等工作流入口。 |

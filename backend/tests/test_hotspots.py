@@ -13,6 +13,7 @@ from journal_tracker.storage import Paper, PaperStorage
 class MonthlyHotspotTests(unittest.TestCase):
     def test_generation_retries_after_empty_response(self):
         config = Mock()
+        config.ai_provider = "legacy"
         config.anthropic_api_key = "test-key"
         config.anthropic_base_url = ""
         config.claude_model = "test-model"

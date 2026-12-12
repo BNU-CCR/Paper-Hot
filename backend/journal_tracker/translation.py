@@ -1,4 +1,4 @@
-"""Rate-limited SiliconFlow client for academic Chinese translation."""
+"""Rate-limited translation clients for academic Chinese translation."""
 
 import math
 import random
@@ -9,6 +9,7 @@ from typing import Callable, List, Optional, Tuple
 import requests
 
 from .storage import Paper, PaperStorage
+from .luna import Luna, OpenAIServiceError
 from .text import clean_translated_abstract, clean_translated_title
 
 
@@ -26,24 +27,11 @@ class _Usage:
     tokens: int
 
 
-class SiliconFlowTranslator:
-    def __init__(
-        self,
-        api_key: str,
-        base_url: str = "https://api.siliconflow.cn/v1",
-        model: str = "tencent/Hunyuan-MT-7B",
-        token_budget_per_minute: int = 60000,
-        max_retries: int = 6,
-        session: Optional[requests.Session] = None,
-        clock: Callable[[], float] = time.monotonic,
-        sleep: Callable[[float], None] = time.sleep,
-    ):
-        self.api_key = api_key
-        self.base_url = base_url.rstrip("/")
-        self.model = model
+class Translator:
+    model: str
+
+    def __init__(self, token_budget_per_minute: int, clock=time.monotonic, sleep=time.sleep):
         self.token_budget = token_budget_per_minute
-        self.max_retries = max_retries
-        self.session = session or requests.Session()
         self.clock = clock
         self.sleep = sleep
         self.usage: List[_Usage] = []
@@ -69,20 +57,68 @@ class SiliconFlowTranslator:
         if not source:
             return ""
         source_tokens = self.estimate_tokens(source)
-        # Keep input + output comfortably inside the model's 32K context.
+        # Use the same chunk boundaries across providers.
         if source_tokens > 16000:
             chunks = [source[index:index + 45000] for index in range(0, len(source), 45000)]
             return "\n\n".join(self.translate_text(chunk, field) for chunk in chunks)
         max_tokens = min(8192, max(256, source_tokens * 2))
         self._reserve(source_tokens + max_tokens)
+        return self._translate(
+            "你是学术翻译器。把输入准确翻译为简体中文，保留专有名词、缩写、数字和引文；只输出译文，不解释。",
+            f"请翻译这篇论文的{field}：\n\n{source}", max_tokens,
+        )
+
+    def _translate(self, instructions: str, prompt: str, max_tokens: int) -> str:
+        raise NotImplementedError
+
+    def translate_paper(self, paper: Paper) -> Tuple[str, str]:
+        # A newly available abstract does not invalidate an unchanged translated title.
+        reuse_title = (
+            paper.title_zh and paper.abstract and not paper.abstract_zh
+            and paper.translation_source_hash == PaperStorage.translation_source_hash(paper.title, "")
+        )
+        title = paper.title_zh if reuse_title else clean_translated_title(self.translate_text(paper.title, "标题"))
+        abstract = clean_translated_abstract(self.translate_text(paper.abstract, "摘要")) if paper.abstract else ""
+        if not title or (paper.abstract and not abstract):
+            raise ValueError("Missing translated text")
+        return title, abstract
+
+
+class OpenAITranslator(Translator):
+    def __init__(self, api_key: str, token_budget_per_minute: int = 60000):
+        super().__init__(token_budget_per_minute)
+        self.client = Luna(api_key)
+        self.model = self.client.model
+
+    def _translate(self, instructions: str, prompt: str, max_tokens: int) -> str:
+        return self.client.complete(instructions, prompt, max_tokens)
+
+
+class SiliconFlowTranslator(Translator):
+    def __init__(
+        self,
+        api_key: str,
+        base_url: str = "https://api.siliconflow.cn/v1",
+        model: str = "tencent/Hunyuan-MT-7B",
+        token_budget_per_minute: int = 60000,
+        max_retries: int = 6,
+        session: Optional[requests.Session] = None,
+        clock: Callable[[], float] = time.monotonic,
+        sleep: Callable[[float], None] = time.sleep,
+    ):
+        self.api_key = api_key
+        self.base_url = base_url.rstrip("/")
+        self.model = model
+        super().__init__(token_budget_per_minute, clock, sleep)
+        self.max_retries = max_retries
+        self.session = session or requests.Session()
+
+    def _translate(self, instructions: str, prompt: str, max_tokens: int) -> str:
         payload = {
             "model": self.model,
             "messages": [
-                {
-                    "role": "system",
-                    "content": "你是学术翻译器。把输入准确翻译为简体中文，保留专有名词、缩写、数字和引文；只输出译文，不解释。",
-                },
-                {"role": "user", "content": f"请翻译这篇论文的{field}：\n\n{source}"},
+                {"role": "system", "content": instructions},
+                {"role": "user", "content": prompt},
             ],
             "temperature": 0.1,
             "max_tokens": max_tokens,
@@ -122,19 +158,9 @@ class SiliconFlowTranslator:
             return translated
         raise RuntimeError("SiliconFlow retry budget exhausted")
 
-    def translate_paper(self, paper: Paper) -> Tuple[str, str]:
-        # A newly available abstract does not invalidate an unchanged translated title.
-        reuse_title = (
-            paper.title_zh and paper.abstract and not paper.abstract_zh
-            and paper.translation_source_hash == PaperStorage.translation_source_hash(paper.title, "")
-        )
-        title = paper.title_zh if reuse_title else clean_translated_title(self.translate_text(paper.title, "标题"))
-        abstract = clean_translated_abstract(self.translate_text(paper.abstract, "摘要")) if paper.abstract else ""
-        return title, abstract
-
 
 def translate_pending_papers(
-    storage: PaperStorage, translator: SiliconFlowTranslator, limit: int, *, defer_on_auth_error: bool = False,
+    storage: PaperStorage, translator: Translator, limit: int, *, defer_on_auth_error: bool = False,
 ) -> dict:
     storage.sanitize_translated_titles()
     storage.sanitize_translated_abstracts()
@@ -147,7 +173,7 @@ def translate_pending_papers(
             source_hash = storage.translation_source_hash(paper.title, paper.abstract)
             storage.update_paper_translation(paper.id, title_zh, abstract_zh, translator.model, source_hash)
             translated += 1
-        except TranslationAuthError as exc:
+        except (TranslationAuthError, OpenAIServiceError) as exc:
             if not defer_on_auth_error:
                 raise
             return {

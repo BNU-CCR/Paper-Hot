@@ -17,6 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
+      PAPER_HOT_AI_PROVIDER: ${{ vars.PAPER_HOT_AI_PROVIDER || 'openai' }}
       ANTHROPIC_BASE_URL: ${{ vars.ANTHROPIC_BASE_URL }}
       AI_MODEL: ${{ vars.AI_MODEL }}
     steps:
@@ -42,9 +43,10 @@ jobs:
 
       - name: Generate current hotspots
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ vars.PAPER_HOT_AI_PROVIDER != 'legacy' && secrets.OPENAI_API_KEY || '' }}
+          ANTHROPIC_API_KEY: ${{ vars.PAPER_HOT_AI_PROVIDER == 'legacy' && secrets.ANTHROPIC_API_KEY || '' }}
         run: |
-          test -n "$ANTHROPIC_API_KEY" || (echo "Missing repository secret: ANTHROPIC_API_KEY" >&2; exit 1)
+          journal-tracker doctor
           journal-tracker generate-hotspots
           python -m json.tool frontend/public/data/hotspots.json >/dev/null
 

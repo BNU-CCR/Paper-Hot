@@ -26,7 +26,8 @@ from .publication import PublicPaperExporter
 from .coverage import CoverageVerifier, normalize_doi
 from .metadata import fill_from_openalex, refresh_metadata
 from .hotspots import generate_monthly_hotspots
-from .translation import SiliconFlowTranslator, translate_pending_papers
+from .translation import OpenAITranslator, SiliconFlowTranslator, translate_pending_papers
+from .luna import ENDPOINT, MODEL, OpenAIServiceError
 from .author_enrichment import (
     CrossrefAuthorClient,
     SemanticScholarAuthorClient,
@@ -57,7 +58,7 @@ def run_full_pipeline(
     config.database_path.parent.mkdir(parents=True, exist_ok=True)
     storage = PaperStorage(config.database_path)
     discovery = PaperDiscovery(config.semantic_scholar_api_key)
-    paper_filter = PaperFilter()
+    paper_filter = PaperFilter(config=config)
     notifier = NotificationSender()
 
     print("=" * 50)
@@ -439,7 +440,7 @@ def backfill_method_labels(config: Optional[Config] = None, limit: int = 200) ->
         print("Backfill complete: 0 papers missing method labels")
         return report
 
-    paper_filter = PaperFilter()
+    paper_filter = PaperFilter(config=config)
     for paper in papers:
         try:
             method = paper_filter.label_method(
@@ -448,6 +449,8 @@ def backfill_method_labels(config: Optional[Config] = None, limit: int = 200) ->
                 authors=paper.authors,
                 journal=paper.journal,
             )
+        except OpenAIServiceError:
+            raise
         except Exception as exc:
             report["failed"] += 1
             safe_print(f"Method label failed [{paper.id}]: {paper.title[:60]} | {exc}")
@@ -481,7 +484,7 @@ def screen_pending_papers(config: Optional[Config] = None, limit: int = 20) -> i
         print("Screened pending papers: 0")
         return 0
 
-    paper_filter = PaperFilter()
+    paper_filter = PaperFilter(config=config)
     screened_count = 0
     error_count = 0
     for paper in papers:
@@ -492,6 +495,8 @@ def screen_pending_papers(config: Optional[Config] = None, limit: int = 20) -> i
                 authors=paper.authors,
                 journal=paper.journal,
             )
+        except OpenAIServiceError:
+            raise
         except Exception as exc:
             error_count += 1
             storage.mark_filter_error(paper.id, str(exc))
@@ -641,32 +646,39 @@ def translate_paper_library(config: Optional[Config] = None, limit: int = 100) -
     """Translate missing or stale paper titles and abstracts into Simplified Chinese."""
     if config is None:
         config = get_config()
-    if not config.siliconflow_api_key:
-        print("Missing SILICONFLOW_API_KEY")
+    if not config.translation_api_key:
+        print(f"Missing {config.translation_secret_name}")
         return 2
-    _translation_batch(config, limit)
-    return 0
+    report = _translation_batch(config, limit)
+    return 1 if report["failed"] and not report["translated"] else 0
 
 
 def _translation_batch(config: Config, limit: int, *, weekly: bool = False) -> dict:
     settings = config.translation_config
-    translator = SiliconFlowTranslator(
-        api_key=config.siliconflow_api_key,
-        base_url=settings.get("base_url", "https://api.siliconflow.cn/v1"),
-        model=settings.get("model", "tencent/Hunyuan-MT-7B"),
-        token_budget_per_minute=int(settings.get("token_budget_per_minute", 60000)),
-        max_retries=int(settings.get("max_retries", 6)),
-    )
+    budget = int(settings.get("token_budget_per_minute", 60000))
+    if config.ai_provider == "openai":
+        provider = "OpenAI"
+        translator = OpenAITranslator(config.openai_api_key, token_budget_per_minute=budget)
+    else:
+        provider = "SiliconFlow"
+        translator = SiliconFlowTranslator(
+            api_key=config.siliconflow_api_key,
+            base_url=settings.get("base_url", "https://api.siliconflow.cn/v1"),
+            model=settings.get("model", "tencent/Hunyuan-MT-7B"),
+            token_budget_per_minute=budget,
+            max_retries=int(settings.get("max_retries", 6)),
+        )
     report = translate_pending_papers(
         PaperStorage(config.database_path), translator, limit, defer_on_auth_error=weekly,
     )
     if report.get("deferred"):
-        print(f"::warning::SiliconFlow HTTP {report['http_status']}. "
+        cause = f"HTTP {report['http_status']}" if report["http_status"] else "connection failure"
+        print(f"::warning::{provider} {cause}. "
               f"Translation deferred for {report['deferred']} papers. Check the service and repository secret.")
     elif report["failed"]:
         print(f"::warning::{report['failed']} translations failed and remain queued.")
     print(
-        "Translation batch: "
+        f"Translation batch ({translator.model}): "
         f"selected={report['selected']} translated={report['translated']} failed={report['failed']}"
     )
     return report
@@ -796,6 +808,8 @@ def run_weekly_journal_workflow(
     before_stats = storage.get_statistics()
     report = {
         "started_at": started_at.isoformat(),
+        "ai_provider": config.ai_provider,
+        "analysis_model": MODEL if config.ai_provider == "openai" else config.claude_model,
         "finished_at": "",
         "steps": {},
         "before": before_stats,
@@ -854,12 +868,12 @@ def run_weekly_journal_workflow(
         "public_papers": public_count,
     }
 
-    if config.siliconflow_api_key:
+    if config.translation_api_key:
         translation = _translation_batch(config, limit=100, weekly=True)
         report["steps"]["translate_papers"] = {"limit": 100, **translation}
         export_public_data(config)
     else:
-        report["steps"]["translate_papers"] = {"skipped": "missing SILICONFLOW_API_KEY"}
+        report["steps"]["translate_papers"] = {"skipped": f"missing {config.translation_secret_name}"}
 
     report["steps"]["generate_hotspots"] = _generate_monthly_hotspots_step(config)
 
@@ -905,6 +919,8 @@ def run_backfill_workflow(
     before_stats = storage.get_statistics()
     report = {
         "started_at": started_at.isoformat(),
+        "ai_provider": config.ai_provider,
+        "analysis_model": MODEL if config.ai_provider == "openai" else config.claude_model,
         "finished_at": "",
         "steps": {},
         "before": before_stats,
@@ -1085,7 +1101,7 @@ def refilter_error_papers(config: Optional[Config] = None, limit: int = 20) -> i
         print("没有需要重筛的错误论文")
         return 0
 
-    paper_filter = PaperFilter()
+    paper_filter = PaperFilter(config=config)
     updated_count = 0
     error_count = 0
     for paper in papers:
@@ -1096,6 +1112,8 @@ def refilter_error_papers(config: Optional[Config] = None, limit: int = 20) -> i
                 authors=paper.authors,
                 journal=paper.journal,
             )
+        except OpenAIServiceError:
+            raise
         except Exception as exc:
             error_count += 1
             storage.mark_filter_error(paper.id, str(exc))
@@ -1130,8 +1148,10 @@ def run_doctor(config: Optional[Config] = None) -> int:
     public_json = config.public_data_dir / "papers.json"
     keywords = config.get_discovery_keywords()
 
+    openai = config.ai_provider == "openai"
     checks = [
-        ("Anthropic API Key", bool(config.anthropic_api_key), "ANTHROPIC_API_KEY 或 .env/key.env/.local/key.env", True),
+        (("OpenAI API Key", bool(config.openai_api_key), "OPENAI_API_KEY", True) if openai
+         else ("Anthropic API Key", bool(config.anthropic_api_key), "ANTHROPIC_API_KEY", True)),
         (
             "Semantic Scholar API Key",
             bool(config.semantic_scholar_api_key),
@@ -1153,8 +1173,8 @@ def run_doctor(config: Optional[Config] = None) -> int:
             failed += 1
 
     print("\n当前数据")
-    print(f"- AI Base URL: {config.anthropic_base_url or 'Anthropic default'}")
-    print(f"- AI Model: {config.claude_model}")
+    print(f"- AI Base URL: {ENDPOINT if openai else config.anthropic_base_url or 'Anthropic default'}")
+    print(f"- AI Model: {MODEL if openai else config.claude_model}")
     print(f"- 数据库: {config.database_path}")
     print(f"- 论文总数: {stats['total']}")
     print(f"- 公开 JSON: {public_json}")
@@ -1228,7 +1248,7 @@ def main():
     subparsers.add_parser("export-public", help="导出公开站 JSON 数据")
     subparsers.add_parser("seed-from-public-data", help="从公开 JSON 种子化恢复 SQLite 数据库")
     subparsers.add_parser("sanitize-titles", help="清理数据库中论文标题的 HTML 标签")
-    translate_parser = subparsers.add_parser("translate-papers", help="用 SiliconFlow 翻译论文标题和摘要")
+    translate_parser = subparsers.add_parser("translate-papers", help="用所选服务翻译论文标题和摘要")
     translate_parser.add_argument("--limit", type=int, default=100, help="本批最多翻译论文数")
     author_parser = subparsers.add_parser("enrich-authors", help="用 Crossref 与 Semantic Scholar 补全作者身份和机构")
     author_parser.add_argument("--limit", type=int, default=25, help="本批最多处理论文数")

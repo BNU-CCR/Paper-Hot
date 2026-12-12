@@ -238,7 +238,7 @@ SEMANTIC_SCHOLAR_API_KEY=semantic-from-env-file
             )
 
             stdout = io.StringIO()
-            with patch("journal_tracker.config.os.environ", {}):
+            with patch("journal_tracker.config.os.environ", {"PAPER_HOT_AI_PROVIDER": "legacy"}):
                 with patch("sys.argv", ["main", "--config", str(config_dir), "doctor"]):
                     with patch("sys.stdout", stdout):
                         with self.assertRaises(SystemExit) as exit_info:
