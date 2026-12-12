@@ -88,6 +88,7 @@ jobs:
             paper-hot-db-${{ runner.os }}-
 
       - name: Restore FastEmbed model cache
+        id: fastembed
         uses: actions/cache/restore@v4
         with:
           path: .cache/fastembed
@@ -188,10 +189,11 @@ jobs:
         uses: actions/deploy-pages@v4
 
       - name: Save FastEmbed model cache
+        if: steps.fastembed.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
         with:
           path: .cache/fastembed
-          key: fastembed-${{ runner.os }}-bge-small-en-v1.5-v1
+          key: ${{ steps.fastembed.outputs.cache-primary-key }}
 
       - name: Save the updated working database
         uses: actions/cache/save@v4
