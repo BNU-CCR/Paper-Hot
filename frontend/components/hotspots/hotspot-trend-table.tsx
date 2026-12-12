@@ -53,7 +53,7 @@ export function HotspotTrendTable({ trends, onSelectTopic, selectedTopicId }: Ho
             <th className="col-rank">#</th>
             <th className="col-topic">研究主题</th>
             <th className="col-score">热度</th>
-            <th className="col-growth">趋势</th>
+            <th className="col-growth">日均增幅</th>
             <th className="col-count">近期/总量</th>
             <th className="col-journals">期刊</th>
           </tr>
@@ -92,12 +92,13 @@ export function HotspotTrendTable({ trends, onSelectTopic, selectedTopicId }: Ho
               </td>
               <td className="col-growth">
                 <span className="growth-cell">
-                  <GrowthIcon growth={item.growth} />
-                  {growthLabel(item.growth)}
+                  {item.baseline_count > 0 ? (
+                    <><GrowthIcon growth={item.growth} />{growthLabel(item.growth)}</>
+                  ) : "无基数"}
                 </span>
               </td>
               <td className="col-count">
-                {item.recent_count}<span className="count-total">/{item.baseline_count}</span>
+                {item.recent_count}<span className="count-total">/{item.total_count ?? item.recent_count + item.baseline_count}</span>
               </td>
               <td className="col-journals">{item.journal_count}</td>
             </tr>

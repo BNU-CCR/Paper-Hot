@@ -46,6 +46,8 @@ class CrossrefClient:
         until_date: Optional[str] = None,
         rows: int = 100,
     ) -> List[Dict[str, Any]]:
+        if rows <= 0:
+            raise ValueError("rows must be positive")
         records_by_doi: Dict[str, Dict[str, Any]] = {}
         filters = [
             f"from-pub-date:{from_year}-01-01",
@@ -55,20 +57,43 @@ class CrossrefClient:
         for issn in issns:
             if not issn:
                 continue
-            data = self._get_json(
-                f"/journals/{issn}/works",
-                {
-                    "filter": ",".join(filters),
-                    "select": "DOI,title,container-title,published-print,published-online",
-                    "rows": rows,
-                    "sort": "published",
-                    "order": "desc",
-                },
-            )
-            for item in (data.get("message") or {}).get("items", []):
-                record = self._item_to_record(item)
-                if record["doi"]:
-                    records_by_doi[record["doi"]] = record
+            offset = 0
+            seen_pages = set()
+            while True:
+                data = self._get_json(
+                    f"/journals/{issn}/works",
+                    {
+                        "filter": ",".join(filters),
+                        "select": "DOI,title,container-title,published-print,published-online",
+                        "rows": rows,
+                        "offset": offset,
+                        "sort": "published",
+                        "order": "desc",
+                    },
+                )
+                message = data.get("message") or {}
+                items = message.get("items")
+                if not isinstance(items, list):
+                    raise requests.RequestException(f"Invalid Crossref result for {issn}")
+                total = message.get("total-results")
+                if not items:
+                    if total is not None and offset < total:
+                        raise requests.RequestException(f"Incomplete Crossref result for {issn}")
+                    break
+                signature = tuple(normalize_doi(item.get("DOI")) for item in items)
+                if signature in seen_pages:
+                    raise requests.RequestException(f"Repeated Crossref page for {issn}")
+                seen_pages.add(signature)
+                for item in items:
+                    record = self._item_to_record(item)
+                    if record["doi"]:
+                        records_by_doi[record["doi"]] = record
+                offset += len(items)
+                if (total is not None and offset >= total) or (total is None and len(items) < rows):
+                    break
+                if offset >= 10000:
+                    raise requests.RequestException(f"Crossref offset limit reached for {issn}")
+                time.sleep(0.5)
         return list(records_by_doi.values())
 
     def _item_to_record(self, item: Dict[str, Any]) -> Dict[str, Any]:
@@ -150,7 +175,8 @@ class CoverageVerifier:
         journals: List[Dict[str, Any]],
         output_path: Optional[Path] = None,
     ) -> Dict[str, Any]:
-        local_papers = self.storage.get_all_journal_update_papers(limit=10000)
+        local_papers = self.storage.get_all_journal_update_papers()
+        until_date = datetime.now().date().isoformat()
         report_journals = []
         errors = []
 
@@ -166,26 +192,38 @@ class CoverageVerifier:
                     crossref_records = self.crossref_client.fetch_journal_works(
                         issns,
                         from_year=from_year,
+                        until_date=until_date,
                     )
                 except requests.RequestException as exc:
-                    error = str(exc)
+                    error = str(exc) or type(exc).__name__
                     errors.append(f"{journal_name}: {error}")
             else:
                 error = "missing ISSN"
                 errors.append(f"{journal_name}: {error}")
 
-            report_journals.append(
-                self._compare_journal(journal_name, issns, local_records, crossref_records, error)
-            )
+            # Online and print dates can straddle a year boundary. A DOI already
+            # stored for this journal is a match regardless of its local date.
+            remote_dois = {normalize_doi(record.get("doi")) for record in crossref_records}
+            in_scope = [
+                p for p in local_records
+                if (f"{from_year}-01-01" <= (p.published_date or "")[:10] <= until_date
+                    or (p.doi and normalize_doi(p.doi) in remote_dois))
+            ]
+            comparison = self._compare_journal(journal_name, issns, in_scope, crossref_records, error)
+            comparison["from_year"] = from_year
+            comparison["until_date"] = until_date
+            report_journals.append(comparison)
 
+        verified = [item for item in report_journals if not item["crossref_error"]]
         summary = {
             "generated_at": datetime.now().isoformat(),
-            "journals_checked": len(report_journals),
-            "total_openalex_dois": sum(item["openalex_count"] for item in report_journals),
-            "total_crossref_dois": sum(item["crossref_count"] for item in report_journals),
-            "total_matched": sum(item["matched_count"] for item in report_journals),
-            "total_missing_in_openalex": sum(len(item["missing_in_openalex"]) for item in report_journals),
-            "total_missing_in_crossref": sum(len(item["missing_in_crossref"]) for item in report_journals),
+            "journals_checked": len(verified),
+            "journals_failed": len(errors),
+            "total_openalex_dois": sum(item["openalex_count"] for item in verified),
+            "total_crossref_dois": sum(item["crossref_count"] for item in verified),
+            "total_matched": sum(item["matched_count"] for item in verified),
+            "total_missing_in_openalex": sum(len(item["missing_in_openalex"]) for item in verified),
+            "total_missing_in_crossref": sum(len(item["missing_in_crossref"]) for item in verified),
             "errors": errors,
         }
         report = {"summary": summary, "journals": report_journals}
@@ -215,8 +253,8 @@ class CoverageVerifier:
         openalex_dois = set(openalex_by_doi)
         crossref_dois = set(crossref_by_doi)
         matched = sorted(openalex_dois & crossref_dois)
-        missing_in_openalex = sorted(crossref_dois - openalex_dois)
-        missing_in_crossref = sorted(openalex_dois - crossref_dois)
+        missing_in_openalex = [] if error else sorted(crossref_dois - openalex_dois)
+        missing_in_crossref = [] if error else sorted(openalex_dois - crossref_dois)
         return {
             "journal": journal_name,
             "issn": issns,

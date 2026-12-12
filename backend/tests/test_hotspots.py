@@ -66,7 +66,7 @@ class MonthlyHotspotTests(unittest.TestCase):
             (config_dir / "settings.yaml").write_text("database:\n  path: data/papers.db\n", encoding="utf-8")
             config = Config(config_dir)
             storage = PaperStorage(config.database_path)
-            for index, published_date in enumerate(("2026-07-30", "2026-07-20", "2026-06-01"), start=1):
+            for index, published_date in enumerate(("2026-07-30", "2026-07-20", "2026-06-30"), start=1):
                 paper_id = storage.add_paper(Paper(
                     title=f"Paper {index}", journal="Journal", published_date=published_date,
                     link=f"https://example.org/{index}", relevance="High", summary="Summary",
@@ -84,7 +84,7 @@ class MonthlyHotspotTests(unittest.TestCase):
                 output_path = generate_monthly_hotspots(config)
 
             payload = json.loads(output_path.read_text(encoding="utf-8"))
-            self.assertEqual(payload["period_start"], "2026-06-30")
+            self.assertEqual(payload["period_start"], "2026-07-01")
             self.assertEqual(payload["period_end"], "2026-07-30")
             self.assertEqual(payload["source_paper_count"], 2)
             self.assertEqual(len(payload["topics"]), 3)

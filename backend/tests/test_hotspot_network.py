@@ -166,6 +166,17 @@ class HotspotNetworkUnitTests(unittest.TestCase):
         self.assertGreater(heats[0], heats[1])
         self.assertEqual(heats[2], 50.0)
 
+    def test_inclusive_periods_count_each_day_once(self):
+        anchor = date(2026, 12, 10)
+        candidates = [{"id": i, "published_date": (anchor - timedelta(days=i)).isoformat()}
+                      for i in range(-1, 181)]
+        topics = [{"cluster_id": 0, "paper_indices": list(range(len(candidates))),
+                   "size": len(candidates), "cluster_kind": "formal"}]
+        scored = _compute_heat_scores(topics, candidates, 30, 150, anchor, 3)[0]
+        self.assertEqual(scored["recent_paper_ids"], list(range(30)))
+        self.assertEqual(scored["baseline_count"], 150)
+        self.assertEqual(scored["growth"], 0)
+
     def test_heat_scores_finite_and_bounded(self):
         anchor = date.today()
         candidates = []
@@ -352,13 +363,26 @@ class HotspotNetworkPipelineTests(unittest.TestCase):
             storage = PaperStorage(config.database_path)
             _seed_papers(storage)
 
+            for age in (-1, 180):
+                storage.add_paper(Paper(
+                    title=f"Outside window {age}", link=f"outside{age}", relevance="High",
+                    screening_status="screened", published_date=(date.today() - timedelta(days=age)).isoformat(),
+                ))
             output_dir = hn.build_hotspot_network(
                 config,
                 analysis_days=180,
-                recent_days=30,
-                baseline_days=150,
+                recent_days=20,
+                baseline_days=160,
                 max_topics=40,
             )
+            manifest = json.loads((output_dir / "manifest.json").read_text(encoding="utf-8"))
+            period = {k: date.fromisoformat(v) for k, v in manifest["period"].items()}
+            self.assertEqual((period["recent_end"] - period["recent_start"]).days, 19)
+            self.assertEqual((period["baseline_end"] - period["baseline_start"]).days, 159)
+            self.assertEqual((period["recent_start"] - period["baseline_end"]).days, 1)
+            self.assertEqual(manifest["paper_count"], 16)
+            for topic in json.loads((output_dir / "trends.json").read_text(encoding="utf-8")):
+                self.assertEqual(topic["total_count"], topic["recent_count"] + topic["baseline_count"])
 
             self.assertTrue((output_dir / "graph.json").is_file())
             self.assertTrue((output_dir / "manifest.json").is_file())

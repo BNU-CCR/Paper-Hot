@@ -42,7 +42,7 @@ export function HotspotDetailPanel({ node, topicDetails, onClose }: HotspotDetai
 
       <div className="detail-stats">
         <StatBadge label="热度" value={detail?.hot_score ?? node.heat} />
-        <StatBadge label="环比" value={growthPercent} />
+        <StatBadge label="日均增幅" value={detail?.baseline_count === 0 ? "无基数" : growthPercent} />
         <StatBadge label="论文" value={`${paperRecent}/${paperTotal}`} />
         <StatBadge label="期刊" value={detail?.journal_count ?? node.journalCount ?? 0} />
       </div>
