@@ -13,7 +13,11 @@ from .text import clean_translated_abstract, clean_translated_title
 
 
 class TranslationAuthError(RuntimeError):
-    """Raised when the configured SiliconFlow key is invalid or unauthorized."""
+    """The provider rejected the call. Never include credentials or response bodies."""
+
+    def __init__(self, status_code: int):
+        self.status_code = status_code
+        super().__init__(f"SiliconFlow HTTP {status_code}")
 
 
 @dataclass
@@ -98,7 +102,7 @@ class SiliconFlowTranslator:
                 self.sleep(min(160.0, 5.0 * (2 ** attempt)) + random.uniform(0, 1))
                 continue
             if response.status_code in {401, 403}:
-                raise TranslationAuthError("SILICONFLOW_API_KEY is invalid or unauthorized")
+                raise TranslationAuthError(response.status_code)
             if response.status_code == 429 or response.status_code >= 500:
                 if attempt >= self.max_retries:
                     raise RuntimeError(f"SiliconFlow HTTP {response.status_code}: {response.text[:300]}")
@@ -119,13 +123,19 @@ class SiliconFlowTranslator:
         raise RuntimeError("SiliconFlow retry budget exhausted")
 
     def translate_paper(self, paper: Paper) -> Tuple[str, str]:
-        return (
-            clean_translated_title(self.translate_text(paper.title, "标题")),
-            clean_translated_abstract(self.translate_text(paper.abstract, "摘要")) if paper.abstract else "",
+        # A newly available abstract does not invalidate an unchanged translated title.
+        reuse_title = (
+            paper.title_zh and paper.abstract and not paper.abstract_zh
+            and paper.translation_source_hash == PaperStorage.translation_source_hash(paper.title, "")
         )
+        title = paper.title_zh if reuse_title else clean_translated_title(self.translate_text(paper.title, "标题"))
+        abstract = clean_translated_abstract(self.translate_text(paper.abstract, "摘要")) if paper.abstract else ""
+        return title, abstract
 
 
-def translate_pending_papers(storage: PaperStorage, translator: SiliconFlowTranslator, limit: int) -> dict:
+def translate_pending_papers(
+    storage: PaperStorage, translator: SiliconFlowTranslator, limit: int, *, defer_on_auth_error: bool = False,
+) -> dict:
     storage.sanitize_translated_titles()
     storage.sanitize_translated_abstracts()
     papers = storage.get_papers_needing_translation(limit)
@@ -137,8 +147,13 @@ def translate_pending_papers(storage: PaperStorage, translator: SiliconFlowTrans
             source_hash = storage.translation_source_hash(paper.title, paper.abstract)
             storage.update_paper_translation(paper.id, title_zh, abstract_zh, translator.model, source_hash)
             translated += 1
-        except TranslationAuthError:
-            raise
+        except TranslationAuthError as exc:
+            if not defer_on_auth_error:
+                raise
+            return {
+                "selected": len(papers), "translated": translated, "failed": failed,
+                "deferred": len(papers) - translated - failed, "http_status": exc.status_code,
+            }
         except Exception as exc:
             storage.mark_translation_error(paper.id, str(exc))
             failed += 1

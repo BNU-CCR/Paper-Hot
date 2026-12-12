@@ -148,6 +148,20 @@ class PaperFilterTests(unittest.TestCase):
         method = paper_filter.label_method(title="T", abstract="A")
         self.assertEqual(method, "计算传播学")
 
+    @patch("journal_tracker.filter.time.sleep")
+    def test_retry_truncated_response_with_larger_budget(self, _sleep):
+        paper_filter = PaperFilter.__new__(PaperFilter)
+        paper_filter.model = "test"
+        paper_filter.client = Mock()
+        create = paper_filter.client.messages.create
+        create.side_effect = [
+            Mock(stop_reason="max_tokens", content=[Mock(type="text", text='{"partial":')]),
+            Mock(stop_reason="end_turn", content=[Mock(type="text", text='{"ok":true}')]),
+        ]
+        self.assertEqual(paper_filter._call_messages("system", "user", 500), '{"ok":true}')
+        self.assertEqual([c.kwargs["max_tokens"] for c in create.call_args_list], [500, 1000])
+
+    @patch("journal_tracker.filter.time.sleep", new=lambda _: None)
     def test_call_messages_retries_when_response_has_no_text(self) -> None:
         """Transient no-text responses (thinking-only) are retried with backoff."""
         client = Mock()
