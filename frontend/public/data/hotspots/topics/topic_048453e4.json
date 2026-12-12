@@ -1,0 +1,258 @@
+{
+  "topic_id": "topic_048453e4",
+  "label": "数字旁观行为与网络道德责任",
+  "description": "探讨社交媒体环境中旁观者对暴力与人道危机的道德期待、被动愤怒与责任感知。",
+  "why_hot": "近30天仅1篇发表，日均速度较前期下降约64%，热度回落。",
+  "hot_score": 35,
+  "growth": -0.677,
+  "growth_rate": -0.677,
+  "recent_rate": 0.0667,
+  "baseline_rate": 0.2067,
+  "recent_count": 2,
+  "baseline_count": 31,
+  "total_count": 33,
+  "journal_count": 9,
+  "lineage_status": "continued",
+  "status": "emerging",
+  "keywords": [
+    "digital bystander",
+    "moral expectations",
+    "outrage",
+    "social media",
+    "collective action"
+  ],
+  "papers": [
+    {
+      "id": 2340,
+      "title": "(Re)Assessing Bias in Group Access to the News Media: From Appearances to Voice",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-12-08",
+      "summary": "论文从200万篇澳大利亚新闻中程序化提取近1600个利益集团的提及与直接发言，比较“出现”与“发声”两类媒体访问，发现发声层面偏差更明显，揭示资源型经济行为体的双重优势。"
+    },
+    {
+      "id": 2248,
+      "title": "The platform prism: affordance attributions for affective group polarization in China’s public discourse",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-11-13",
+      "summary": "该研究基于可供性理论，对微博与头条两平台用户评论做比较情感分析，论证社会、算法与规制可供性同用户想象可供性交互，将个体负面偏差放大为情感群体极化，提出“可供性棱镜折射效应”，并主张通过技术架构升级与算法透明度治理情绪升级。"
+    },
+    {
+      "id": 2252,
+      "title": "Digital bystanders to genocide: Moral expectations, social media, and passive outrage online",
+      "journal": "Media War & Conflict",
+      "published_date": "2026-11-12",
+      "summary": "论文以维吾尔种族灭绝为例，采集Twitter数据并用数字文本分析构建数字旁观者行为矩阵，讨论技术道德变迁与旁观行为的媒介化。"
+    },
+    {
+      "id": 2198,
+      "title": "Testing Hypotheses From the Social Approval Theory of Online Hate: An Analysis of 110 Million Messages From Parler",
+      "journal": "Communication Research",
+      "published_date": "2026-10-25",
+      "summary": "研究基于Parler 2018—2021年1.1亿条消息，检验社会认可理论，发现点赞等认可信号对仇恨言论与毒性程度存在即时负向、长期正向的差异化预测效应。"
+    },
+    {
+      "id": 2187,
+      "title": "Enhancing Democratic Listening in Online Discussions: The Role of Reaction Buttons, Discussion Moderation, and Large Language Models",
+      "journal": "Political Communication",
+      "published_date": "2026-10-23",
+      "summary": "论文开发带倾听导向反应按钮及人类/GPT-4审核的在线讨论平台，对740名被试开展40组实验，分析4355条评论，发现按钮需结合AI审核才能提升民主倾听水平。"
+    },
+    {
+      "id": 2145,
+      "title": "(In)congruent synergies? Discursive boundary-spanning between the Italian anti-gender galaxy and anti-trans groups",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-10-12",
+      "summary": "论文研究意大利反性别与反跨性别群体在社交媒体上的话语结盟，采集 2021–2023 年 22 个行动者的 Facebook/Instagram 帖文，用主题模型、计算化框架语义语法与质性框架分析，揭示跨部门话语趋同及其脆弱性与保留的意识形态分歧。"
+    },
+    {
+      "id": 2146,
+      "title": "Hearts for hating Activists: how far-right actors dominate polarized TikTok debates on climate protest",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-10-11",
+      "summary": "研究自动转录1700条德国政客TikTok视频及5.3万条评论，结合大模型框架分类、立场检测与网络分析，比较气候运动、改革派与破坏性抗议讨论的极化程度，发现极右翼政客主导对抗性网络并从极化中获益。"
+    },
+    {
+      "id": 2122,
+      "title": "ChangeMyView: Unpacking the Complex Emotional, Cognitive, and Communicator-Related Processes Underlying Persuasion",
+      "journal": "Journal of Language and Social Psychology",
+      "published_date": "2026-10-09",
+      "summary": "基于r/ChangeMyView约6万帖子，用LIWC、主成分分析和多层逻辑回归，检验认知推理、情感表达与真实沟通风格对说服成功的影响。"
+    },
+    {
+      "id": 2128,
+      "title": "From feeds to fury: how social media news use fuels radicalism and contentious politics",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-10-08",
+      "summary": "基于美国成年人配额在线样本（N=760）调查，检验社交媒体政治新闻接触如何经由左右翼激进主义与系统性受害者感知，影响争议性政治参与及政治暴力支持。"
+    },
+    {
+      "id": 2116,
+      "title": "Does the TikTok Feed Lean Right? Exposure to Political Content Among Non-Partisan Users in Germany",
+      "journal": "Political Communication",
+      "published_date": "2026-10-05",
+      "summary": "研究在德国三场州选与2025联邦选举前，用118个自动化非党派账号审计TikTok推荐流（26.6万条视频），发现政治内容占5%–7%，且非党派用户更易接触极右翼AfD相关内容，该党账号量与爆款视频也更多。"
+    },
+    {
+      "id": 2166,
+      "title": "Automated Influence: How Social Bots Reshape Discursive Opportunities in Online Activism",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "论文改进话语机会结构框架，用计算机辅助内容分析比较BLM和XR抗议中支持与反对机器人的话语策略。"
+    },
+    {
+      "id": 2307,
+      "title": "Toxicity in Context: Community Toxicity, Partisan Identity, and Political Engagement on Reddit",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "研究利用Reddit政治社区大规模数据，考察社区毒性作为描述性规范如何调节用户对毒性评论及党派毒性评论的互动参与，并讨论其对规范与党派身份理论的启示。"
+    },
+    {
+      "id": 2095,
+      "title": "From Hate Speech to Collective Action Intentions: The Role of Counter-Speech and Accuracy Cues Among Targeted Minorities",
+      "journal": "Communication Research",
+      "published_date": "2026-09-29",
+      "summary": "基于社会认同集体行动模型（SIMCA），通过两项实验（穆斯林 N=328、拉丁裔 N=583）检验网络仇恨言论对少数群体集体行动意向的影响机制与边界条件，发现仇恨言论经由群体不公感提升集体行动意向，信息被标记为不准确或反驳言论可调节该效应。"
+    },
+    {
+      "id": 2054,
+      "title": "Does Office Type Determine Gendered Campaign Messages?",
+      "journal": "Political Communication",
+      "published_date": "2026-09-18",
+      "summary": "研究考察候选人性别如何影响不同机构与层级下的竞选信息。基于2000-2022年韩国17次全国与地方选举中46,966份官方竞选手册，以关系性语言和女性相关政策词汇测量性别化信息。发现女性候选人更强调关系身份与女性政策议题，且性别差异在立法选举中大于行政选举，并随选举层级下沉而扩大。"
+    },
+    {
+      "id": 2004,
+      "title": "How Platform Affordances Shape Expression Effects: Comment Length and Audience in Political News Engagement",
+      "journal": "Journal of Broadcasting & Electronic Media",
+      "published_date": "2026-09-07",
+      "summary": "实验(N=775)探究新闻平台评论长度与受众类型对表达效应的影响，发现评论条件交互作用，并通过计算语言学分析揭示词汇使用差异。"
+    },
+    {
+      "id": 1989,
+      "title": "From #StayWoke to “Culture Wars”: How Social Justice Discourse is Separately and Synergistically Politicized on Twitter and YouTube",
+      "journal": "Political Communication",
+      "published_date": "2026-08-31",
+      "summary": "利用Twitter和YouTube 2012-2022数据，分析“woke”话语如何被政治化，比较平台差异及跨平台协调传播。"
+    },
+    {
+      "id": 1977,
+      "title": "Less Effort to Believe and More Effort to Disbelieve: Examining the Interplay between News-Finds-Me and Affective Polarization in Political Fake News Susceptibility in the United States",
+      "journal": "Communication Research",
+      "published_date": "2026-08-26",
+      "summary": "通过调查719名美国成年人，结合反应时数据，研究News-Finds-Me与情感极化对政治假新闻易感性的交互影响，发现处理精力差异。"
+    },
+    {
+      "id": 1968,
+      "title": "Crowd-moderation of hateful content on social media: mobilizing bystanders through scalable interventions",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-08-19",
+      "summary": "通过美国与澳大利亚大规模调查实验，检验短视频和信息图干预能否提升用户举报和回应仇恨内容的意愿。"
+    },
+    {
+      "id": 1925,
+      "title": "Where digital hate finds its home: perpetrators' preferred affordances and their experiences with content moderation and user intervention",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-15",
+      "summary": "研究数字仇恨散布者偏好的平台功能及其对内容审核和用户干预的体验。"
+    },
+    {
+      "id": 1927,
+      "title": "The strategic provocation of digital hate: empowered targets’ perceptions of perpetrators and bystanders",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-13",
+      "summary": "通过对24位大学教授的访谈，探讨学者作为数字仇恨目标对施害者和旁观者的感知，强调权力失衡与战略挑衅，发现旁观者干预不足，需集体应对。"
+    },
+    {
+      "id": 1940,
+      "title": "Multi-platform research in the light of technology affordances: networks of the far right in Germany",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-08-10",
+      "summary": "通过网络分析比较德国极右翼在Facebook、Twitter、Instagram、YouTube和Telegram上的网络结构，揭示平台技术可供性对网络模式的影响。"
+    },
+    {
+      "id": 1897,
+      "title": "Twitter Conversations: Gendered Issue Publics Among Women",
+      "journal": "Communication Research",
+      "published_date": "2026-08-03",
+      "summary": "利用2020和2022选举期间Twitter数据，分析性别与党派如何影响女性政治议题讨论，发现精英与非精英用户差异。"
+    },
+    {
+      "id": 8,
+      "title": "Happiness in Political Communication by Men and Women Members of the US Congress",
+      "journal": "Political Communication",
+      "published_date": "2026-07-29",
+      "summary": "研究美国国会男女议员政治传播中的幸福感差异，可能基于文本分析，但具体方法未明示。"
+    },
+    {
+      "id": 242,
+      "title": "Search engines in polarized media environment: auditing political information curation on Google and Bing prior to 2024 US elections",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-28",
+      "summary": "该研究在2024年美国大选前审计Google和Bing的搜索结果，分析查询主题、用户位置和时间对政治信息偏向的影响，发现两大引擎优先呈现左倾媒体，且不同主题下意识形态偏向程度不同。"
+    },
+    {
+      "id": 204,
+      "title": "Networked Counterpublics and Contentious Publicity: A Cross-Platform Analysis of QAnon on Parler and Twitter",
+      "journal": "Political Communication",
+      "published_date": "2026-07-27",
+      "summary": "基于affordance理论，跨平台分析QAnon在Parler和Twitter上2018-2021年的可见性、关联性和持续性实践，探讨极端网络反公众的身份建构与公共竞争动态。"
+    },
+    {
+      "id": 205,
+      "title": "Common Identities and Political Talk: Evaluating Cross-Cutting Political Discussions in Sports Communities on Reddit",
+      "journal": "Political Communication",
+      "published_date": "2026-07-23",
+      "summary": "通过计算分析比较Reddit政治与体育社区中跨党派政治讨论的数量、语气和内容，发现体育社区更促进跨党派讨论，但毒性水平无显著差异。"
+    },
+    {
+      "id": 488,
+      "title": "Social media and protest planning: An examination of the 2024 #EndBadGovernance protests in Nigeria",
+      "journal": "Media War & Conflict",
+      "published_date": "2026-07-23",
+      "summary": "基于尼日利亚400份调查数据，检验Instagram、Facebook、WhatsApp和X在2024年#EndBadGovernance抗议规划中的作用，发现前三者增加首日参与概率，X则降低，强调平台使用因国家而异。"
+    },
+    {
+      "id": 206,
+      "title": "Affective Publics in the YouTube Live Chat: Multimodal Emotional Contagion During the 2024 U.S. Presidential Debate",
+      "journal": "Political Communication",
+      "published_date": "2026-07-22",
+      "summary": "研究2024年美国总统辩论期间YouTube直播聊天中的多模态情绪传染，结合面部、语音、文本情绪识别与时间序列分析（N=53,095），发现候选人情绪影响观众，且效果因参与度和政治立场而异。"
+    },
+    {
+      "id": 211,
+      "title": "Does the Method Affect the Outcome? How Measures of Partisan Slant of Media Outlets and Affective Polarization Drive Results About Polarization in the United States",
+      "journal": "Political Communication",
+      "published_date": "2026-07-05",
+      "summary": "基于2020年美国大选调查数据，系统检验测量党派媒体倾向和极化的不同方法如何影响研究结果，通过504种操作化方式的规范曲线分析发现方法选择显著影响关系强度。"
+    },
+    {
+      "id": 287,
+      "title": "Divisive or Bridging? Personal Stories in Cross-Cutting Political Discussions on Reddit",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "通过分析2015-2021年Reddit上约40万次政治互动，发现跨立场讨论中带个人故事的评论获得更多正面评价和回复，但未能减少毒性回复，且用户较少分享个人故事，影响有限。"
+    },
+    {
+      "id": 2026,
+      "title": "It Doesn’t Take Extremes to Trigger Hate: A Mixed-Methods Study on Meme Extremity and User Comments on 9GAG",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "研究以9GAG为对象，先用潜类别分析对343条迷因按极端程度分类，再质性分析六类代表性迷因的评论区，发现匿名与群体认同使仇恨被幽默化、常态化，且纯幽默迷因亦能引发仇恨评论，议题敏感度与所指外群体同样起作用。"
+    },
+    {
+      "id": 2088,
+      "title": "Like Walking a Tightrope: User-Centric Perspectives on Content in Need of Moderation",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "研究以焦点小组探讨用户自身认为哪些内容需要被审核，发现用户除关注极化议题与不文明言论外，更在意发布者动机与受害者脆弱性，主张平台在设计自动化审核系统时应纳入用户视角，采取更具针对性的措施并配套问责与保护机制。"
+    },
+    {
+      "id": 29,
+      "title": "Partisanship in Context: The (A)symmetric Influence of Local Newspaper Availability and Selective Exposure on Political Misperceptions in the U.S.",
+      "journal": "Communication Research",
+      "published_date": "2026-06-29",
+      "summary": "利用准实验设计，比较有无本地报纸的县域居民，发现缺乏本地报纸减少主流媒体使用，加剧自由派选择性接触，并影响两党虚假信息信念。"
+    }
+  ],
+  "paper_edges": []
+}

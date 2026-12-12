@@ -1,5 +1,110 @@
 [
   {
+    "id": 2349,
+    "title": "Las redes sociales del deporte español: Interacción y compromiso digital con las federaciones deportivas",
+    "title_zh": null,
+    "authors": [
+      "Carlos Ballesteros"
+    ],
+    "institutions": [
+      "Universidad de Valladolid"
+    ],
+    "journal": "Revista ICONO14",
+    "published_date": "2026-12-10",
+    "relevance": "High",
+    "score": null,
+    "abstract": "Purpose: It has been shown that the most professionalized sports organizations use social media as a corporate communication tool to enhance audience engagement. However, the online activity of sports federations has received only limited scholarly attention. This study examines the use of social media by all Spanish national sports federations and explores whether their resources and organizational structure are significantly associated with their digital performance. The aim is to determine whether these offline factors are statistically related to indicators of online presence and activity. Methodology: A content analysis was conducted on the 35,706 messages published by the 66 national sports federations across their 234 Facebook, X, Instagram, YouTube and TikTok accounts over a three month period. Messages were captured automatically and examined using a codebook based on an extensive literature review, incorporating interaction and engagement variables. Descriptive and inferential statistical analyses were performed. Results: On average, Spanish sports federations display intense activity on their social media platforms, attracting more than ten million followers who generate over 130,000 daily interactions. Substantial differences were found across federations for all variables analysed. Novelty. Conclusions: Major sports federations, despite having more resources and larger audiences, show lower relative levels of digital engagement, whereas smaller federations maintain more engaged online communities.",
+    "abstract_zh": null,
+    "summary": "研究西班牙66个国家体育联合会在Facebook、X、Instagram、YouTube和TikTok的234个账号三个月内发布的35,706条信息，自动抓取并进行内容与统计分析，考察组织资源结构与线上互动、参与度指标的关系，发现大型联合会相对参与度反而较低。",
+    "reason": "自动化采集多平台3.5万条社媒信息，量化分析体育联合会数字互动，属计算传播研究",
+    "tags": [
+      "社交媒体",
+      "数字参与",
+      "内容分析",
+      "自动化数据采集",
+      "体育传播"
+    ],
+    "method": "计算传播学",
+    "doi": "10.7195/ri14.v24i1.2455",
+    "source_url": "https://doi.org/10.7195/ri14.v24i1.2455",
+    "detail_slug": "las-redes-sociales-del-deporte-espa-ol-interacci-n-y-compromiso-digital-con-las-federaciones-deportivas",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Revista Icono 14-Revista Cientifica de Comunicacion y Tecnologias",
+    "volume": "24",
+    "issue": "1"
+  },
+  {
+    "id": 2348,
+    "title": "Platforms or content? How social media shapes adolescents’ acceptance of discrimination",
+    "title_zh": null,
+    "authors": [
+      "Lise-Lore Steeman",
+      "David De Coninck",
+      "Willem Joris",
+      "Leen d’Haenens"
+    ],
+    "institutions": [
+      "KU Leuven",
+      "Vrije Universiteit Brussel"
+    ],
+    "journal": "Information Communication & Society",
+    "published_date": "2026-12-10",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "",
+    "abstract_zh": null,
+    "summary": "论文探讨社交媒体平台或内容如何影响青少年对歧视的接受度，属于社交媒体效果研究，但缺少摘要与方法信息。",
+    "reason": "主题涉及社交媒体对青少年歧视接受度的影响，但无摘要、未体现计算方法。",
+    "tags": [
+      "社交媒体",
+      "青少年",
+      "歧视接受度"
+    ],
+    "method": "",
+    "doi": "10.1080/1369118x.2026.2772485",
+    "source_url": "https://doi.org/10.1080/1369118x.2026.2772485",
+    "detail_slug": "platforms-or-content-how-social-media-shapes-adolescents-acceptance-of-discrimination",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Information, Communication & Society",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2347,
+    "title": "Mediation analysis with “treatment” (X) by mediator (M) interaction: counterfactuals, computations, and complications, theoretical or otherwise",
+    "title_zh": null,
+    "authors": [
+      "Andrew F. Hayes"
+    ],
+    "institutions": [
+      "University of Calgary"
+    ],
+    "journal": "Human Communication Research",
+    "published_date": "2026-12-09",
+    "relevance": "Low",
+    "score": null,
+    "abstract": "Mediation analysis is a staple analytical tool in communication and other behavioral sciences. Users of mediation analysis typically assume no “treatment” (X) by mediator (M) interaction. When this assumption is not justified, the counterfactual approach can be used to elegantly handle X by M interaction, but this approach is not widely known or adopted. In this article, I provide a primer on mediation analysis from a counterfactual perspective allowing X by M interaction using an example from an experimental study on the effects of comedy in education-entertainment. I show how indirect, direct, and total effects of X are derived and interpreted and illustrate using statistical software, with an emphasis on implementation in the PROCESS macro. I end with a discussion of some of the complications produced by allowing X by M interaction and whether one should assume the absence or presence of such interaction when conducting a mediation analysis.",
+    "abstract_zh": null,
+    "summary": "本文介绍允许处理变量与中介变量交互的反事实中介分析，推导间接、直接和总效应，并演示PROCESS宏实现及相关复杂问题。",
+    "reason": "纯统计方法论文章，无计算传播或实质传播议题，虽发表于传播期刊但不属本领域。",
+    "tags": [
+      "中介分析",
+      "统计方法",
+      "反事实"
+    ],
+    "method": "量化分析",
+    "doi": "10.1093/hcr/hqag009",
+    "source_url": "https://doi.org/10.1093/hcr/hqag009",
+    "detail_slug": "mediation-analysis-with-treatment-x-by-mediator-m-interaction-counterfactuals-computations-and-complications-theoretical-or-otherwise",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Human Communication Research",
+    "volume": "",
+    "issue": ""
+  },
+  {
     "id": 2339,
     "title": "Stereotypes of Americans and American Society on Chinese Social Media: A Content Analysis of RedNote Users’ Posts",
     "title_zh": "中国社交媒体上关于美国人和美国社会的刻板印象：对RedNote用户帖子的内容分析",

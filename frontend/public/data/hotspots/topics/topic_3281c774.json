@@ -1,0 +1,173 @@
+{
+  "topic_id": "topic_3281c774",
+  "label": "平台所有权变更与协作生产参与",
+  "description": "关注平台所有权与治理结构变化如何引发用户及志愿者协作生产的异质性反应。",
+  "why_hot": "近30天仅1篇发表，日均速度较前期下降约74%，热度显著降低。",
+  "hot_score": 39,
+  "growth": -0.474,
+  "growth_rate": -0.474,
+  "recent_rate": 0.0667,
+  "baseline_rate": 0.1267,
+  "recent_count": 2,
+  "baseline_count": 19,
+  "total_count": 21,
+  "journal_count": 9,
+  "lineage_status": "continued",
+  "status": "emerging",
+  "keywords": [
+    "platform governance",
+    "peer production",
+    "ownership change",
+    "contributor motivation"
+  ],
+  "papers": [
+    {
+      "id": 2305,
+      "title": "When ideology meets trust: political ideology, government trust, and public support for AI surveillance",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-12-02",
+      "summary": "论文考察政治意识形态与政府信任如何共同影响公众对人工智能监控技术的支持态度，基于调查数据分析不同立场群体的接受度差异。"
+    },
+    {
+      "id": 2297,
+      "title": "Platform ownership change and the heterogeneous responses of peer production contributors with different orientations",
+      "journal": "Human Communication Research",
+      "published_date": "2026-12-01",
+      "summary": "以微软收购GitHub为准实验，追踪超12万活跃用户和2亿活动，发现平台所有权变更降低用户参与，且内在导向贡献者下降更明显，外在导向者反应较弱。"
+    },
+    {
+      "id": 2199,
+      "title": "Enhancing Online Deliberation Through AI-Driven Counter-Attitudinal Interventions: Direct and Indirect Effects on Users’ Perceptions and Behavior",
+      "journal": "Journal of Language and Social Psychology",
+      "published_date": "2026-10-26",
+      "summary": "通过10天模拟公民议会三波实验，检验AI反态度评论推荐是否提升观点平等感知、审议体验并减少不文明表达，发现其对主观审议体验有间接效应，但对不文明行为作用有限。"
+    },
+    {
+      "id": 2190,
+      "title": "Recognition without obligation: AI, asset position, and the limits of structural explanations",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-10-22",
+      "summary": "通过调查实验比较人类与AI来源的结构性解释如何影响因果归因、公共责任与政策支持，并考察受访者资产状况的调节作用；发现来源差异在责任与政策支持上依资产位置而异，财政含义明确的政策差异最大。"
+    },
+    {
+      "id": 2127,
+      "title": "Algorithmic authority in Spain: relative deprivation, hierarchy, and support for AI rule",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-10-10",
+      "summary": "论文考察西班牙公众对AI统治（算法权威）的支持度，以相对剥夺感与等级观念作为解释变量，属AI政治合法性与公众态度的实证研究。"
+    },
+    {
+      "id": 2069,
+      "title": "AI for democratic participation? Citizens’ perceptions of problems in online participation processes and AI-based solutions",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-09-22",
+      "summary": "基于德国全国调查（n=484），考察公民对在线公民参与问题的感知及对AI解决方案的态度，归纳出六类问题与三类AI应用，并发现问题感知越强越不支持AI方案。"
+    },
+    {
+      "id": 2345,
+      "title": "Partisan news use and support for artificial intelligence development: examining the mediating roles of trust, perceived benefits, and anxiety",
+      "journal": "International Journal of Public Opinion Research",
+      "published_date": "2026-09-21",
+      "summary": "基于美国全国在线调查（N=521），考察党派新闻接触如何经由政府与AI社群信任、感知收益及焦虑间接影响公众对AI发展的支持，并检验政治意识形态的调节作用。"
+    },
+    {
+      "id": 2037,
+      "title": "Modeling Civic Engagement in the Age of AI: A Communication Mediation Approach to AI News, Multifaceted Trust, and Participation in a Two-Wave Panel Study",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-09-14",
+      "summary": "基于美国成年人两波面板数据，运用 O-S-R-O-R 框架，考察 AI 相关新闻消费（电视、报纸、网站、社交媒体）如何经人际讨论与对 AI 生成新闻、传统媒体及机构的多元信任，影响 AI 相关线下公民参与，发现选择性传播路径。"
+    },
+    {
+      "id": 1993,
+      "title": "Networked advocacy in sustainability governance: how NGOs adapt communication across stakeholder relationships on Twitter/X",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-08-28",
+      "summary": "研究NGO在土耳其可持续性话语中如何针对不同利益相关者调整传播，结合社交网络与情感分析8万余条推文。"
+    },
+    {
+      "id": 1931,
+      "title": "The Policy Umwelt: How AI Problem Representations Render Governance Alternatives Unthinkable",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-08-15",
+      "summary": "通过WPR方法分析三种AI叙事（存在风险、加速主义、批判AI）构建的Policy Umwelt，揭示其限制治理选项的认知框架。"
+    },
+    {
+      "id": 1901,
+      "title": "Replatformization and the expansion of the alt-tech ecosystem on kiwi farms",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-03",
+      "summary": "通过Kiwi Farms案例提出'replatformization'概念，分析另类平台如何在市场治理下通过社会、技术、组织策略规避去平台化，并揭示其扩展机制。"
+    },
+    {
+      "id": 243,
+      "title": "Navigating the hybrid media landscape? Danish green NGOs’ use of digital platforms for internal and external communication",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-27",
+      "summary": "探讨20个丹麦绿色NGO在混合媒体环境中对数字平台的内外沟通使用，发现其平台偏好相似但策略不同，外部以受众为导向，内部采用工具拼凑，Facebook占据核心但存在依赖悖论。"
+    },
+    {
+      "id": 65,
+      "title": "Socioeconomic and digital divides in public support for AI-driven welfare decisions: cross-national evidence from 21 countries",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-07-14",
+      "summary": "通过21国跨国调查，考察经济困难与AI态度对AI福利决策支持度的影响，并分析国家层面数字鸿沟的调节作用。"
+    },
+    {
+      "id": 69,
+      "title": "Selling speed, suspending citizenship: data throttling, instantaneous downgrading, and the politics of connectivity in China",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-07-07",
+      "summary": "基于访谈和社交媒体语料，探讨中国数据限速如何作为速度分配机制治理数字公民身份，提出以可用最低速度定义数字不平等。"
+    },
+    {
+      "id": 71,
+      "title": "Infrastructural hubris and platform power: the failed scalability of Google Stadia",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-06-30",
+      "summary": "通过分析170份专业媒体、Reddit和YouTube文档，探讨Google Stadia云游戏平台失败原因，提出“基础设施傲慢”概念，强调技术能力需配合平台层面的利益相关者参与。"
+    },
+    {
+      "id": 212,
+      "title": "Platform Collective Behavior as Democratic Infrastructure: Beyond Causal Effects in the DSA Era",
+      "journal": "Political Communication",
+      "published_date": "2026-06-30",
+      "summary": "提出平台集体行为概念，探讨人机协同产生的系统性风险，评估DSA数据访问对研究平台民主影响的充分性，属理论评述。"
+    },
+    {
+      "id": 614,
+      "title": "The digital panopticon: China’s Social Credit System and the postmodern surveillance state",
+      "journal": "Global Media and Communication",
+      "published_date": "2026-06-29",
+      "summary": "论文以福柯全景监狱理论分析中国社会信用体系，认为其融合儒家道德治理与算法监控，强化国家权力与意识形态，但缺乏经验数据支撑。"
+    },
+    {
+      "id": 73,
+      "title": "Weapon, wonder or both? Political framings of AI in global north and south media",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-06-26",
+      "summary": "分析2010-2024年全球南北12家报纸6829篇AI报道，结合主题建模与情感分析，揭示政治化阶段及南北情绪差异，强调地缘政治对AI叙事的影响。"
+    },
+    {
+      "id": 74,
+      "title": "From records to actions: mediating civic data and environmental activism in Taiwan",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-06-26",
+      "summary": "基于台湾环保NGO与公民科技社群合作的案例，探讨环境数据行动主义中NGO作为公民数据中介的角色，提出数据正义的实践理论。"
+    },
+    {
+      "id": 405,
+      "title": "AI as “Artificial Immigrants”? A Content Analysis of the U.S. News Media Framing of AI Threats",
+      "journal": "Journal of Broadcasting & Electronic Media",
+      "published_date": "2026-06-26",
+      "summary": "分析美国四家媒体1005篇报道，探讨AI被视为“人工移民”的威胁框架，发现现实威胁强调多于象征威胁，技术报道偏向现实框架。"
+    },
+    {
+      "id": 81,
+      "title": "Italians’ attitudes towards AI: how technology issues travel across social conversation",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-06-17",
+      "summary": "基于2023-2024年意大利全国调查，分析公众对AI的信息获取、工具使用及态度差异，发现知识鸿沟和情境依赖，呈现批判性矛盾心态，强调多元公众参与治理。"
+    }
+  ],
+  "paper_edges": []
+}

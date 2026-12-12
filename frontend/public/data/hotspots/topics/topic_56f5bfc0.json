@@ -3,13 +3,14 @@
   "label": "危机情境下的媒体叙事与虚假信息",
   "description": "分析战争与政治危机中媒体的情感叙事、阴谋论框架及虚假信息可信化策略。",
   "why_hot": "近30天日均发表速度与前期基本持平（-3%），研究热度稳定。",
-  "hot_score": 62,
+  "hot_score": 70,
   "growth": -0.032,
   "growth_rate": -0.032,
   "recent_rate": 0.2,
   "baseline_rate": 0.2067,
   "recent_count": 6,
   "baseline_count": 31,
+  "total_count": 37,
   "journal_count": 7,
   "lineage_status": "continued",
   "status": "hot",
@@ -127,13 +128,6 @@
       "summary": "研究以色列的菲律宾住家看护在2023年10月7日哈马斯袭击及随后的战争期间如何使用Facebook。基于Facebook数字民族志，发现其帖文表达哀悼、赞颂英雄与团结，既强化菲社群内部的认同，又建构与以色列社会的联结，提出'数字表演性公民身份'概念，说明社交媒体可见性与联结性可供性如何让边缘移民在战时重构归属。"
     },
     {
-      "id": 2070,
-      "title": "Breeding conspiracy thinking? Investigating the longitudinal relationship between media use and conspiracy mindset",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-09-21",
-      "summary": "基于瑞典四波面板数据，考察社交媒体、主流新闻媒体与右翼替代媒体使用同阴谋论思维之间的纵向关系，发现右翼替代媒体与阴谋论思维存在双向关系，主流媒体或可缓解阴谋论思维。"
-    },
-    {
       "id": 2052,
       "title": "The few, the loud: platform-mediated articulation of conspiratorial discourse by political elites on X and Facebook",
       "journal": "Information Communication & Society",
@@ -223,6 +217,13 @@
       "journal": "Media War & Conflict",
       "published_date": "2026-07-30",
       "summary": "论文提出武器化叙事的四阶段心理影响模型，涵盖身份、威胁、道德和阴谋叙事策略，并以俄罗斯2014年克里米亚叙事行动为例，探讨AI在叙事扩散中的放大作用及反叙事策略。"
+    },
+    {
+      "id": 244,
+      "title": "From marginality to mobilization: the emergence of a pro-Russian digital community in the Spanish-speaking sphere",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-24",
+      "summary": "探讨西班牙语圈亲俄数字社区如何从边缘走向动员，分析其形成机制与传播动态。"
     },
     {
       "id": 246,

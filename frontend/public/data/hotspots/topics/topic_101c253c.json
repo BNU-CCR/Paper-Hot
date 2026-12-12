@@ -3,16 +3,17 @@
   "label": "数字媒体使用差异与数字不平等",
   "description": "研究不同群体在数字媒体使用中的行为差异、数字鸿沟及媒介使用数据的测量方法。",
   "why_hot": "近30天日均发表速度较前期下降约44%，研究活跃度明显降温。",
-  "hot_score": 43,
-  "growth": -0.444,
-  "growth_rate": -0.444,
-  "recent_rate": 0.1333,
-  "baseline_rate": 0.24,
-  "recent_count": 4,
-  "baseline_count": 36,
-  "journal_count": 9,
+  "hot_score": 36,
+  "growth": -0.655,
+  "growth_rate": -0.655,
+  "recent_rate": 0.0667,
+  "baseline_rate": 0.1933,
+  "recent_count": 2,
+  "baseline_count": 29,
+  "total_count": 31,
+  "journal_count": 4,
   "lineage_status": "continued",
-  "status": "hot",
+  "status": "emerging",
   "keywords": [
     "digital divide",
     "media use",
@@ -36,27 +37,6 @@
       "summary": "基于泰国2022年残障调查近19万样本，用逻辑回归比较残障与非残障群体的互联网使用差异，并分析七类障碍内部的异质性，提出教育资源难以转化为实际使用的“数字转换鸿沟”。"
     },
     {
-      "id": 2298,
-      "title": "Habit Transfer: How Social Media Habits Guide Behavior in Novel Online Environments",
-      "journal": "Communication Research",
-      "published_date": "2026-11-30",
-      "summary": "通过两项研究（N=2,996）让用户浏览模拟平台SocialPulse，检验既有Facebook、Twitter、Reddit使用习惯是否迁移到新在线环境中的点赞、点踩和推荐行为。"
-    },
-    {
-      "id": 2284,
-      "title": "Self-reports vs. web-browsing: a multiverse analysis of media use comparison regarding timeframe, media use types, and web-browsing data pre-processing strategies",
-      "journal": "Communication Methods and Measures",
-      "published_date": "2026-11-26",
-      "summary": "研究基于德国成人样本（N=445，逾80万次网页访问）的问卷与网页浏览并行数据，用多宇宙分析检验不同自我报告测量、媒介使用类别及浏览数据处理策略如何影响两类数据的一致性，发现相关普遍较弱（平均r=.27），认为偏差源于测量本身。"
-    },
-    {
-      "id": 2239,
-      "title": "Too Much, Too Little, or Just Right? Identity Processes and Motivations Explain Everyday Evaluations of Time Spent on Social Media",
-      "journal": "Communication Research",
-      "published_date": "2026-11-08",
-      "summary": "研究探讨新兴成年人对社交媒体使用时间的评价如何与身份发展差异及身份相关使用动机相关，基于纵向田野研究数据发现平衡感知取决于使用是否契合身份需求。"
-    },
-    {
       "id": 2212,
       "title": "Participation in the smart city: disability and autonomous public transport in Singapore",
       "journal": "Information Communication & Society",
@@ -78,11 +58,11 @@
       "summary": "文章提出“合成人道主义”与“算法见证”概念，分析2022至2025年间13个生成式AI图像用于人道传播的案例，批判其延续殖民与提取逻辑并削弱受影响社群的表征参与。"
     },
     {
-      "id": 2179,
-      "title": "Black technofeminism as critique of biological essentialism in AI anthropomorphization",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-10-22",
-      "summary": "文章以Black technofeminism批判AI拟人化中的种族化与性别化去人性化，质性审计YouTube搜索结果及Gemini、ChatGPT生成图像，揭示AI视觉文化默认白人化并扭曲黑人女性形象。"
+      "id": 2156,
+      "title": "Evolution of Crisis Communication: Exploring Organizational Perceptions and Social Media Adoption in Vietnam’s Dynamic Digital Landscape",
+      "journal": "International Journal of Strategic Communication",
+      "published_date": "2026-10-13",
+      "summary": "论文比较2018与2023年越南公共关系从业者的访谈数据，探讨社交媒体在危机传播中角色的演变，结合创新扩散理论分析媒体特征与文化因素对社交媒体采纳的影响，聚焦非西方快速数字化转型情境。"
     },
     {
       "id": 2121,
@@ -92,11 +72,11 @@
       "summary": "文章扩展 Beer 的“数据凝视”概念，基于质性经验材料，考察青年在金融科技与修图应用中如何被算法分类、想象，又如何反向凝视，揭示数据产业凝视下的不平等与排斥再生产。"
     },
     {
-      "id": 2153,
-      "title": "Algorithms of Injustice: An Ethnographic Content Analysis of Black Youth’s Experiences with Racial Trauma Online",
-      "journal": "Social Media + Society",
-      "published_date": "2026-10-01",
-      "summary": "研究以批判种族技术理论为框架，用民族志内容分析考察社交媒体上种族创伤性内容（黑人死亡、数字骚扰、深伪、战争内容）对黑人青少年心理的影响，指出算法放大此类内容并造成替代性创伤，同时平台也是行动主义与互助空间。"
+      "id": 2107,
+      "title": "From Facebook to front page: the influence of the Gilets Jaunes’ social media on local press language and framing",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-10-04",
+      "summary": "考察法国黄马甲运动在 Facebook 上的话语如何影响地方报纸的语言使用与新闻框架，涉及社交媒体与主流媒体间的话语流动与议程互动。"
     },
     {
       "id": 2155,
@@ -106,32 +86,11 @@
       "summary": "基于女性主义关怀伦理，对20名成人进行民族志田野研究，分析三个案例，探讨关怀与数字（不）连接实践如何相互塑造，提出\"谨慎的不/连接\"框架，认为数字福祉取决于技术所维系的关怀关系而非个体媒介使用。"
     },
     {
-      "id": 2167,
-      "title": "Social Media Platform Repertoires in Everyday Life: Measuring Social Media Use With Passive Metering",
-      "journal": "Social Media + Society",
-      "published_date": "2026-10-01",
-      "summary": "研究对1457名意大利成年人进行6周手机与电脑被动计量，量化Facebook、Instagram、TikTok、YouTube、Twitter/X的使用时间及社会人口差异。发现Facebook与YouTube占近四分之三使用时长，超90%为App端使用，年龄是最强预测因素。"
-    },
-    {
-      "id": 2202,
-      "title": "Exploring the Predictors and Outcomes of Perceived Algorithm Responsiveness in Social Media Feeds: Combining Longitudinal and Computational Methods",
-      "journal": "Social Media + Society",
-      "published_date": "2026-10-01",
-      "summary": "论文结合7天日记调查与Twitter计算痕迹，分析算法策展信息线索如何影响感知算法响应性及其社交连接结果。"
-    },
-    {
       "id": 2250,
       "title": "Women Sustaining TikTok as Supplementary Information Infrastructure for Flexible Work Arrangements: Gendered Conditions, Community and Surveillance",
       "journal": "Social Media + Society",
       "published_date": "2026-10-01",
       "summary": "研究将TikTok概念化为补充性信息基础设施，通过访谈14位发布灵活工作内容的女性创作者，分析其关系性信息实践、可信度维护、平台风险与职场监视，揭示性别化条件下的创作者劳动与信息正义的不均衡。"
-    },
-    {
-      "id": 2099,
-      "title": "Writing the Situated Self: Intersectional and Geographic Patterning in College Admissions Essays",
-      "journal": "Journal of Language and Social Psychology",
-      "published_date": "2026-09-28",
-      "summary": "研究利用23万余篇大学申请文书及作者社会人口学与邮政编码元数据，通过机器阅读发现交叉性人口特征和地理社会经济指标显著塑造写作风格与内容，错误分类率亦随地区人口构成与社会资本变化，说明写作是社会与地理嵌入的过程。"
     },
     {
       "id": 2085,
@@ -162,25 +121,18 @@
       "summary": "通过政策文档分析和批判性自传民族志，探讨泰国盲人在数字转型中遭遇的排斥，提出数字致残循环及认知不正义等机制。"
     },
     {
+      "id": 1949,
+      "title": "Influence operations 2.0: the evolution of social media manipulation in Southeast Asia",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-21",
+      "summary": "通过访谈分析泰国、印尼、菲律宾国内在线影响行动的演变，识别客户、外包、账号策略、内容与传播方式的五个转变。"
+    },
+    {
       "id": 1950,
       "title": "Calibration labour: making careers machine-legible under algorithmic hiring",
       "journal": "Information Communication & Society",
       "published_date": "2026-08-21",
       "summary": "通过两年民族志田野调查，探讨算法招聘如何改变求职沟通条件，提出算法可读性概念，分析求职者被迫进行校准劳动以适配机器系统，重塑社会认可与公民参与。"
-    },
-    {
-      "id": 1957,
-      "title": "Internalized Cultural Heuristics of Warmth and Competence in Identity Labels: The Indirect Indexicality of Stereotype and Emotional Reaction Activation as a Function of Social Media Exposure",
-      "journal": "Journal of Language and Social Psychology",
-      "published_date": "2026-08-18",
-      "summary": "实验研究社交媒体暴露于身份标签如何激活温暖和能力刻板印象及情绪反应，基于刻板印象内容模型。"
-    },
-    {
-      "id": 1959,
-      "title": "How Recipients Compose Their News Sources Online: Utilizing Tracking Data to Investigate Digital News Media Repertoires",
-      "journal": "The International Journal of Press/Politics",
-      "published_date": "2026-08-18",
-      "summary": "基于805名德国受访者11周的行为追踪数据，通过潜在类别分析识别出八种数字新闻媒体使用模式，并比较其话题、多样性等差异。"
     },
     {
       "id": 1928,
@@ -190,11 +142,18 @@
       "summary": "提出数字足迹资本概念，分析AI与算法如何影响创意工作者的身份、声誉和劳动，并讨论其不平等与脆弱性。"
     },
     {
-      "id": 1945,
-      "title": "From Ally – Enemy Conflict to Emotional Communion: Exploring an Attitudinal Ambivalence Toward Emotional Artificial Intelligence",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-08-11",
-      "summary": "基于911名中国用户调查，探究感知情感能力通过自我披露影响对对话AI的态度矛盾，并提出情感共融效应。"
+      "id": 15,
+      "title": "Inclusive Crisis Communication: Addressing Diverse Audiences in the Digital Age",
+      "journal": "International Journal of Strategic Communication",
+      "published_date": "2026-07-27",
+      "summary": "系统综述2020-2024年66篇文献，探讨数字化包容性危机传播的发展阶段、策略、平台效应与挑战，提出整合利益相关者理论与风险框架的四阶段模型。"
+    },
+    {
+      "id": 57,
+      "title": "Everyday feminist tagging as techno-rhetorical strategy: interference and curation through Instagram hashtags in #Kvinnostrejk",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-07-22",
+      "summary": "研究瑞典女性主义倡议#Kvinnostreik的日常标签实践，提出技术修辞策略概念，分析标签如何影响可见性并串联叙事，属数字文化研究。"
     },
     {
       "id": 58,
@@ -218,18 +177,11 @@
       "summary": "探讨智能城市中AI系统对残障人士的无障碍、能动性与意识的影响，关注混合空间中的技术使用与社会公平问题。"
     },
     {
-      "id": 7,
-      "title": "Beyond apps: a method to model full distributions of screen content over time to study media effects",
-      "journal": "Communication Methods and Measures",
-      "published_date": "2026-07-10",
-      "summary": "提出用深度学习方法对智能手机屏幕内容进行分布建模，基于53名青少年六个月的屏幕数据，分析内容模式与心理健康的关系，超越传统屏幕时间测量。"
-    },
-    {
-      "id": 282,
-      "title": "Navigating, Selecting, and Engaging: A Multi-Method Study of Social Media Information Use Practices Among Older Adults",
+      "id": 284,
+      "title": "When Herstory Goes Viral: Popular Resistance in the State-Platform Nexus in China",
       "journal": "Social Media + Society",
       "published_date": "2026-07-01",
-      "summary": "通过观察和访谈研究60岁以上德国老年人如何使用Facebook和Instagram进行信息导航、选择与参与，发现其信息实践多样且存在被动倾向，受媒体社会化影响。"
+      "summary": "论文基于对抖音的数字化田野调查，提出“流行抵抗”概念，分析女性主义内容在平台与国家的双重结构下如何获得可见性并受制于算法与政治商业逻辑。"
     },
     {
       "id": 285,
@@ -246,11 +198,11 @@
       "summary": "通过65个访谈，探讨中国年轻男同性恋者在算法环境下如何协商（不）智能性，提出“liminal intelligibility”概念，强调人机交互与人人交互的交叉。"
     },
     {
-      "id": 1908,
-      "title": "“Hearing My People, but Not Seeing My People”: Boundaries of Blackness on TikTok",
+      "id": 1904,
+      "title": "Revisiting the Communication Mediation Model in the Age of Social Media: Longitudinal Evidence From Climate Misinformation Responses in China",
       "journal": "Social Media + Society",
       "published_date": "2026-07-01",
-      "summary": "研究黑人用户在TikTok上如何通过九种视频子类型维护群体边界，运用批判技术文化话语分析探讨新技术对种族化体验和身份形成的影响。"
+      "summary": "基于中国三波面板调查，检验社交媒体时代传播中介模型，发现媒体关注通过人际讨论影响气候错误信息纠正行为，且具有同时性。"
     },
     {
       "id": 1942,
@@ -260,18 +212,18 @@
       "summary": "通过20次访谈，研究日常专业人士如何利用影响者工具箱建立职业合法性，提出“影响者想象”框架，揭示其协商的三重路径。"
     },
     {
-      "id": 1998,
-      "title": "“Turns Out My Paternal Grandmother has 16% Native Blood”: Racialized DNA, Race Destabilization, and Digital Race-(re)making on Social Media",
+      "id": 2087,
+      "title": "Wise Empathy Improves Well-Being on Instagram",
       "journal": "Social Media + Society",
       "published_date": "2026-07-01",
-      "summary": "研究Reddit r/23andMe用户如何结合基因检测结果进行数字种族重构，提出四阶段过程，分析话语策略与身份协商。"
+      "summary": "通过生态瞬时干预训练260名被试在Instagram上运用明智共情，结合5,902次经验取样追踪其共情与幸福感，发现干预提升在线明智共情并改善幸福感，共情变化起中介作用。"
     },
     {
-      "id": 253,
-      "title": "No time or tech for online news: How social and digital inequalities contribute to gender gaps in online news consumption",
-      "journal": "Journal of Information Technology & Politics",
+      "id": 72,
+      "title": "The digital health capital framework: cross-cutting digital health inequality and smart-aging in post-COVID Hong Kong",
+      "journal": "Information Communication & Society",
       "published_date": "2026-06-29",
-      "summary": "研究结合英国和巴西的调查数据与浏览器/App被动跟踪数据，分析数字素养、技术问题、经济不安全感和照料时间等社会不平等指标如何中介性别与新闻消费的关系，发现女性新闻消费更少且选择性回避更多。"
+      "summary": "提出数字健康资本框架，基于混合模式调查数据，分析后疫情香港的数字健康不平等，发现社会经济地位影响多维健康资本，且中年夹心层易被忽视。"
     },
     {
       "id": 76,
@@ -286,20 +238,6 @@
       "journal": "Information Communication & Society",
       "published_date": "2026-06-18",
       "summary": "研究青年如何通过算法互动进行自我关照的策展实践，基于四国125份访谈与自传数据，发现算法反应不当导致协商困难，提出设计“笨拙算法”以优化幸福感。"
-    },
-    {
-      "id": 410,
-      "title": "Algorithmized Teenagers in the Age of Artificial Intelligence: Information Cocoons, Algorithmic Literacy, and Media Literacy",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-06-16",
-      "summary": "基于美国437名青少年全国调查，考察算法新闻消费与算法素养对新闻认知、动机、情感等多元取向的影响，发现关联有限且非决定性。"
-    },
-    {
-      "id": 32,
-      "title": "When the Algorithm Understands You (or Doesn’t): LGBTQ+ Youth’s Identity-Related Interactions with Algorithmic Media",
-      "journal": "Communication Research",
-      "published_date": "2026-06-13",
-      "summary": "研究LGBTQ+青年与算法媒体的互动，通过日记和调查考察算法响应性、不敏感性和算法训练对身份认同的影响，发现算法推荐可增强身份自豪感。"
     }
   ],
   "paper_edges": []

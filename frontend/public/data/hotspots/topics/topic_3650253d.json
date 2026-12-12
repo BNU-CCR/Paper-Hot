@@ -3,14 +3,15 @@
   "label": "粉丝参与与数字文化档案实践",
   "description": "研究视频平台上粉丝社群的参与式文化与参与式数字档案的建构及演化。",
   "why_hot": "近30天日均发表速度约为前期的1.5倍，关注度上升。",
-  "hot_score": 65,
-  "growth": 0.5,
-  "growth_rate": 0.5,
-  "recent_rate": 0.1,
-  "baseline_rate": 0.0667,
-  "recent_count": 3,
-  "baseline_count": 10,
-  "journal_count": 5,
+  "hot_score": 76,
+  "growth": 0.667,
+  "growth_rate": 0.667,
+  "recent_rate": 0.1333,
+  "baseline_rate": 0.08,
+  "recent_count": 4,
+  "baseline_count": 12,
+  "total_count": 16,
+  "journal_count": 6,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
@@ -21,6 +22,13 @@
     "engagement"
   ],
   "papers": [
+    {
+      "id": 2349,
+      "title": "Las redes sociales del deporte español: Interacción y compromiso digital con las federaciones deportivas",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-12-10",
+      "summary": "研究西班牙66个国家体育联合会在Facebook、X、Instagram、YouTube和TikTok的234个账号三个月内发布的35,706条信息，自动抓取并进行内容与统计分析，考察组织资源结构与线上互动、参与度指标的关系，发现大型联合会相对参与度反而较低。"
+    },
     {
       "id": 2265,
       "title": "YouTube como archivo cultural digital participativo: evolución del canal Onda Cádiz Carnaval (2014–2024)",
@@ -92,11 +100,25 @@
       "summary": "论文基于中国综合社会调查2010—2023年全国代表性数据，检验中国#MeToo运动对公众女性主义态度的影响，发现亲女性主义态度总体上升但沿性别身份与数字鸿沟呈现不均衡分化，提出社会技术权变框架解释运动的文化后果。"
     },
     {
+      "id": 2066,
+      "title": "Identidad de género y deporte: debate en X sobre la participación de Imane Khelif en los Juegos Olímpicos de París 2024",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-09-21",
+      "summary": "研究采集2024巴黎奥运会期间X平台35676条帖子，用Tweet Binder与NLP情感分析考察伊曼·哈利夫参赛引发的性别认同与公平性争论，发现正负帖量接近但负面内容曝光量翻倍，公众人物放大争议，虚假信息助推简化叙事。"
+    },
+    {
       "id": 1963,
       "title": "Reclaiming Place Through Symbolic Geographies: Visual Resistance on Palestinian Instagram",
       "journal": "Political Communication",
       "published_date": "2026-08-16",
       "summary": "分析2023-2024年巴勒斯坦Instagram用户的9126条帖子，识别三种视觉主题，并与国际新闻标题比较，展示用户生成内容如何抵抗主流叙事和算法压制。"
+    },
+    {
+      "id": 1936,
+      "title": "Policing the Political Boundary: How the r/BarstoolSports Audience Confronts Politicization",
+      "journal": "Political Communication",
+      "published_date": "2026-08-12",
+      "summary": "通过批判性话语分析2019-2025年Barstool Sports子版块16个帖子，提出\"反政治空间\"概念，探讨粉丝如何区分流行文化与制度政治，对抗政治化。"
     },
     {
       "id": 68,
@@ -106,11 +128,11 @@
       "summary": "该研究通过词嵌入分析中国三起性别暴力事件评论，考察道德实体扩展与道德框架采用的关系，发现性别特定术语更贴近道德基础，而中性术语侧重程序性评价，揭示道德边界建构机制。"
     },
     {
-      "id": 2087,
-      "title": "Wise Empathy Improves Well-Being on Instagram",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "通过生态瞬时干预训练260名被试在Instagram上运用明智共情，结合5,902次经验取样追踪其共情与幸福感，发现干预提升在线明智共情并改善幸福感，共情变化起中介作用。"
+      "id": 250,
+      "title": "Integrating corrective action theory into the social identity model of collective action to explain U.S. Latinos/as’ social media political expression",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-05",
+      "summary": "研究整合SIMCA与纠正行动理论，基于995名美国拉丁裔调查数据，考察集体效能、群体认同和社交媒体新闻接触对集体表达的影响。"
     }
   ],
   "paper_edges": []

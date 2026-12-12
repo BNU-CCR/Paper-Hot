@@ -1,5 +1,40 @@
 [
   {
+    "id": 2349,
+    "title": "Las redes sociales del deporte español: Interacción y compromiso digital con las federaciones deportivas",
+    "title_zh": null,
+    "authors": [
+      "Carlos Ballesteros"
+    ],
+    "institutions": [
+      "Universidad de Valladolid"
+    ],
+    "journal": "Revista ICONO14",
+    "published_date": "2026-12-10",
+    "relevance": "High",
+    "score": null,
+    "abstract": "Purpose: It has been shown that the most professionalized sports organizations use social media as a corporate communication tool to enhance audience engagement. However, the online activity of sports federations has received only limited scholarly attention. This study examines the use of social media by all Spanish national sports federations and explores whether their resources and organizational structure are significantly associated with their digital performance. The aim is to determine whether these offline factors are statistically related to indicators of online presence and activity. Methodology: A content analysis was conducted on the 35,706 messages published by the 66 national sports federations across their 234 Facebook, X, Instagram, YouTube and TikTok accounts over a three month period. Messages were captured automatically and examined using a codebook based on an extensive literature review, incorporating interaction and engagement variables. Descriptive and inferential statistical analyses were performed. Results: On average, Spanish sports federations display intense activity on their social media platforms, attracting more than ten million followers who generate over 130,000 daily interactions. Substantial differences were found across federations for all variables analysed. Novelty. Conclusions: Major sports federations, despite having more resources and larger audiences, show lower relative levels of digital engagement, whereas smaller federations maintain more engaged online communities.",
+    "abstract_zh": null,
+    "summary": "研究西班牙66个国家体育联合会在Facebook、X、Instagram、YouTube和TikTok的234个账号三个月内发布的35,706条信息，自动抓取并进行内容与统计分析，考察组织资源结构与线上互动、参与度指标的关系，发现大型联合会相对参与度反而较低。",
+    "reason": "自动化采集多平台3.5万条社媒信息，量化分析体育联合会数字互动，属计算传播研究",
+    "tags": [
+      "社交媒体",
+      "数字参与",
+      "内容分析",
+      "自动化数据采集",
+      "体育传播"
+    ],
+    "method": "计算传播学",
+    "doi": "10.7195/ri14.v24i1.2455",
+    "source_url": "https://doi.org/10.7195/ri14.v24i1.2455",
+    "detail_slug": "las-redes-sociales-del-deporte-espa-ol-interacci-n-y-compromiso-digital-con-las-federaciones-deportivas",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Revista Icono 14-Revista Cientifica de Comunicacion y Tecnologias",
+    "volume": "24",
+    "issue": "1"
+  },
+  {
     "id": 2340,
     "title": "(Re)Assessing Bias in Group Access to the News Media: From Appearances to Voice",
     "title_zh": "重新评估群体获取新闻媒体的机会中的偏见：从表面现象到实际声音",

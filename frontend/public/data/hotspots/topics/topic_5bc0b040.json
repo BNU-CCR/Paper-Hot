@@ -3,16 +3,17 @@
   "label": "短视频内容特征与传播效果",
   "description": "研究短视频的叙事结构、具身体验与平台网络结构对观看意愿和传播效果的影响。",
   "why_hot": "近30天日均发表速度略高于前期（+7%），热度小幅上升。",
-  "hot_score": 57,
-  "growth": 0.071,
-  "growth_rate": 0.071,
-  "recent_rate": 0.1,
+  "hot_score": 45,
+  "growth": -0.286,
+  "growth_rate": -0.286,
+  "recent_rate": 0.0667,
   "baseline_rate": 0.0933,
-  "recent_count": 3,
+  "recent_count": 2,
   "baseline_count": 14,
-  "journal_count": 7,
+  "total_count": 16,
+  "journal_count": 6,
   "lineage_status": "continued",
-  "status": "hot",
+  "status": "emerging",
   "keywords": [
     "short video",
     "narrative structure",
@@ -71,6 +72,13 @@
       "summary": "论文以2006—2023年中国A股上市公司为样本，考察网络水军干预对企业高管机会主义减持的影响，发现水军通过加剧信息不对称和扰动投资者情绪为高管套现创造条件，并在竞争激烈、媒体关注高、分析师覆盖低的公司中更明显。"
     },
     {
+      "id": 2071,
+      "title": "Virtual Bites, Real Diets: How Exposure to Eating Livestreaming Shapes Restrained Eating via Symbolic Self-Completion Theory",
+      "journal": "Journal of Broadcasting & Electronic Media",
+      "published_date": "2026-09-21",
+      "summary": "论文探讨观看吃播直播如何通过符号自我完成理论影响观众的节食行为，聚焦直播媒介暴露对饮食心理与行为的塑造机制。"
+    },
+    {
       "id": 2043,
       "title": "Investor proximity, social media sentiment, and stock price informativeness in the UK market",
       "journal": "Journal of Media Economics",
@@ -90,20 +98,6 @@
       "journal": "Journal of Media Economics",
       "published_date": "2026-08-07",
       "summary": "利用3782只基金和24万篇新闻数据，分析传统新闻与社会媒体关注对基金净流入的影响，发现多源注意力协同效应。"
-    },
-    {
-      "id": 1903,
-      "title": "The Knowledge Gap in a High-Choice Media Environment: Experimental Evidence from Online Search",
-      "journal": "Political Communication",
-      "published_date": "2026-08-06",
-      "summary": "通过在线搜索实验探究高选择媒体环境中的知识差距，属于政治传播与数字媒介交叉研究。"
-    },
-    {
-      "id": 1900,
-      "title": "Did you make this for me? A two-country study on individuals’ perceptions of tailoring in online political ads",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-08-05",
-      "summary": "跨国研究个体对在线政治广告定制化程度的感知及其影响，属于政治传播领域。"
     },
     {
       "id": 2,
@@ -127,18 +121,18 @@
       "summary": "通过校准的结构性合并模拟评估Netflix-HBO Max等合并案的单边效应，发现市场主导者收购会显著提价并加剧集中，而次级竞争者合并影响较小。"
     },
     {
-      "id": 61,
-      "title": "Media effects, selection effects, or no effects? A longitudinal analysis of the relationship between media use and misperceptions",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-07-17",
-      "summary": "论文通过纵向数据分析媒体使用与错误认知的关系，探讨媒体效应与选择效应，但未说明计算方法。"
-    },
-    {
       "id": 340,
       "title": "Going global or fleeing abroad? Scandal coverage and corporate internationalization in China",
       "journal": "Journal of Media Economics",
       "published_date": "2026-07-13",
       "summary": "利用中国A股上市公司数据，发现丑闻报道强度促进企业国际化，机制包括监管压力、融资中断和声誉损害，且影响受媒体报道范围与负面情绪调节。"
+    },
+    {
+      "id": 7,
+      "title": "Beyond apps: a method to model full distributions of screen content over time to study media effects",
+      "journal": "Communication Methods and Measures",
+      "published_date": "2026-07-10",
+      "summary": "提出用深度学习方法对智能手机屏幕内容进行分布建模，基于53名青少年六个月的屏幕数据，分析内容模式与心理健康的关系，超越传统屏幕时间测量。"
     }
   ],
   "paper_edges": []
