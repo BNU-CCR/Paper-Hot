@@ -1,4 +1,5 @@
 import unittest
+from io import StringIO
 from types import SimpleNamespace
 from unittest.mock import patch
 from pathlib import Path
@@ -86,7 +87,9 @@ class TranslationTests(unittest.TestCase):
             config = SimpleNamespace(database_path=db, translation_config={}, siliconflow_api_key="test")
             session = FakeSession([FakeResponse(200, "译文"), FakeResponse(403), FakeResponse(401)])
             with patch("journal_tracker.translation.requests.Session", return_value=session):
-                report = _translation_batch(config, 10, weekly=True)
+                with patch("sys.stdout", new_callable=StringIO) as log:
+                    report = _translation_batch(config, 10, weekly=True)
+                self.assertIn("::warning::SiliconFlow HTTP 403", log.getvalue())
                 self.assertEqual(report, {"translated": 1, "failed": 0, "selected": 3,
                                           "deferred": 2, "http_status": 403})
                 self.assertEqual(len(storage.get_papers_needing_translation()), 2)
