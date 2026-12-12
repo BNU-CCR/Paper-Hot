@@ -644,6 +644,11 @@ def translate_paper_library(config: Optional[Config] = None, limit: int = 100) -
     if not config.siliconflow_api_key:
         print("Missing SILICONFLOW_API_KEY")
         return 2
+    _translation_batch(config, limit)
+    return 0
+
+
+def _translation_batch(config: Config, limit: int, *, weekly: bool = False) -> dict:
     settings = config.translation_config
     translator = SiliconFlowTranslator(
         api_key=config.siliconflow_api_key,
@@ -652,12 +657,19 @@ def translate_paper_library(config: Optional[Config] = None, limit: int = 100) -
         token_budget_per_minute=int(settings.get("token_budget_per_minute", 60000)),
         max_retries=int(settings.get("max_retries", 6)),
     )
-    report = translate_pending_papers(PaperStorage(config.database_path), translator, limit)
+    report = translate_pending_papers(
+        PaperStorage(config.database_path), translator, limit, defer_on_auth_error=weekly,
+    )
+    if report.get("deferred"):
+        print(f"::warning::SiliconFlow HTTP {report['http_status']}. "
+              f"Translation deferred for {report['deferred']} papers. Check the service and repository secret.")
+    elif report["failed"]:
+        print(f"::warning::{report['failed']} translations failed and remain queued.")
     print(
         "Translation batch: "
         f"selected={report['selected']} translated={report['translated']} failed={report['failed']}"
     )
-    return 0
+    return report
 
 
 def enrich_author_library(
@@ -843,9 +855,9 @@ def run_weekly_journal_workflow(
     }
 
     if config.siliconflow_api_key:
-        translate_paper_library(config, limit=100)
+        translation = _translation_batch(config, limit=100, weekly=True)
+        report["steps"]["translate_papers"] = {"limit": 100, **translation}
         export_public_data(config)
-        report["steps"]["translate_papers"] = {"limit": 100}
     else:
         report["steps"]["translate_papers"] = {"skipped": "missing SILICONFLOW_API_KEY"}
 

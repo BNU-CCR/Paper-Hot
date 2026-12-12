@@ -195,7 +195,14 @@ class PaperFilter:
                     system=system_prompt,
                     messages=[{"role": "user", "content": user_prompt}],
                 )
-                return self._extract_response_text(response)
+                if getattr(response, "stop_reason", None) == "max_tokens":
+                    max_tokens = min(2000, max_tokens * 2)
+                    raise ValueError("AI 响应达到输出上限，内容可能不完整")
+                try:
+                    return self._extract_response_text(response)
+                except ValueError:
+                    max_tokens = min(2000, max_tokens * 2)
+                    raise
             except Exception as exc:
                 last_error = exc
                 if attempt < 2:

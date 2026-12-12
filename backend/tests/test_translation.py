@@ -1,10 +1,14 @@
 import unittest
+from io import StringIO
+from types import SimpleNamespace
+from unittest.mock import patch
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from journal_tracker.storage import Paper, PaperStorage
 from journal_tracker.text import clean_translated_abstract, clean_translated_title
-from journal_tracker.translation import SiliconFlowTranslator, translate_pending_papers
+from journal_tracker.translation import SiliconFlowTranslator, TranslationAuthError, translate_pending_papers
+from journal_tracker.main import _translation_batch
 
 
 class FakeResponse:
@@ -61,6 +65,36 @@ class TranslationTests(unittest.TestCase):
         for raw, expected in cases.items():
             with self.subTest(raw=raw):
                 self.assertEqual(clean_translated_abstract(raw), expected)
+
+    def test_new_abstract_keeps_the_translated_title(self):
+        old_hash = PaperStorage.translation_source_hash("Title", "")
+        paper = Paper(title="Title", title_zh="原译标题", abstract="New", translation_source_hash=old_hash)
+        session = FakeSession([FakeResponse(200, "新摘要")])
+        self.assertEqual(SiliconFlowTranslator("test", session=session).translate_paper(paper),
+                         ("原译标题", "新摘要"))
+        self.assertEqual(len(session.calls), 1)
+        paper.title = "Edited title"
+        session = FakeSession([FakeResponse(200, "新标题"), FakeResponse(200, "新摘要")])
+        self.assertEqual(SiliconFlowTranslator("test", session=session).translate_paper(paper),
+                         ("新标题", "新摘要"))
+
+    def test_weekly_defers_auth_errors_and_manual_translation_still_fails(self):
+        with TemporaryDirectory() as temp:
+            db = Path(temp) / "db"
+            storage = PaperStorage(db)
+            for i in range(3):
+                storage.add_paper(Paper(title=str(i), link=str(i), source_type="openalex"))
+            config = SimpleNamespace(database_path=db, translation_config={}, siliconflow_api_key="test")
+            session = FakeSession([FakeResponse(200, "译文"), FakeResponse(403), FakeResponse(401)])
+            with patch("journal_tracker.translation.requests.Session", return_value=session):
+                with patch("sys.stdout", new_callable=StringIO) as log:
+                    report = _translation_batch(config, 10, weekly=True)
+                self.assertIn("::warning::SiliconFlow HTTP 403", log.getvalue())
+                self.assertEqual(report, {"translated": 1, "failed": 0, "selected": 3,
+                                          "deferred": 2, "http_status": 403})
+                self.assertEqual(len(storage.get_papers_needing_translation()), 2)
+                with self.assertRaisesRegex(TranslationAuthError, "401"):
+                    _translation_batch(config, 10)
 
     def test_429_honors_retry_after_then_succeeds(self):
         sleeps = []
