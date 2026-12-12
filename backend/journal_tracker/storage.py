@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 from typing import List, Optional, Dict, Any, Tuple
 from dataclasses import dataclass, asdict
-from datetime import datetime
+from datetime import datetime, timedelta
 from contextlib import contextmanager
 
 from .text import clean_paper_title, clean_translated_abstract, clean_translated_title
@@ -40,6 +40,8 @@ class Paper:
     volume: str = ""
     issue: str = ""
     bibliography_checked_at: str = ""
+    work_institutions_json: str = ""
+    metadata_checked_at: str = ""
     discovered_at: str = ""
     created_at: str = ""
     updated_at: str = ""
@@ -211,6 +213,8 @@ class PaperStorage:
             "volume": "TEXT",
             "issue": "TEXT",
             "bibliography_checked_at": "TEXT",
+            "work_institutions_json": "TEXT",
+            "metadata_checked_at": "TEXT",
             "method": "TEXT",
             "title_zh": "TEXT",
             "abstract_zh": "TEXT",
@@ -615,7 +619,7 @@ class PaperStorage:
             conn.commit()
             return cursor.rowcount > 0
 
-    def get_public_papers(self, limit: int = 1000) -> List[Paper]:
+    def get_public_papers(self, limit: int = -1) -> List[Paper]:
         """获取已发布的公开论文"""
         with self._get_connection() as conn:
             cursor = conn.cursor()
@@ -628,7 +632,7 @@ class PaperStorage:
             rows = cursor.fetchall()
             return [Paper(**self._normalize_row(dict(row))) for row in rows]
 
-    def get_all_journal_update_papers(self, limit: int = 10000) -> List[Paper]:
+    def get_all_journal_update_papers(self, limit: int = -1) -> List[Paper]:
         """Get all red-list journal update papers, excluding quarantined legacy rows."""
         with self._get_connection() as conn:
             cursor = conn.cursor()
@@ -642,6 +646,69 @@ class PaperStorage:
             rows = cursor.fetchall()
             return [Paper(**self._normalize_row(dict(row))) for row in rows]
 
+    def find_journal_paper(self, doi: str, link: str) -> Optional[Paper]:
+        """Prefer DOI for deduplication, and detect conflicting links separately."""
+        with self._get_connection() as conn:
+            row = conn.execute("""
+                SELECT * FROM papers
+                WHERE (doi = ? COLLATE NOCASE AND ? != '') OR (link = ? AND ? != '')
+                ORDER BY (doi = ? COLLATE NOCASE) DESC LIMIT 1
+            """, (doi, doi, link, link, doi)).fetchone()
+        return Paper(**self._normalize_row(dict(row))) if row else None
+
+    def metadata_candidates(self, limit: int, retry_days: int = 30) -> List[Paper]:
+        """Rotate through incomplete works, including those checked by older versions."""
+        cutoff = (datetime.now() - timedelta(days=retry_days)).isoformat()
+        with self._get_connection() as conn:
+            rows = conn.execute("""
+                SELECT p.* FROM papers p
+                WHERE p.source_type = 'openalex' AND p.screening_status != 'quarantined'
+                  AND COALESCE(p.doi, '') != ''
+                  AND COALESCE(p.metadata_checked_at, '') < ?
+                  AND (COALESCE(p.volume, '') = '' OR COALESCE(p.issue, '') = ''
+                       OR COALESCE(p.abstract, '') = ''
+                       OR (COALESCE(p.work_institutions_json, '') IN ('', '[]')
+                           AND NOT EXISTS (SELECT 1 FROM paper_author_enrichment a
+                             WHERE a.paper_id = p.id AND a.affiliations_json NOT IN ('', '[]'))))
+                ORDER BY COALESCE(p.metadata_checked_at, ''), p.id DESC LIMIT ?
+            """, (cutoff, limit)).fetchall()
+        return [Paper(**self._normalize_row(dict(row))) for row in rows]
+
+    def fill_work_metadata(
+        self, paper: Paper, *, volume: str = "", issue: str = "", abstract: str = "",
+        openalex_id: str = "", institutions: Optional[List[str]] = None,
+        checked: bool = False, bibliography_checked: bool = False,
+    ) -> List[str]:
+        """Only fill gaps. A conflicting partial volume/issue must not form a new pair."""
+        updates = {}
+        if not ((paper.volume and volume and paper.volume != volume)
+                or (paper.issue and issue and paper.issue != issue)):
+            if volume and not paper.volume:
+                updates["volume"] = volume
+            if issue and not paper.issue:
+                updates["issue"] = issue
+        if abstract and not paper.abstract:
+            updates["abstract"] = abstract
+        if openalex_id and not paper.openalex_id:
+            updates["openalex_id"] = openalex_id
+        if institutions and not self.get_paper_institutions([paper.id]).get(paper.id):
+            updates["work_institutions_json"] = json.dumps(institutions, ensure_ascii=False)
+        changed = list(updates)
+        now = datetime.now().isoformat()
+        if changed:
+            updates["updated_at"] = now
+        if checked:
+            updates["metadata_checked_at"] = now
+        if checked or bibliography_checked:
+            updates["bibliography_checked_at"] = now
+        if updates:
+            assignments = ", ".join(f"{field} = ?" for field in updates)
+            with self._get_connection() as conn:
+                conn.execute(f"UPDATE papers SET {assignments} WHERE id = ?",
+                             (*updates.values(), paper.id))
+                conn.commit()
+        return changed
+
     def get_papers_missing_issue(self, limit: int = 10000) -> List[Paper]:
         """Return OpenAlex-backed papers that still need volume/issue enrichment."""
         with self._get_connection() as conn:
@@ -651,7 +718,7 @@ class PaperStorage:
                 WHERE source_type = 'openalex'
                   AND screening_status != 'quarantined'
                   AND (issue IS NULL OR issue = '' OR volume IS NULL OR volume = '')
-                  AND (bibliography_checked_at IS NULL OR bibliography_checked_at = '')
+                  AND COALESCE(datetime(bibliography_checked_at), '') < datetime('now', '-30 days')
                   AND (openalex_id IS NOT NULL AND openalex_id != '' OR doi IS NOT NULL AND doi != '')
                 ORDER BY published_date DESC, id DESC
                 LIMIT ?
@@ -692,8 +759,13 @@ class PaperStorage:
         with self._get_connection() as conn:
             cursor = conn.cursor()
             condition = "" if force else """
-                  AND NOT EXISTS (SELECT 1 FROM paper_author_enrichment pae WHERE pae.paper_id = p.id)
-                  AND NOT EXISTS (SELECT 1 FROM paper_author_enrichment_status paes WHERE paes.paper_id = p.id)
+                  AND COALESCE(p.work_institutions_json, '') IN ('', '[]')
+                  AND NOT EXISTS (
+                      SELECT 1 FROM paper_author_enrichment pae WHERE pae.paper_id = p.id
+                      AND pae.affiliations_json NOT IN ('', '[]'))
+                  AND NOT EXISTS (
+                      SELECT 1 FROM paper_author_enrichment_status paes WHERE paes.paper_id = p.id
+                      AND datetime(paes.updated_at) >= datetime('now', '-30 days'))
             """
             cursor.execute(f"""
                 SELECT p.* FROM papers p
@@ -769,6 +841,11 @@ class PaperStorage:
                 f"SELECT paper_id, affiliations_json FROM paper_author_enrichment WHERE paper_id IN ({placeholders}) ORDER BY paper_id, author_order",
                 tuple(paper_ids),
             ).fetchall()
+            work_rows = conn.execute(
+                f"SELECT id, work_institutions_json FROM papers WHERE id IN ({placeholders}) "
+                "AND work_institutions_json IS NOT NULL AND work_institutions_json != ''",
+                tuple(paper_ids),
+            ).fetchall()
         grouped: Dict[int, List[str]] = {}
         seen: Dict[int, set] = {}
         for row in rows:
@@ -785,6 +862,11 @@ class PaperStorage:
                 if name and key not in seen[paper_id]:
                     seen[paper_id].add(key)
                     grouped[paper_id].append(name)
+        for row in work_rows:
+            # Work-level evidence must not be assigned to a particular author.
+            names = json.loads(row["work_institutions_json"])
+            if names:
+                grouped[int(row["id"])] = names
         return grouped
 
     def update_paper_bibliography(self, paper_id: int, volume: str, issue: str, openalex_id: str = "") -> bool:
@@ -1083,19 +1165,16 @@ class PaperStorage:
                     title_zh, abstract_zh,
                 ))
 
-                if paper_id and institutions_list:
-                    cursor.execute("""
-                        INSERT OR REPLACE INTO paper_author_enrichment (
-                            paper_id, author_order, display_name, normalized_name, orcid,
-                            semantic_scholar_author_id, aliases_json, affiliations_json,
-                            match_method, match_confidence, updated_at
-                        ) VALUES (?, 1, ?, '', '', '', '[]', ?, 'seed', 1.0, ?)
-                    """, (
-                        paper_id,
-                        authors_list[0] if authors_list else "",
-                        json.dumps(institutions_list, ensure_ascii=False),
-                        now,
-                    ))
+                # A public snapshot only has a paper-level list, not author mappings.
+                complete = bool(title_zh) and (not abstract or bool(abstract_zh))
+                cursor.execute("""
+                    UPDATE papers SET work_institutions_json = ?, translation_source_hash = ?,
+                        translation_status = ?, bibliography_checked_at = NULL WHERE id = ?
+                """, (
+                    json.dumps(institutions_list, ensure_ascii=False),
+                    self.translation_source_hash(title, abstract) if complete else "",
+                    "seeded" if complete else "", paper_id,
+                ))
 
                 imported_count += 1
 

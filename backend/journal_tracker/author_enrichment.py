@@ -286,20 +286,26 @@ def enrich_paper_authors(
         "semantic_scholar_unavailable": 0,
     }
     for paper in papers:
+        lookup_failed = False
         try:
             try:
                 crossref = crossref_client.fetch_authors(paper.doi)
             except Exception as exc:
                 print(f"  Crossref unavailable for paper {paper.id}: {exc}")
+                lookup_failed = True
                 crossref = []
                 report["crossref_unavailable"] += 1
             try:
                 semantic = semantic_client.fetch_paper_authors(paper.doi)
             except Exception as exc:
                 print(f"  Semantic Scholar unavailable for paper {paper.id}: {exc}")
+                lookup_failed = True
                 semantic = []
                 report["semantic_scholar_unavailable"] += 1
             authors, ambiguous = match_paper_authors(crossref, semantic)
+            if lookup_failed and not authors:
+                report["failed_papers"] += 1
+                continue
             if not authors:
                 storage.mark_paper_author_enrichment_unavailable(int(paper.id or 0))
                 report["metadata_unavailable"] += 1

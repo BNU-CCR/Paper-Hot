@@ -1,14 +1,14 @@
-name: Backfill OpenAlex issue metadata
+name: Refresh paper metadata
 
 on:
   workflow_dispatch:
     inputs:
       limit:
-        description: Maximum records to enrich from OpenAlex
+        description: Maximum incomplete papers to check by DOI
         required: true
         default: "10000"
       commit_public_data:
-        description: Commit refreshed public JSON to main
+        description: Save working database, deploy Pages and commit public JSON
         type: boolean
         required: true
         default: true
@@ -19,16 +19,18 @@ permissions:
   id-token: write
 
 concurrency:
-  group: paper-hot-issue-backfill
+  group: paper-hot-weekly-update
   cancel-in-progress: false
 
 jobs:
   backfill:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
 
       - uses: actions/setup-python@v5
@@ -47,27 +49,55 @@ jobs:
       - name: Install package
         run: python -m pip install -e .
 
-      - name: Backfill volume and issue metadata from OpenAlex
-        run: journal-tracker backfill-bibliography --limit "${{ inputs.limit }}"
+      - name: Check incomplete works in OpenAlex and Crossref
+        env:
+          LIMIT: ${{ inputs.limit }}
+        run: |
+          test -s backend/data/papers.db
+          journal-tracker refresh-metadata --limit "$LIMIT"
 
-      - name: Refresh public data
+      - name: Check that only empty metadata fields were filled
         run: |
           journal-tracker export-public
-          python -m journal_tracker.readme_update
-          python -m json.tool frontend/public/data/papers.json >/dev/null
-          python -m json.tool frontend/public/data/all_papers.json >/dev/null
+          python - <<'PYTHON'
+          import json
+          import subprocess
+          from pathlib import Path
+
+          allowed = {"volume", "issue", "abstract", "institutions"}
+          for name in ["papers.json", "all_papers.json"]:
+              path = Path("frontend/public/data") / name
+              original = json.loads(subprocess.check_output(["git", "show", f"HEAD:{path}"]))
+              current = json.loads(path.read_text())
+              before = {r["id"]: r for r in original}
+              after = {r["id"]: r for r in current}
+              if not (len(before) == len(original) == len(current) and before.keys() == after.keys()):
+                  raise SystemExit(f"{name}: paper IDs changed")
+              for key, old in before.items():
+                  new = after[key]
+                  if old.keys() != new.keys() or any(
+                      old[k] != new[k] and (k not in allowed or old[k] or not new[k]) for k in old
+                  ):
+                      raise SystemExit(f"{name}: unexpected edit to paper {key}")
+              for field in sorted(allowed):
+                  print(name, field, "missing:", sum(not r[field] for r in original),
+                        "->", sum(not r[field] for r in current))
+          PYTHON
 
       - uses: pnpm/action-setup@v4
+        if: inputs.commit_public_data
         with:
           version: 10
 
       - uses: actions/setup-node@v4
+        if: inputs.commit_public_data
         with:
           node-version: 22
           cache: pnpm
           cache-dependency-path: frontend/pnpm-lock.yaml
 
       - name: Build static Next.js site
+        if: inputs.commit_public_data
         run: |
           pnpm --dir frontend install --frozen-lockfile
           pnpm --dir frontend build
@@ -76,16 +106,20 @@ jobs:
           test -f frontend/out/data/all_papers.json
 
       - uses: actions/configure-pages@v5
+        if: inputs.commit_public_data
 
       - name: Upload GitHub Pages artifact
+        if: inputs.commit_public_data
         uses: actions/upload-pages-artifact@v3
         with:
           path: frontend/out
 
       - name: Deploy refreshed public site
+        if: inputs.commit_public_data
         uses: actions/deploy-pages@v4
 
       - name: Save the updated working database
+        if: inputs.commit_public_data
         uses: actions/cache/save@v4
         with:
           path: backend/data/papers.db
@@ -94,12 +128,12 @@ jobs:
       - name: Commit refreshed public data
         if: inputs.commit_public_data == true
         run: |
-          git add README.md frontend/public/data/papers.json frontend/public/data/all_papers.json
+          git add frontend/public/data/papers.json frontend/public/data/all_papers.json
           if git diff --cached --quiet; then
             echo "No public data changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore(data): backfill OpenAlex issue metadata"
+          git commit -m "chore(data): refresh missing paper metadata"
           git push origin HEAD:main
