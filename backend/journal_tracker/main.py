@@ -23,7 +23,8 @@ from .discovery import OpenAlexDiscovery, PaperDiscovery, DiscoveredPaper
 from .filter import PaperFilter
 from .notification import NotificationSender
 from .publication import PublicPaperExporter
-from .coverage import CoverageVerifier
+from .coverage import CoverageVerifier, normalize_doi
+from .metadata import fill_from_openalex, refresh_metadata
 from .hotspots import generate_monthly_hotspots
 from .translation import SiliconFlowTranslator, translate_pending_papers
 from .author_enrichment import (
@@ -218,7 +219,7 @@ def ingest_journal_backfill(
 
     One-time catch-up: imports historical content the weekly update (which filters
     by each journal's ``track_from_year``) would otherwise never see, and stores it
-    as pending for screening. Safe to re-run — existing DOIs/links are skipped.
+    as pending for screening. Existing DOI matches only receive missing metadata.
     """
     if config is None:
         config = get_config()
@@ -267,11 +268,16 @@ def _save_discovered_papers(
     source_run_id: str,
     tracked_by_name: dict,
 ) -> int:
-    """Persist discovered papers as pending, skipping existing rows by DOI/link."""
+    """Insert new papers and fill missing metadata on unambiguous DOI matches."""
     saved_count = 0
+    refreshed = 0
     for discovered in papers:
-        if storage.paper_exists(link=discovered.link, doi=discovered.doi):
-            safe_print(f"Skip existing: {discovered.title[:60]}")
+        existing = storage.find_journal_paper(discovered.doi, discovered.link)
+        if existing:
+            if (existing.source_type == "openalex" and existing.screening_status != "quarantined"
+                    and discovered.doi and normalize_doi(existing.doi) == normalize_doi(discovered.doi)):
+                if fill_from_openalex(storage, existing, discovered):
+                    refreshed += 1
             continue
         paper = Paper(
             title=discovered.title,
@@ -295,6 +301,9 @@ def _save_discovered_papers(
         paper_id = storage.add_paper(paper)
         if paper_id:
             saved_count += 1
+            if discovered.institutions:
+                paper.id = paper_id
+                storage.fill_work_metadata(paper, institutions=discovered.institutions)
             # Store OpenAlex enrichment data for hotspot analysis
             if discovered.openalex_topics or discovered.openalex_keywords:
                 storage.upsert_paper_features(PaperFeatures(
@@ -305,6 +314,7 @@ def _save_discovered_papers(
                     cited_by_count=discovered.citation_count,
                     is_retracted=discovered.is_retracted,
                 ))
+    print(f"Existing papers with new metadata: {refreshed}")
     return saved_count
 
 
@@ -341,13 +351,11 @@ def backfill_openalex_bibliography(config: Optional[Config] = None, limit: int =
             safe_print(f"Backfill failed [{paper.id}]: {paper.title[:60]} | {error}")
             continue
 
-        storage.update_paper_bibliography(
-            paper.id,
-            bibliography["volume"],
-            bibliography["issue"],
-            bibliography["openalex_id"],
+        changed = storage.fill_work_metadata(
+            paper, volume=bibliography["volume"], issue=bibliography["issue"],
+            openalex_id=bibliography["openalex_id"], bibliography_checked=True,
         )
-        if bibliography["issue"]:
+        if "issue" in changed or "volume" in changed:
             report["updated"] += 1
         else:
             report["without_issue"] += 1
@@ -791,6 +799,7 @@ def run_weekly_journal_workflow(
         "saved_new_papers": saved_count,
     }
 
+    report["steps"]["refresh_metadata"] = refresh_metadata(storage, limit=100)
     repair_report = repair_local_screening_queue(config)
     report["steps"]["repair_queue"] = repair_report
 
@@ -827,7 +836,7 @@ def run_weekly_journal_workflow(
     report["steps"]["backfill_features"] = features_report
 
     update_public_workflow(config, refilter_limit=refilter_limit)
-    public_count = len(storage.get_public_papers(limit=10000))
+    public_count = len(storage.get_public_papers())
     report["steps"]["update_public"] = {
         "refilter_limit": refilter_limit,
         "public_papers": public_count,
@@ -943,7 +952,7 @@ def run_backfill_workflow(
     report["steps"]["label_methods"] = label_report
 
     update_public_workflow(config, refilter_limit=refilter_limit)
-    public_count = len(storage.get_public_papers(limit=10000))
+    public_count = len(storage.get_public_papers())
     report["steps"]["update_public"] = {
         "refilter_limit": refilter_limit,
         "public_papers": public_count,
@@ -998,7 +1007,7 @@ def show_workflow_status(config: Optional[Config] = None) -> None:
 
     storage = PaperStorage(config.database_path)
     stats = storage.get_statistics()
-    public_count = len(storage.get_public_papers(limit=10000))
+    public_count = len(storage.get_public_papers())
     filter_error_count = len(storage.get_filter_error_papers(limit=10000))
     screening_stats = stats.get("screening_status", {})
     pending_count = screening_stats.get("pending", 0)
@@ -1214,6 +1223,9 @@ def main():
     author_parser.add_argument("--force", action="store_true", help="重新处理已有作者信息的论文")
     author_parser.add_argument("--report", type=str, default="", help="JSON 统计报告路径")
     subparsers.add_parser("generate-hotspots", help="从近一个月公开论文生成当期热点 JSON")
+    metadata_parser = subparsers.add_parser("refresh-metadata", help="按 DOI 分批补齐论文机构、卷期和摘要")
+    metadata_parser.add_argument("--limit", type=int, default=100)
+    metadata_parser.add_argument("--retry-days", type=int, default=30)
     bibliography_parser = subparsers.add_parser("backfill-bibliography", help="用 OpenAlex 回填卷号和期号")
     bibliography_parser.add_argument("--limit", type=int, default=10000, help="最多回填论文数")
     features_parser = subparsers.add_parser("backfill-features", help="用 OpenAlex 回填 topics/keywords/references/citations")
@@ -1285,6 +1297,11 @@ def main():
         sys.exit(enrich_author_library(config, args.limit, args.force, args.report or None))
     elif args.command == "generate-hotspots":
         print(f"已生成当期热点数据: {generate_monthly_hotspots(config)}")
+    elif args.command == "refresh-metadata":
+        report = refresh_metadata(PaperStorage(config.database_path), args.limit, args.retry_days)
+        print("Metadata report:", json.dumps(report))
+        if report["selected"] and report["retry"] == report["selected"] and not report["changed"]:
+            sys.exit("No successful metadata lookups. Check provider availability.")
     elif args.command == "backfill-bibliography":
         backfill_openalex_bibliography(config, args.limit)
     elif args.command == "backfill-features":

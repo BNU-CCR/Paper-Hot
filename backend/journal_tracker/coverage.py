@@ -31,6 +31,14 @@ class CrossrefClient:
             "User-Agent": "PaperHOT/0.1 (mailto:paper-hot@example.invalid)",
         })
 
+    def work_metadata(self, dois: List[str]) -> Dict[str, dict]:
+        """Request publisher-deposited metadata for a small set of DOI values."""
+        data = self._get_json("/works", {
+            "filter": ",".join(f"doi:{doi}" for doi in dois),
+            "rows": len(dois), "select": "DOI,volume,issue,author",
+        })
+        return {normalize_doi(r["DOI"]): r for r in data["message"]["items"]}
+
     def fetch_journal_works(
         self,
         issns: List[str],

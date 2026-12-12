@@ -1,9 +1,15 @@
 # Automation
 
-Paper HOT now has two GitHub Actions workflows:
+Core GitHub Actions workflows include
 
 - `.github/workflows/ci.yml` runs Python tests on 3.10 and 3.12, exercises a fresh SQLite database, and runs the frontend logic tests for every push and pull request.
-- `.github/workflows/weekly-update.yml` runs every Monday at 13:00 GMT+8 (Asia/Shanghai) and can also be started manually from the Actions page.
+- `.github/workflows/weekly-update.yml` runs every Monday and Thursday at 13:00 GMT+8 (Asia/Shanghai) and can also be started manually from the Actions page.
+
+- `.github/workflows/backfill-issue-metadata.yml` checks incomplete papers against OpenAlex and Crossref without running AI. Disable `commit_public_data` for a read-only trial. Publication requires the existing database and rejects changes to IDs, curation, translations or any populated field.
+
+## Metadata refresh
+
+For each new article the journal feed stores affiliations from all OpenAlex bylines. Matching DOIs can fill missing volume, issue, abstract and paper-level institutions. Each weekly run also checks up to 100 incomplete works by DOI, starting with unchecked papers. A successful check waits 30 days before retrying. Failed lookups remain eligible. A new English abstract is eligible for translation in the regular weekly workflow.
 
 ## GitHub Repository Setup
 
@@ -21,7 +27,7 @@ The workflow requests `contents: write` so its repository-scoped `GITHUB_TOKEN` 
 
 Do not place the real key in `weekly-update.yml`, `settings.yaml`, `.env.example`, a commit, or a workflow input. The workflow injects `ANTHROPIC_API_KEY` only into the preflight and AI workflow steps; checkout, cache, artifact upload, and Git commit steps cannot read it from their environment. GitHub masks registered secret values in normal logs, but the workflow still avoids printing or transforming the key.
 
-The working SQLite database is restored from the latest Actions cache and saved under a run-specific cache key. Public JSON and run reports are also retained as a 30-day workflow artifact. The cache is operational state rather than a permanent backup; if it expires, the workflow safely rebuilds a database from the journal fetch.
+The working SQLite database is restored from the latest Actions cache and saved under a run-specific cache key. Public JSON and run reports are also retained as a 30-day workflow artifact. The cache is operational state rather than a permanent backup; on a cache miss the weekly job seeds SQLite from the two public JSON files. This preserves complete translations and paper-level affiliations. Author mappings, internal history and analysis features require separate recovery.
 
 The scheduled run performs the existing journal-first workflow, refreshes the README statistics and featured preview, commits public JSON and README only when they changed, and never commits the SQLite database or API keys.
 

@@ -10,7 +10,7 @@ import requests
 import time
 import re
 from typing import List, Dict, Any, Optional
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 
 from .config import get_config
 
@@ -33,6 +33,7 @@ class DiscoveredPaper:
     openalex_keywords: str = "[]"
     referenced_works: str = "[]"
     is_retracted: bool = False
+    institutions: List[str] = field(default_factory=list)
 
     def to_dict(self) -> Dict[str, Any]:
         return {
@@ -51,6 +52,7 @@ class DiscoveredPaper:
             "openalex_keywords": self.openalex_keywords,
             "referenced_works": self.referenced_works,
             "is_retracted": self.is_retracted,
+            "institutions": self.institutions,
         }
 
 
@@ -777,7 +779,8 @@ class OpenAlexDiscovery:
         return DiscoveredPaper(
             title=item.get("title", "") or "",
             abstract=self._abstract_from_inverted_index(item.get("abstract_inverted_index")),
-            authors=self._authors_from_authorships(item.get("authorships", [])),
+            authors=self._authors_from_authorships(item.get("authorships") or []),
+            institutions=self._institutions(item.get("authorships") or []),
             journal=source.get("display_name") or fallback_journal,
             published_date=item.get("publication_date", "") or "",
             link=link,
@@ -895,6 +898,26 @@ class OpenAlexDiscovery:
             for position in positions:
                 positioned_words.append((position, word))
         return " ".join(word for _, word in sorted(positioned_words))
+
+    @staticmethod
+    def _institutions(authorships: List[dict]) -> List[str]:
+        """Paper-level affiliations from every byline, independent of the author preview."""
+        names: Dict[str, str] = {}
+        for authorship in authorships:
+            for institution in authorship.get("institutions") or []:
+                name = str(institution.get("display_name") or "").strip()
+                if name:
+                    names.setdefault(name.casefold(), name)
+        return list(names.values())
+
+    def metadata_by_doi(self, dois: List[str]) -> List[DiscoveredPaper]:
+        """Return only fields needed for a bounded metadata refresh."""
+        data = self._get_json("/works", {
+            "filter": "doi:" + "|".join(dois),
+            "per-page": 100,
+            "select": "id,doi,biblio,authorships,abstract_inverted_index",
+        })
+        return [self._work_to_paper(item) for item in data["results"]]
 
     def _authors_from_authorships(self, authorships: List[Dict[str, Any]]) -> str:
         names = [
