@@ -1059,7 +1059,7 @@ class PaperStorage:
             # 本周新增
             cursor.execute("""
                 SELECT COUNT(*) as count FROM papers
-                WHERE created_at >= date('now', '-7 days')
+                WHERE datetime(created_at) >= datetime('now', '-7 days')
             """)
             this_week = cursor.fetchone()["count"]
 

@@ -102,6 +102,7 @@ export interface ManifestData {
 
 // ── Trends (trends.json) ──
 export interface TrendItem {
+  total_count?: number;
   topic_id: string;
   label: string;
   hot_score: number;

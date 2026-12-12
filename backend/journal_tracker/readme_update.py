@@ -78,7 +78,6 @@ def _fallback_stats(all_papers: Iterable[dict[str, Any]]) -> dict[str, Any]:
         "total": len(papers),
         "relevance": dict(relevance),
         "screening_status": dict(screening),
-        "this_week": 0,
     }
 
 
@@ -91,6 +90,8 @@ def render_stats(
     stats = (report or {}).get("after") or _fallback_stats(all_papers)
     relevance = stats.get("relevance", {})
     screening = stats.get("screening_status", {})
+    steps = (report or {}).get("steps", {})
+    new = steps.get("fetch_journals", {}).get("saved_new_papers")
     lines = [
         STATS_START,
         "### 自动更新状态",
@@ -100,27 +101,26 @@ def render_stats(
         "| 指标 | 数量 |",
         "| --- | ---: |",
         f"| 数据库论文 | {stats.get('total', len(all_papers))} |",
-        f"| 当期新增 | {stats.get('this_week', 0)} |",
+        *([f"| 本次新增 | {new} |"] if new is not None else []),
+        *([f"| 近七天入库 | {stats['this_week']} |"] if "this_week" in stats else []),
         f"| High / Medium / Low | {relevance.get('High', 0)} / {relevance.get('Medium', 0)} / {relevance.get('Low', 0)} |",
         f"| Pending / Screened / Quarantined / Error | {screening.get('pending', 0)} / {screening.get('screened', 0)} / {screening.get('quarantined', 0)} / {screening.get('error', 0)} |",
         f"| 已发布精选 | {len(featured)} |",
         f"| 期刊全量导出 | {len(all_papers)} |",
     ]
 
-    coverage = (report or {}).get("steps", {}).get("verify_coverage", {})
+    coverage = steps.get("verify_coverage", {})
     if coverage and not coverage.get("skipped"):
-        lines.extend(
-            [
-                "",
-                "覆盖验证：OpenAlex DOI {openalex}，Crossref DOI {crossref}，匹配 {matched}，"
-                "Crossref 中尚缺 {missing}。".format(
-                    openalex=coverage.get("total_openalex_dois", 0),
-                    crossref=coverage.get("total_crossref_dois", 0),
-                    matched=coverage.get("total_matched", 0),
-                    missing=coverage.get("total_missing_in_openalex", 0),
-                ),
-            ]
+        failed = coverage.get("journals_failed", len(coverage.get("errors", [])))
+        message = (
+            f"已核对的期刊中，本地有 {coverage.get('total_openalex_dois', 0)} 个 DOI，"
+            f"Crossref 返回 {coverage.get('total_crossref_dois', 0)} 个，"
+            f"双方匹配 {coverage.get('total_matched', 0)} 个。"
+            f"Crossref 返回的 DOI 中有 {coverage.get('total_missing_in_openalex', 0)} 个在本地未匹配。"
         )
+        if failed:
+            message += f"另有 {failed} 本期刊核对失败，未计入统计。"
+        lines.extend(["", message])
     lines.extend(["", STATS_END])
     return "\n".join(lines)
 

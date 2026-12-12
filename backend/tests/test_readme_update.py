@@ -56,7 +56,9 @@ class ReadmeUpdateTests(unittest.TestCase):
                             "screening_status": {"pending": 0, "screened": 4},
                         },
                         "steps": {
+                            "fetch_journals": {"saved_new_papers": 2},
                             "verify_coverage": {
+                                "journals_failed": 1,
                                 "total_openalex_dois": 3,
                                 "total_crossref_dois": 4,
                                 "total_matched": 3,
@@ -79,7 +81,10 @@ class ReadmeUpdateTests(unittest.TestCase):
             self.assertIn("2026-08-02 13:00 GMT+8", first)
             self.assertIn("| 数据库论文 | 4 |", first)
             self.assertIn("| 已发布精选 | 2 |", first)
-            self.assertIn("Crossref 中尚缺 1", first)
+            self.assertIn("有 1 个在本地未匹配", first)
+            self.assertIn("另有 1 本期刊核对失败", first)
+            self.assertIn("| 本次新增 | 2 |", first)
+            self.assertIn("| 近七天入库 | 3 |", first)
             self.assertNotIn("old preview", first)
             self.assertNotIn("old stats", first)
 

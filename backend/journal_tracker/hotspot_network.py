@@ -91,14 +91,15 @@ class NoHotspotCandidatesError(ValueError):
 
 def _load_candidates(
     storage: PaperStorage,
-    analysis_days: int,
     min_date: str,
+    max_date: str,
 ) -> List[Dict[str, Any]]:
     """Load screened High/Medium papers within the analysis window."""
     candidates = storage.get_analysis_candidates(
         min_date=min_date,
         relevance_filter=("High", "Medium"),
     )
+    candidates = [p for p in candidates if min_date <= str(p.get("published_date") or "")[:10] <= max_date]
     if not candidates:
         raise NoHotspotCandidatesError(
             f"No screened High/Medium papers found since {min_date}. "
@@ -654,6 +655,19 @@ def _inherit_topic_label(current: Dict[str, Any], previous: Dict[str, Any]) -> N
 
 # ── step 8: heat scoring ─────────────────────────────────────────────
 
+def _heat_period(anchor: date, recent_days: int, baseline_days: int) -> Dict[str, date]:
+    """Two contiguous, inclusive intervals ending on the anchor day."""
+    if recent_days < 1 or baseline_days < 1:
+        raise ValueError("Both hotspot windows must include at least one day")
+    baseline_end = anchor - timedelta(days=recent_days)
+    return {
+        "recent_start": baseline_end + timedelta(days=1),
+        "recent_end": anchor,
+        "baseline_start": baseline_end - timedelta(days=baseline_days - 1),
+        "baseline_end": baseline_end,
+    }
+
+
 def _compute_heat_scores(
     topics: List[Dict[str, Any]],
     candidates: List[Dict[str, Any]],
@@ -670,9 +684,7 @@ def _compute_heat_scores(
     topic publishing 4 papers in 30 days vs 10 in 150 days looks like a decline
     when its rate actually doubled.
     """
-    recent_start = anchor_date - timedelta(days=recent_days)
-    baseline_start = anchor_date - timedelta(days=recent_days + baseline_days)
-    baseline_end = anchor_date - timedelta(days=recent_days)
+    period = _heat_period(anchor_date, recent_days, baseline_days)
 
     def _pub_date(paper: Dict[str, Any]) -> Optional[date]:
         try:
@@ -698,10 +710,10 @@ def _compute_heat_scores(
             pub_date = _pub_date(paper)
             if pub_date is None:
                 continue
-            if recent_start <= pub_date <= anchor_date:
+            if period["recent_start"] <= pub_date <= period["recent_end"]:
                 recent_count += 1
                 recent_paper_ids.append(int(paper["id"]))
-            if baseline_start <= pub_date <= baseline_end:
+            elif period["baseline_start"] <= pub_date <= period["baseline_end"]:
                 baseline_count += 1
 
         topic["paper_ids"] = paper_ids
@@ -1026,6 +1038,7 @@ def _build_output(
             "growth": t.get("growth", 0),
             "recent_count": t["recent_count"],
             "baseline_count": t["baseline_count"],
+            "total_count": len(t["paper_indices"]),
             "journal_count": t["journal_count"],
             "lineage_status": t.get("lineage_status", "new"),
             "status": t.get("status", "emerging"),
@@ -1042,10 +1055,9 @@ def _build_output(
         "embedding_model": embedding_model,
         "embedding_dimension": embedding_dim,
         "period": {
-            "recent_start": (anchor_date - timedelta(days=int(config.get("recent_days", 30)))).isoformat(),
-            "recent_end": anchor_date.isoformat(),
-            "baseline_start": (anchor_date - timedelta(days=int(config.get("recent_days", 30)) + int(config.get("baseline_days", 150)))).isoformat(),
-            "baseline_end": (anchor_date - timedelta(days=int(config.get("recent_days", 30)))).isoformat(),
+            key: value.isoformat() for key, value in _heat_period(
+                anchor_date, int(config.get("recent_days", 30)), int(config.get("baseline_days", 150))
+            ).items()
         },
         "paper_count": len(candidates),
         "topic_count": len(shown),
@@ -1074,6 +1086,7 @@ def _build_output(
             "baseline_rate": t.get("baseline_rate", 0.0),
             "recent_count": t["recent_count"],
             "baseline_count": t["baseline_count"],
+            "total_count": len(t["paper_indices"]),
             "journal_count": t["journal_count"],
             "lineage_status": t.get("lineage_status", "new"),
             "status": t.get("status", "emerging"),
@@ -1144,7 +1157,8 @@ def build_hotspot_network(
         net_config = {**net_config, "max_topics": max_topics}
 
     anchor_date = date.today()
-    min_date = (anchor_date - timedelta(days=analysis_days)).isoformat()
+    net_config = {**net_config, "recent_days": recent_days, "baseline_days": baseline_days}
+    min_date = (anchor_date - timedelta(days=analysis_days - 1)).isoformat()
     cache_dir = str(config.project_root / ".cache" / "fastembed")
 
     storage = PaperStorage(config.database_path)
@@ -1155,7 +1169,7 @@ def build_hotspot_network(
     # 1. Load candidates — output dirs are only created once we know there is
     #    data to write, so a graceful no-candidates skip leaves nothing behind.
     print(f"[1/9] Loading candidates (since {min_date})...")
-    candidates = _load_candidates(storage, analysis_days, min_date)
+    candidates = _load_candidates(storage, min_date, anchor_date.isoformat())
     print(f"       {len(candidates)} papers loaded")
     temp_dir, final_dir = _ensure_output_dirs(config.public_data_dir)
 

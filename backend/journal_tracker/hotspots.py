@@ -151,7 +151,7 @@ def _parse_date(value: str) -> Optional[date]:
 
 def _public_papers(storage: PaperStorage) -> List[Dict[str, Any]]:
     exporter = PublicPaperExporter(storage)
-    papers = storage.get_public_papers(limit=10000)
+    papers = storage.get_public_papers()
     institutions = storage.get_paper_institutions([int(paper.id) for paper in papers if paper.id])
     return [
         exporter._serialize_paper(paper, institutions.get(int(paper.id or 0), []))
@@ -166,7 +166,7 @@ def generate_monthly_hotspots(config: Config) -> Path:
     dated = [(paper, _parse_date(str(paper.get("published_date") or ""))) for paper in public_papers]
     known_dates = [value for _, value in dated if value]
     anchor_date = max(known_dates) if known_dates else date.today()
-    start_date = anchor_date - timedelta(days=30)
+    start_date = anchor_date - timedelta(days=29)
     recent = [paper for paper, published in dated if published and start_date <= published <= anchor_date]
     recent.sort(key=lambda paper: (str(paper.get("published_date") or ""), int(paper.get("id") or 0)), reverse=True)
     topics = MonthlyHotspotGenerator(config).generate(recent, anchor_date)
