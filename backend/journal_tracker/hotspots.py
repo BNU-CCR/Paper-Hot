@@ -7,9 +7,8 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Set
 
-import anthropic
-
 from .config import Config
+from .luna import analysis_client, Luna, MonthlyTopics, OpenAIServiceError
 from .publication import PublicPaperExporter
 from .storage import PaperStorage
 
@@ -32,17 +31,11 @@ DEFAULT_SYSTEM_PROMPT = """你是计算传播研究的编辑。请从近一个�
 
 
 class MonthlyHotspotGenerator:
-    """Anthropic-compatible LLM generator for the public monthly hotspot feed."""
+    """LLM generator for the public monthly hotspot feed."""
 
     def __init__(self, config: Config):
-        if not config.anthropic_api_key:
-            raise ValueError("ANTHROPIC_API_KEY is required")
         self.config = config
-        kwargs = {"api_key": config.anthropic_api_key}
-        if config.anthropic_base_url:
-            kwargs["base_url"] = config.anthropic_base_url
-        self.client = anthropic.Anthropic(**kwargs)
-        self.model = config.claude_model
+        self.client, self.model = analysis_client(config)
         self.system_prompt = config.hotspot_system_prompt or DEFAULT_SYSTEM_PROMPT
 
     def generate(self, papers: List[Dict[str, Any]], anchor_date: date) -> List[Dict[str, Any]]:
@@ -72,15 +65,20 @@ class MonthlyHotspotGenerator:
         last_error: Optional[Exception] = None
         for attempt in range(3):
             try:
-                response = self.client.messages.create(
-                    model=self.model,
-                    max_tokens=8000,
-                    system=self.system_prompt,
-                    messages=[message],
-                )
-                text = self._response_text(response)
+                if isinstance(self.client, Luna):
+                    text = self.client.complete(self.system_prompt, message["content"], 8000, MonthlyTopics)
+                else:
+                    response = self.client.messages.create(
+                        model=self.model,
+                        max_tokens=8000,
+                        system=self.system_prompt,
+                        messages=[message],
+                    )
+                    text = self._response_text(response)
                 payload = self._parse_json(text)
                 return self._validate_topics(payload.get("topics"), candidate_ids)
+            except OpenAIServiceError:
+                raise
             except Exception as exc:
                 last_error = exc
                 if attempt < 2:

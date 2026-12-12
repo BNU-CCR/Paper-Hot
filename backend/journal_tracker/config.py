@@ -94,6 +94,18 @@ class Config:
         return public_dir
 
     @property
+    def ai_provider(self) -> str:
+        provider = (os.environ.get("PAPER_HOT_AI_PROVIDER") or "openai").strip().lower()
+        if provider not in {"openai", "legacy"}:
+            raise ValueError("PAPER_HOT_AI_PROVIDER must be openai or legacy")
+        return provider
+
+    @property
+    def openai_api_key(self) -> str:
+        # The production secret is provided only to the relevant Actions steps.
+        return os.environ.get("OPENAI_API_KEY", "").strip()
+
+    @property
     def anthropic_api_key(self) -> str:
         """获取 Anthropic 兼容 API Key，可用于 Claude 或 DeepSeek。"""
         api_key = self.env_file.get("ANTHROPIC_API_KEY", "")
@@ -145,6 +157,14 @@ class Config:
     def siliconflow_api_key(self) -> str:
         """Get the SiliconFlow key used only by the translation pipeline."""
         return self.env_file.get("SILICONFLOW_API_KEY", "") or os.environ.get("SILICONFLOW_API_KEY", "")
+
+    @property
+    def translation_api_key(self) -> str:
+        return self.openai_api_key if self.ai_provider == "openai" else self.siliconflow_api_key
+
+    @property
+    def translation_secret_name(self) -> str:
+        return "OPENAI_API_KEY" if self.ai_provider == "openai" else "SILICONFLOW_API_KEY"
 
     @property
     def translation_config(self) -> dict:

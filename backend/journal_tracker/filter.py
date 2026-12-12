@@ -1,15 +1,15 @@
-"""AI筛选模块 - Anthropic 兼容 API（Claude / DeepSeek）"""
+"""AI 筛选与研究方法标注"""
 
 import json
 import time
-import anthropic
 from typing import Optional, Dict, Any
 
-from .config import get_config
+from .config import Config, get_config
+from .luna import analysis_client, ENDPOINT, Luna, Method, Screening
 
 
 class PaperFilter:
-    """使用 Anthropic 兼容 API 进行论文 AI 筛选"""
+    """论文 AI 筛选与方法标注"""
 
     DEFAULT_SYSTEM_PROMPT = """你是一个计算传播学领域的学术审稿人。你的任务是判断一篇论文是否属于计算传播领域。
 
@@ -107,13 +107,10 @@ class PaperFilter:
 
 请从固定方法标签中选出唯一一个，严格只输出JSON结果。"""
 
-    def __init__(self, api_key: Optional[str] = None):
-        config = get_config()
-        self.api_key = api_key or config.anthropic_api_key
-        if not self.api_key:
-            raise ValueError("ANTHROPIC_API_KEY is required")
-        self.base_url = config.anthropic_base_url
-        self.model = config.claude_model
+    def __init__(self, api_key: Optional[str] = None, *, config: Optional[Config] = None):
+        config = config or get_config()
+        self.client, self.model = analysis_client(config, api_key)
+        self.base_url = ENDPOINT if config.ai_provider == "openai" else config.anthropic_base_url
         self.system_prompt = config.filter_system_prompt or self.DEFAULT_SYSTEM_PROMPT
         self.user_prompt_template = (
             config.filter_user_template or self.DEFAULT_USER_PROMPT_TEMPLATE
@@ -125,10 +122,6 @@ class PaperFilter:
         self.method_user_template = (
             config.method_user_template or self.DEFAULT_METHOD_USER_TEMPLATE
         )
-        client_kwargs = {"api_key": self.api_key}
-        if self.base_url:
-            client_kwargs["base_url"] = self.base_url
-        self.client = anthropic.Anthropic(**client_kwargs)
 
     def filter_paper(
         self,
@@ -178,14 +171,17 @@ class PaperFilter:
 
         return result
 
-    def _call_messages(self, system_prompt: str, user_prompt: str, max_tokens: int) -> str:
-        """Call the Anthropic-compatible API with retry/backoff.
+    def _call_messages(self, system_prompt: str, user_prompt: str, max_tokens: int, *, schema=Screening) -> str:
+        """Use structured Responses or the legacy Messages retry path.
 
         DeepSeek's compatible endpoint sometimes returns a response whose content
         blocks are all thinking blocks (no usable text) under load. Retrying the
         call a couple of times smooths that over instead of failing the whole
         batch/pipeline.
         """
+        if isinstance(self.client, Luna):
+            # Budget includes reasoning tokens as well as the final JSON.
+            return self.client.complete(system_prompt, user_prompt, max(2000, max_tokens), schema)
         last_error: Optional[Exception] = None
         for attempt in range(3):
             try:
@@ -262,7 +258,7 @@ class PaperFilter:
             user_prompt,
             # Keep the same generous budget as filter_paper: DeepSeek's thinking
             # block consumes tokens and max_tokens=100 truncated the JSON reply.
-            max_tokens=500,
+            max_tokens=500, schema=Method,
         )
         result = self._parse_json_response(response_text)
         method = result.get("method", "")
@@ -281,6 +277,8 @@ class PaperFilter:
                 )
                 results.append({**paper, **result})
             except Exception as e:
+                if isinstance(self.client, Luna):
+                    raise
                 print(f"筛选论文 '{paper.get('title', 'Unknown')}' 时出错: {e}")
                 results.append({
                     **paper,

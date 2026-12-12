@@ -13,31 +13,26 @@ For each new article the journal feed stores affiliations from all OpenAlex byli
 
 ## GitHub Repository Setup
 
-Before enabling the weekly workflow, add this Actions secret under **Settings → Secrets and variables → Actions**:
+Save an [OpenAI project API key](https://platform.openai.com/api-keys) as the repository secret `OPENAI_API_KEY` under **Settings → Secrets and variables → Actions → Secrets**. The key needs permission to create Responses with [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna). No model or URL variable is required. The weekly preflight checks presence only. Without this secret the default AI workflows stop before making requests.
 
-- Secret `ANTHROPIC_API_KEY`: required DeepSeek/Anthropic-compatible API key.
+Screening, method labels, translation, monthly highlights and network topic labels call the official Responses endpoint. Each request uses standard processing, low verbosity and `store: false`. Translation uses no reasoning, analysis uses low effort. A provider change preserves the current paper library, complete translations, method labels and cached topic descriptions. To resume pending translations immediately, run **Translate paper library** from main. The next weekly update also processes up to 100 pending translations.
 
-Optional configuration:
-
-- Secret `SEMANTIC_SCHOLAR_API_KEY`: only needed by supplemental Semantic Scholar search.
-- Variable `ANTHROPIC_BASE_URL`: overrides `backend/config/settings.yaml` when a different compatible endpoint is required.
-- Variable `AI_MODEL`: overrides the checked-in model name.
+To switch all text tasks back, set the Actions **variable** `PAPER_HOT_AI_PROVIDER` to `legacy`. This requires `ANTHROPIC_API_KEY` for DeepSeek and `SILICONFLOW_API_KEY` for Hunyuan translation. Only this mode uses `AI_MODEL` and `ANTHROPIC_BASE_URL`. Delete the variable or set it to `openai` to restore Luna. No automatic switching occurs after a failed request. Optional `SEMANTIC_SCHOLAR_API_KEY` remains independent of the AI provider.
 
 The workflow requests `contents: write` so its repository-scoped `GITHUB_TOKEN` can commit refreshed `frontend/public/data/*.json` files. If the push is denied, check organization or repository policy under **Settings → Actions → General → Workflow permissions**.
 
-Do not place the real key in `weekly-update.yml`, `settings.yaml`, `.env.example`, a commit, or a workflow input. The workflow injects `ANTHROPIC_API_KEY` only into the preflight and AI workflow steps; checkout, cache, artifact upload, and Git commit steps cannot read it from their environment. GitHub masks registered secret values in normal logs, but the workflow still avoids printing or transforming the key.
+Do not place the real key in `weekly-update.yml`, `settings.yaml`, `.env.example`, a commit, or a workflow input. Only AI and preflight steps receive the selected provider credentials. Checkout, cache, build, deployment and commit steps receive none of these credentials. GitHub masks registered secret values in normal logs, but the workflow still avoids printing or transforming the key.
 
 The working SQLite database is restored from the latest Actions cache and saved under a run-specific cache key. Public JSON and run reports are also retained as a 30-day workflow artifact. The cache is operational state rather than a permanent backup; on a cache miss the weekly job seeds SQLite from the two public JSON files. This preserves complete translations and paper-level affiliations. Author mappings, internal history and analysis features require separate recovery.
 
 The scheduled run performs the existing journal-first workflow, refreshes the README statistics and featured preview, commits public JSON and README only when they changed, and never commits the SQLite database or API keys.
 
-For the first cloud run, start the workflow manually with `commit_public_data` disabled. This lets the job verify the secret, build the cached database, and upload artifacts without replacing the current public feed. Run it again as needed until the cached queue is healthy, inspect the artifact, then enable `commit_public_data` for the first intentional publication. As an additional guard, a scheduled run that starts without a restored database initializes the cache but does not publish; later scheduled runs with restored cloud state commit changed public JSON automatically.
+The weekly workflow can publish Pages and save a database even if `commit_public_data` is disabled. That switch controls the Git commit. Use mocked tests for offline validation.
 
 GitHub runs schedules from the latest default-branch commit. For public repositories, GitHub may disable scheduled workflows after 60 days without repository activity; re-enable the workflow from the Actions page if that happens.
 
 Paper HOT currently uses local runtime state:
 
-- `.local/key.env` stores API keys.
 - `backend/data/papers.db` stores the working SQLite database.
 - `backend/data/reports/` stores coverage and weekly workflow JSON reports.
 - `backend/data/logs/` stores scheduled task console transcripts.

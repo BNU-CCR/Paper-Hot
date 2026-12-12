@@ -84,7 +84,7 @@ class TranslationTests(unittest.TestCase):
             storage = PaperStorage(db)
             for i in range(3):
                 storage.add_paper(Paper(title=str(i), link=str(i), source_type="openalex"))
-            config = SimpleNamespace(database_path=db, translation_config={}, siliconflow_api_key="test")
+            config = SimpleNamespace(database_path=db, translation_config={}, siliconflow_api_key="test", ai_provider="legacy")
             session = FakeSession([FakeResponse(200, "译文"), FakeResponse(403), FakeResponse(401)])
             with patch("journal_tracker.translation.requests.Session", return_value=session):
                 with patch("sys.stdout", new_callable=StringIO) as log:

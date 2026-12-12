@@ -15,8 +15,7 @@ elif [ -d ".venv" ]; then
     source .venv/bin/activate
 fi
 
-# 设置环境变量（如果需要）
-# export ANTHROPIC_API_KEY="your-api-key-here"
+# 真实模型调用由 GitHub Actions 提供密钥，本地仅运行离线检查。
 
 # 运行论文追踪
 echo "=========================================="
