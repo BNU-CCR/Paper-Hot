@@ -3,7 +3,7 @@
 import { Check, PencilLine, Plus, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { METHOD_LABELS } from "../lib/methods";
-import type { NoteSaveResult, PaperEdit } from "../lib/paper-edits";
+import type { EditPatch, NoteSaveResult, PaperEdit } from "../lib/paper-edits";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
 import { Popover, PopoverContent, PopoverTrigger } from "./ui/popover";
@@ -45,6 +45,39 @@ export function MethodEditor({ method, aiMethod, edit, canEdit, onSave }: Method
       </div>}
     </PopoverContent>
   </Popover>;
+}
+
+// ── 精读 ──
+
+interface ReadingEditorProps {
+  reading: boolean;
+  aiReading: boolean;
+  rank: number | null;
+  edit?: PaperEdit;
+  canEdit: boolean;
+  onSave: (patch: EditPatch) => void;
+}
+
+/** 精读 toggle plus its order number within the journal. Turning 精读 off drops the number. */
+export function ReadingEditor({ reading, aiReading, rank, edit, canEdit, onSave }: ReadingEditorProps) {
+  const stored = rank ? String(rank) : "";
+  const [draft, setDraft] = useState(stored);
+  useEffect(() => { setDraft(stored); }, [stored]);
+  if (!canEdit) return reading ? <span className="badge">精读{rank ? ` #${rank}` : ""}</span> : null;
+  const edited = edit?.reading != null;
+  const toggle = () => onSave({ reading: !reading === aiReading ? null : !reading, reading_rank: null });
+  const commit = () => {
+    const value = draft.trim() ? Number(draft) : null;
+    if (value !== null && !(Number.isInteger(value) && value > 0)) { setDraft(stored); return; }
+    if (value !== rank) onSave({ reading_rank: value });
+  };
+  return <span className="reading-editor">
+    <Button type="button" size="xs" variant={reading ? "default" : "outline"} aria-pressed={reading} onClick={toggle}
+      title={edited ? `${edit.reading_by} 修改于 ${editedAt(edit.reading_at)}，AI 默认${aiReading ? "" : "不"}精读` : "精读"}>
+      精读{edited && <PencilLine aria-label="已修改" />}
+    </Button>
+    {reading && <label className="rank-field">#<Input type="number" min={1} step={1} inputMode="numeric" className="rank-input" value={draft} onChange={(event) => setDraft(event.target.value)} onBlur={commit} onKeyDown={(event) => { if (event.key === "Enter") event.currentTarget.blur(); if (event.key === "Escape") { setDraft(stored); } }} placeholder="序号" aria-label="精读序号" /></label>}
+  </span>;
 }
 
 // ── Topic tags ──

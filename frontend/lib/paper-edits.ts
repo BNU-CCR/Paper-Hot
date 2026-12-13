@@ -5,7 +5,7 @@ import type { Paper } from "../types/paper";
 import { supabase, useAuthUser } from "./supabase";
 
 /**
- * Group edits layered over the AI output: method, topic tags and a shared note,
+ * Group edits layered over the AI output: method, topic tags, a shared note and 精读,
  * stored in Supabase (see supabase/schema.sql). Edits are user data, so unlike
  * the static paper snapshots they are loaded in the browser at runtime. Rows are
  * keyed by lowercased DOI, which survives a rebuild of the backend database
@@ -24,23 +24,31 @@ export interface PaperEdit {
   note: string | null;
   note_by: string | null;
   note_at: string | null;
+  reading: boolean | null;
+  reading_rank: number | null;
+  reading_by: string | null;
+  reading_at: string | null;
 }
 
-export type EditPatch = Partial<Pick<PaperEdit, "method" | "tags" | "note">>;
+export type EditPatch = Partial<Pick<PaperEdit, "method" | "tags" | "note" | "reading" | "reading_rank">>;
 
 /** A paper as displayed: AI values with group edits applied. */
-export type EditedPaper = Paper & { note?: string; source: Paper; edit?: PaperEdit };
+export type EditedPaper = Paper & { note?: string; reading: boolean; aiReading: boolean; rank: number | null; source: Paper; edit?: PaperEdit };
 
 export function paperKey(paper: Paper): string {
   return (paper.doi || "").toLowerCase();
 }
 
-export function applyEdit(paper: Paper, edit: PaperEdit | undefined): EditedPaper {
+/** `aiReading`: the paper is in the AI-selected list (papers.json), the default for 精读. */
+export function applyEdit(paper: Paper, edit: PaperEdit | undefined, aiReading: boolean): EditedPaper {
   return {
     ...paper,
     method: edit?.method ?? paper.method,
     tags: edit?.tags ?? paper.tags,
     note: edit?.note || undefined,
+    reading: edit?.reading ?? aiReading,
+    aiReading,
+    rank: edit?.reading_rank ?? null,
     source: paper,
     edit,
   };

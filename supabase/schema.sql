@@ -1,4 +1,4 @@
--- Paper HOT group edits: method / topic tags / shared note per paper.
+-- Paper HOT group edits: method / topic tags / shared note / 精读 per paper.
 -- Run once in the Supabase SQL editor. Safe to re-run.
 --
 -- Access model: only GitHub accounts listed in public.members (BNU-CCR org
@@ -24,6 +24,13 @@ create table if not exists public.paper_edits (
   note_at timestamptz
 );
 
+-- 精读 list on journal pages. reading null means the AI default (a published
+-- High paper is 精读); reading_rank orders the list within its journal.
+alter table public.paper_edits add column if not exists reading boolean;
+alter table public.paper_edits add column if not exists reading_rank integer check (reading_rank > 0);
+alter table public.paper_edits add column if not exists reading_by text;
+alter table public.paper_edits add column if not exists reading_at timestamptz;
+
 -- GitHub numeric user id of the caller. auth.identities is written by Supabase
 -- Auth, unlike user_metadata, which users can change themselves.
 create or replace function public.current_github_id() returns bigint
@@ -46,6 +53,8 @@ declare
   changed_method boolean := case when tg_op = 'INSERT' then new.method is not null else new.method is distinct from old.method end;
   changed_tags boolean := case when tg_op = 'INSERT' then new.tags is not null else new.tags is distinct from old.tags end;
   changed_note boolean := case when tg_op = 'INSERT' then new.note is not null else new.note is distinct from old.note end;
+  changed_reading boolean := case when tg_op = 'INSERT' then new.reading is not null or new.reading_rank is not null
+    else (new.reading, new.reading_rank) is distinct from (old.reading, old.reading_rank) end;
 begin
   if changed_method then new.method_by := who; new.method_at := now();
   elsif tg_op = 'INSERT' then new.method_by := null; new.method_at := null;
@@ -58,6 +67,10 @@ begin
   if changed_note then new.note_by := who; new.note_at := now();
   elsif tg_op = 'INSERT' then new.note_by := null; new.note_at := null;
   else new.note_by := old.note_by; new.note_at := old.note_at; end if;
+
+  if changed_reading then new.reading_by := who; new.reading_at := now();
+  elsif tg_op = 'INSERT' then new.reading_by := null; new.reading_at := null;
+  else new.reading_by := old.reading_by; new.reading_at := old.reading_at; end if;
 
   return new;
 end

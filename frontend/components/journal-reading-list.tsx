@@ -9,7 +9,7 @@ import { METHOD_LABELS } from "../lib/methods";
 import { applyEdit, paperKey, usePaperEdits, type EditedPaper, type EditPatch, type NoteSaveResult } from "../lib/paper-edits";
 import type { Journal } from "../types/journal";
 import type { Paper } from "../types/paper";
-import { MethodEditor, NoteEditor, TagsEditor } from "./paper-editors";
+import { MethodEditor, NoteEditor, ReadingEditor, TagsEditor } from "./paper-editors";
 import { Button } from "./ui/button";
 import { Checkbox } from "./ui/checkbox";
 import { Input } from "./ui/input";
@@ -110,8 +110,9 @@ interface ReadingFilters {
 }
 const DEFAULT_FILTERS: ReadingFilters = { scope: "featured", query: "", method: "all", relevance: "all", tags: [], dateFrom: "", dateTo: "", hasNote: false };
 
-type SortKey = "date-desc" | "date-asc" | "issue" | "title";
+type SortKey = "rank" | "date-desc" | "date-asc" | "issue" | "title";
 const SORTS: Array<{ key: SortKey; label: string }> = [
+  { key: "rank", label: "精读序号" },
   { key: "date-desc", label: "发布日期：新到旧" },
   { key: "date-asc", label: "发布日期：旧到新" },
   { key: "issue", label: "按 Issue 分组" },
@@ -119,6 +120,8 @@ const SORTS: Array<{ key: SortKey; label: string }> = [
 ];
 
 function sortPapers(papers: EditedPaper[], sort: SortKey): EditedPaper[] {
+  // Numbered papers first, in order; the rest follow newest first.
+  if (sort === "rank") return [...papers].sort((a, b) => (a.rank ?? Infinity) - (b.rank ?? Infinity) || paperTime(b) - paperTime(a));
   if (sort === "title") return [...papers].sort((a, b) => titleKey(a).localeCompare(titleKey(b), "en", { sensitivity: "base", numeric: true }));
   if (sort === "date-asc") return [...papers].sort((a, b) => paperTime(a) - paperTime(b));
   return [...papers].sort((a, b) => paperTime(b) - paperTime(a));
@@ -192,7 +195,7 @@ interface CardEditing {
   saveNote: (doi: string, note: string, baseAt: string | null, force?: boolean) => Promise<NoteSaveResult>;
 }
 
-function JournalPaperCard({ paper, fields, editing }: { paper: EditedPaper; fields: FieldVisibility; editing: CardEditing }) {
+function JournalPaperCard({ paper, fields, editing, showReading }: { paper: EditedPaper; fields: FieldVisibility; editing: CardEditing; showReading: boolean }) {
   const doi = paperKey(paper);
   const showTitleZh = fields.title_zh && paper.title_zh && paper.title_zh !== paper.title;
   const showRelevance = fields.relevance && paper.relevance;
@@ -200,8 +203,9 @@ function JournalPaperCard({ paper, fields, editing }: { paper: EditedPaper; fiel
   const showDate = fields.published_date && paper.published_date;
   const showIssue = fields.volume_issue && paper.issue;
   return <article className="paper-card">
-    {(showRelevance || showMethod || showDate || showIssue) && <div className="paper-topline">
+    {(showReading || showRelevance || showMethod || showDate || showIssue) && <div className="paper-topline">
       <span className="paper-topline-badges">
+        {showReading && <ReadingEditor reading={paper.reading} aiReading={paper.aiReading} rank={paper.rank} edit={paper.edit} canEdit={editing.canEdit} onSave={(patch) => void editing.save(doi, patch)} />}
         {showRelevance && <span className={`badge ${String(paper.relevance).toLowerCase()}`}>{paper.relevance}</span>}
         {showMethod && <MethodEditor method={paper.method} aiMethod={paper.source.method} edit={paper.edit} canEdit={editing.canEdit} onSave={(method) => void editing.save(doi, { method })} />}
       </span>
@@ -228,14 +232,14 @@ function JournalPaperCard({ paper, fields, editing }: { paper: EditedPaper; fiel
 
 interface JournalReadingListProps {
   journal: Journal;
-  /** Already filtered to this journal on the server. */
+  /** Already filtered to this journal on the server. The AI default for 精读. */
   featuredPapers: Paper[];
   allPapers: Paper[];
 }
 
 export function JournalReadingList({ journal, featuredPapers, allPapers }: JournalReadingListProps) {
   const [storedFilters, setFilters] = useStoredState<ReadingFilters>(`paper-hot-reading-filters:${journal.slug}`, DEFAULT_FILTERS);
-  const [sort, setSort] = useStoredState<SortKey>("paper-hot-reading-sort", "date-desc");
+  const [sort, setSort] = useStoredState<SortKey>("paper-hot-reading-sort", "rank");
   const [fields, setFields] = useStoredState<FieldVisibility>("paper-hot-reading-fields", DEFAULT_FIELDS);
   const [exportFailed, setExportFailed] = useState(false);
   const { status, edits, canEdit, saveFailed, save, saveNote, retry } = usePaperEdits();
@@ -243,8 +247,10 @@ export function JournalReadingList({ journal, featuredPapers, allPapers }: Journ
   const filters = useMemo(() => (canEdit ? storedFilters : { ...storedFilters, hasNote: false }), [canEdit, storedFilters]);
   const updateFilters = (patch: Partial<ReadingFilters>) => setFilters((current) => ({ ...current, ...patch }));
 
-  const scopeSource = filters.scope === "all" ? allPapers : featuredPapers;
-  const scoped = useMemo(() => scopeSource.map((paper) => applyEdit(paper, edits[paperKey(paper)])), [scopeSource, edits]);
+  const featuredKeys = useMemo(() => new Set(featuredPapers.map(paperKey)), [featuredPapers]);
+  const edited = useMemo(() => allPapers.map((paper) => applyEdit(paper, edits[paperKey(paper)], featuredKeys.has(paperKey(paper)))), [allPapers, edits, featuredKeys]);
+  const readingPapers = useMemo(() => edited.filter((paper) => paper.reading), [edited]);
+  const scoped = filters.scope === "all" ? edited : readingPapers;
   const tagCounts = useMemo(() => {
     const count = new Map<string, number>();
     scoped.forEach((paper) => (paper.tags || []).forEach((tag) => count.set(tag, (count.get(tag) || 0) + 1)));
@@ -266,20 +272,22 @@ export function JournalReadingList({ journal, featuredPapers, allPapers }: Journ
   };
 
   const editing: CardEditing = { canEdit, save, saveNote };
-  const cards = (list: EditedPaper[]) => list.map((paper) => <JournalPaperCard paper={paper} fields={fields} editing={editing} key={paper.id || paper.title} />);
+  // In the 精读 list every card is 精读, so visitors need no badge there; members still get the toggle and number.
+  const showReading = canEdit || filters.scope === "all";
+  const cards = (list: EditedPaper[]) => list.map((paper) => <JournalPaperCard paper={paper} fields={fields} editing={editing} showReading={showReading} key={paper.id || paper.title} />);
 
   return <div className="main journal-reading-main">
       <Link className="back-to-library" href="/journals/"><ArrowLeft size={16} /> 返回期刊书库</Link>
       <header className="journal-reading-header"><h1>{journal.name}</h1></header>
       <section className="reading-list" aria-label={`${journal.name} 论文列表`}>
         <div className="section-heading">
-          <h2>论文列表 <span className="count">{filters.scope === "all" ? "全部" : "精选"} · {papers.length === scoped.length ? `${scoped.length} 篇` : `${papers.length} / ${scoped.length} 篇`}</span></h2>
+          <h2>论文列表 <span className="count">{filters.scope === "all" ? "全部" : "精读"} · {papers.length === scoped.length ? `${scoped.length} 篇` : `${papers.length} / ${scoped.length} 篇`}</span></h2>
           <div className="reading-actions">
             <Popover>
               <PopoverTrigger asChild><Button variant="outline" size="sm"><ListFilter aria-hidden="true" />筛选{activeLabels.length > 0 && <span className="reading-action-count">{activeLabels.length}</span>}</Button></PopoverTrigger>
               <PopoverContent align="end" className="reading-popover w-96">
                 <Tabs value={filters.scope} onValueChange={(scope) => updateFilters({ scope: scope as ReadingFilters["scope"] })}>
-                  <TabsList aria-label="论文范围" className="w-full"><TabsTrigger value="featured">精选精读 {featuredPapers.length}</TabsTrigger><TabsTrigger value="all">全部论文 {allPapers.length}</TabsTrigger></TabsList>
+                  <TabsList aria-label="论文范围" className="w-full"><TabsTrigger value="featured">精读 {readingPapers.length}</TabsTrigger><TabsTrigger value="all">全部论文 {allPapers.length}</TabsTrigger></TabsList>
                 </Tabs>
                 <label className="reading-popover-field"><span>关键词</span><Input value={filters.query} onChange={(event) => updateFilters({ query: event.target.value })} placeholder="标题、作者、摘要、标签" /></label>
                 <div className="reading-popover-row">
@@ -331,7 +339,7 @@ export function JournalReadingList({ journal, featuredPapers, allPapers }: Journ
         {status === "outsider" && <div className="topic-filter-status" role="status">当前 GitHub 账号不在 BNU-CCR 成员名单中，只能浏览</div>}
         {saveFailed && <div className="topic-filter-status edit-error" role="alert">修改保存失败，请重试</div>}
         {activeLabels.length > 0 && <div className="topic-filter-status" role="status" aria-live="polite"><span>当前筛选</span><b>{activeLabels.join(" · ")}</b><Button variant="link" size="xs" onClick={clearFilters}>清除</Button></div>}
-        {!scoped.length ? <div className="empty-state"><b>{filters.scope === "all" ? "本期刊暂未有公开论文" : "本期刊暂未有公开精选"}</b></div>
+        {!scoped.length ? <div className="empty-state"><b>{filters.scope === "all" ? "本期刊暂未有公开论文" : "本期刊暂未有精读论文"}</b></div>
           : !papers.length ? <div className="empty-state"><b>没有符合筛选条件的论文</b><Button variant="outline" size="sm" onClick={clearFilters}>清除筛选</Button></div>
           : sort !== "issue" ? <div className="timeline date-feed">{cards(papers)}</div>
           : <div className="issue-reading-layout">
