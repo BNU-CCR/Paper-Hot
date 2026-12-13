@@ -133,6 +133,18 @@ export function usePaperEdits() {
     return data as PaperEdit;
   }, [store]);
 
+  /** Writes several order numbers in one request, so a renumbering lands whole or not at all. */
+  const saveRanks = useCallback(async (rows: Array<{ doi: string; reading_rank: number | null }>) => {
+    if (!supabase) return;
+    const { data, error } = await supabase.from("paper_edits").upsert(rows, { onConflict: "doi" }).select();
+    if (error) {
+      setSaveFailed(true);
+      return;
+    }
+    setEdits((current) => ({ ...current, ...Object.fromEntries((data as PaperEdit[]).map((row) => [row.doi, row])) }));
+    setSaveFailed(false);
+  }, []);
+
   /** Saves a note unless someone else saved it after `baseAt`; `force` overwrites anyway. */
   const saveNote = useCallback(async (doi: string, note: string, baseAt: string | null, force = false): Promise<NoteSaveResult> => {
     if (!supabase) return { failed: true };
@@ -154,5 +166,5 @@ export function usePaperEdits() {
 
   const retry = useCallback(() => setAttempt((current) => current + 1), []);
 
-  return { status, edits, canEdit: status === "member", saveFailed, save, saveNote, retry };
+  return { status, edits, canEdit: status === "member", saveFailed, save, saveRanks, saveNote, retry };
 }

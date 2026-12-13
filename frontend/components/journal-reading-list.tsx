@@ -127,6 +127,18 @@ function sortPapers(papers: EditedPaper[], sort: SortKey): EditedPaper[] {
   return [...papers].sort((a, b) => paperTime(b) - paperTime(a));
 }
 
+/**
+ * Order numbers are unique within the 精读 list: taking a number pushes its holder
+ * down by one, and so on until a free number. Returns every row to write.
+ */
+function rankChanges(reading: EditedPaper[], doi: string, rank: number | null): Array<{ doi: string; reading_rank: number | null }> {
+  const changes = [{ doi, reading_rank: rank }];
+  if (rank === null) return changes;
+  const holders = new Map(reading.filter((paper) => paper.rank !== null && paperKey(paper) !== doi).map((paper) => [paper.rank!, paperKey(paper)]));
+  for (let taken = rank; holders.has(taken); taken += 1) changes.push({ doi: holders.get(taken)!, reading_rank: taken + 1 });
+  return changes;
+}
+
 function matchesFilters(paper: EditedPaper, filters: ReadingFilters): boolean {
   if (filters.method === "none" ? paper.method : filters.method !== "all" && paper.method !== filters.method) return false;
   if (filters.scope === "all" && filters.relevance !== "all" && paper.relevance !== filters.relevance) return false;
@@ -192,6 +204,7 @@ function PaperField({ label, children, lang }: { label: string; children: string
 interface CardEditing {
   canEdit: boolean;
   save: (doi: string, patch: EditPatch) => Promise<unknown>;
+  setRank: (doi: string, rank: number | null) => void;
   saveNote: (doi: string, note: string, baseAt: string | null, force?: boolean) => Promise<NoteSaveResult>;
 }
 
@@ -205,7 +218,7 @@ function JournalPaperCard({ paper, fields, editing, showReading }: { paper: Edit
   return <article className="paper-card">
     {(showReading || showRelevance || showMethod || showDate || showIssue) && <div className="paper-topline">
       <span className="paper-topline-badges">
-        {showReading && <ReadingEditor reading={paper.reading} aiReading={paper.aiReading} rank={paper.rank} edit={paper.edit} canEdit={editing.canEdit} onSave={(patch) => void editing.save(doi, patch)} />}
+        {showReading && <ReadingEditor reading={paper.reading} aiReading={paper.aiReading} rank={paper.rank} edit={paper.edit} canEdit={editing.canEdit} onSave={(patch) => void editing.save(doi, patch)} onRank={(rank) => editing.setRank(doi, rank)} />}
         {showRelevance && <span className={`badge ${String(paper.relevance).toLowerCase()}`}>{paper.relevance}</span>}
         {showMethod && <MethodEditor method={paper.method} aiMethod={paper.source.method} edit={paper.edit} canEdit={editing.canEdit} onSave={(method) => void editing.save(doi, { method })} />}
       </span>
@@ -242,7 +255,7 @@ export function JournalReadingList({ journal, featuredPapers, allPapers }: Journ
   const [sort, setSort] = useStoredState<SortKey>("paper-hot-reading-sort", "rank");
   const [fields, setFields] = useStoredState<FieldVisibility>("paper-hot-reading-fields", DEFAULT_FIELDS);
   const [exportFailed, setExportFailed] = useState(false);
-  const { status, edits, canEdit, saveFailed, save, saveNote, retry } = usePaperEdits();
+  const { status, edits, canEdit, saveFailed, save, saveRanks, saveNote, retry } = usePaperEdits();
   // Notes are only readable by members, so a saved "has note" filter is ignored for others.
   const filters = useMemo(() => (canEdit ? storedFilters : { ...storedFilters, hasNote: false }), [canEdit, storedFilters]);
   const updateFilters = (patch: Partial<ReadingFilters>) => setFilters((current) => ({ ...current, ...patch }));
@@ -271,7 +284,8 @@ export function JournalReadingList({ journal, featuredPapers, allPapers }: Journ
     }
   };
 
-  const editing: CardEditing = { canEdit, save, saveNote };
+  const setRank = (doi: string, rank: number | null) => void saveRanks(rankChanges(readingPapers, doi, rank));
+  const editing: CardEditing = { canEdit, save, setRank, saveNote };
   // In the 精读 list every card is 精读, so visitors need no badge there; members still get the toggle and number.
   const showReading = canEdit || filters.scope === "all";
   const cards = (list: EditedPaper[]) => list.map((paper) => <JournalPaperCard paper={paper} fields={fields} editing={editing} showReading={showReading} key={paper.id || paper.title} />);

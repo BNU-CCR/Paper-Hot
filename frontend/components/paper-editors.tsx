@@ -56,10 +56,11 @@ interface ReadingEditorProps {
   edit?: PaperEdit;
   canEdit: boolean;
   onSave: (patch: EditPatch) => void;
+  onRank: (rank: number | null) => void;
 }
 
 /** 精读 toggle plus its order number within the journal. Turning 精读 off drops the number. */
-export function ReadingEditor({ reading, aiReading, rank, edit, canEdit, onSave }: ReadingEditorProps) {
+export function ReadingEditor({ reading, aiReading, rank, edit, canEdit, onSave, onRank }: ReadingEditorProps) {
   const stored = rank ? String(rank) : "";
   const [draft, setDraft] = useState(stored);
   useEffect(() => { setDraft(stored); }, [stored]);
@@ -69,7 +70,7 @@ export function ReadingEditor({ reading, aiReading, rank, edit, canEdit, onSave 
   const commit = () => {
     const value = draft.trim() ? Number(draft) : null;
     if (value !== null && !(Number.isInteger(value) && value > 0)) { setDraft(stored); return; }
-    if (value !== rank) onSave({ reading_rank: value });
+    if (value !== rank) onRank(value);
   };
   return <span className="reading-editor">
     <Button type="button" size="xs" variant={reading ? "default" : "outline"} aria-pressed={reading} onClick={toggle}
