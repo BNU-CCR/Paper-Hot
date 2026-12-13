@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { ArrowLeft, ArrowUpDown, Check, Columns3, Download, ExternalLink, ListFilter } from "lucide-react";
-import { useMemo, useState } from "react";
+import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import * as XLSX from "xlsx";
 import { useStoredState } from "../hooks/use-stored-state";
 import { METHOD_LABELS } from "../lib/methods";
@@ -127,18 +127,6 @@ function sortPapers(papers: EditedPaper[], sort: SortKey): EditedPaper[] {
   return [...papers].sort((a, b) => paperTime(b) - paperTime(a));
 }
 
-/**
- * Order numbers are unique within the 精读 list: taking a number pushes its holder
- * down by one, and so on until a free number. Returns every row to write.
- */
-function rankChanges(reading: EditedPaper[], doi: string, rank: number | null): Array<{ doi: string; reading_rank: number | null }> {
-  const changes = [{ doi, reading_rank: rank }];
-  if (rank === null) return changes;
-  const holders = new Map(reading.filter((paper) => paper.rank !== null && paperKey(paper) !== doi).map((paper) => [paper.rank!, paperKey(paper)]));
-  for (let taken = rank; holders.has(taken); taken += 1) changes.push({ doi: holders.get(taken)!, reading_rank: taken + 1 });
-  return changes;
-}
-
 function matchesFilters(paper: EditedPaper, filters: ReadingFilters): boolean {
   if (filters.method === "none" ? paper.method : filters.method !== "all" && paper.method !== filters.method) return false;
   if (filters.scope === "all" && filters.relevance !== "all" && paper.relevance !== filters.relevance) return false;
@@ -204,7 +192,9 @@ function PaperField({ label, children, lang }: { label: string; children: string
 interface CardEditing {
   canEdit: boolean;
   save: (doi: string, patch: EditPatch) => Promise<unknown>;
-  setRank: (doi: string, rank: number | null) => void;
+  move: (doi: string, position: number, from?: HTMLElement) => void;
+  canReorder: boolean;
+  readingCount: number;
   saveNote: (doi: string, note: string, baseAt: string | null, force?: boolean) => Promise<NoteSaveResult>;
 }
 
@@ -215,10 +205,10 @@ function JournalPaperCard({ paper, fields, editing, showReading }: { paper: Edit
   const showMethod = fields.method;
   const showDate = fields.published_date && paper.published_date;
   const showIssue = fields.volume_issue && paper.issue;
-  return <article className="paper-card">
+  return <article className="paper-card" data-doi={doi}>
     {(showReading || showRelevance || showMethod || showDate || showIssue) && <div className="paper-topline">
       <span className="paper-topline-badges">
-        {showReading && <ReadingEditor reading={paper.reading} aiReading={paper.aiReading} rank={paper.rank} edit={paper.edit} canEdit={editing.canEdit} onSave={(patch) => void editing.save(doi, patch)} onRank={(rank) => editing.setRank(doi, rank)} />}
+        {showReading && <ReadingEditor reading={paper.reading} aiReading={paper.aiReading} rank={paper.rank} count={editing.readingCount} edit={paper.edit} canEdit={editing.canEdit} canReorder={editing.canReorder} onSave={(patch) => void editing.save(doi, patch)} onMove={(position, from) => editing.move(doi, position, from)} />}
         {showRelevance && <span className={`badge ${String(paper.relevance).toLowerCase()}`}>{paper.relevance}</span>}
         {showMethod && <MethodEditor method={paper.method} aiMethod={paper.source.method} edit={paper.edit} canEdit={editing.canEdit} onSave={(method) => void editing.save(doi, { method })} />}
       </span>
@@ -262,7 +252,14 @@ export function JournalReadingList({ journal, featuredPapers, allPapers }: Journ
 
   const featuredKeys = useMemo(() => new Set(featuredPapers.map(paperKey)), [featuredPapers]);
   const edited = useMemo(() => allPapers.map((paper) => applyEdit(paper, edits[paperKey(paper)], featuredKeys.has(paperKey(paper)))), [allPapers, edits, featuredKeys]);
-  const readingPapers = useMemo(() => edited.filter((paper) => paper.reading), [edited]);
+  // The 精读 order: stored numbers first, then papers never ordered, oldest first.
+  // A paper's number is its position here, so the list always reads 1…N.
+  const readingPapers = useMemo(() => {
+    const order = edited.filter((paper) => paper.reading)
+      .sort((a, b) => (a.edit?.reading_rank ?? Infinity) - (b.edit?.reading_rank ?? Infinity) || paperTime(a) - paperTime(b));
+    order.forEach((paper, index) => { paper.rank = index + 1; });
+    return order;
+  }, [edited]);
   const scoped = filters.scope === "all" ? edited : readingPapers;
   const tagCounts = useMemo(() => {
     const count = new Map<string, number>();
@@ -284,8 +281,25 @@ export function JournalReadingList({ journal, featuredPapers, allPapers }: Journ
     }
   };
 
-  const setRank = (doi: string, rank: number | null) => void saveRanks(rankChanges(readingPapers, doi, rank));
-  const editing: CardEditing = { canEdit, save, setRank, saveNote };
+  // Moving rewrites the whole order as 1…N (only rows that change are sent).
+  const anchor = useRef<{ doi: string; top: number } | null>(null);
+  const move = (doi: string, position: number, from?: HTMLElement) => {
+    const order = readingPapers.map(paperKey).filter((key) => key !== doi);
+    order.splice(Math.min(Math.max(position, 1), order.length + 1) - 1, 0, doi);
+    const card = from?.closest("article");
+    if (card) anchor.current = { doi, top: card.getBoundingClientRect().top };
+    saveRanks(order.map((key, index) => ({ doi: key, reading_rank: index + 1 })).filter((row) => edits[row.doi]?.reading_rank !== row.reading_rank));
+  };
+  // After an arrow click, scroll so the moved card stays under the pointer for the next click.
+  useLayoutEffect(() => {
+    const pending = anchor.current;
+    if (!pending) return;
+    anchor.current = null;
+    const card = document.querySelector(`[data-doi="${CSS.escape(pending.doi)}"]`);
+    if (card) window.scrollBy({ top: card.getBoundingClientRect().top - pending.top, behavior: "instant" });
+  }, [edits]);
+  const canReorder = canEdit && filters.scope === "featured" && sort === "rank" && activeLabels.length === 0;
+  const editing: CardEditing = { canEdit, save, move, canReorder, readingCount: readingPapers.length, saveNote };
   // In the 精读 list every card is 精读, so visitors need no badge there; members still get the toggle and number.
   const showReading = canEdit || filters.scope === "all";
   const cards = (list: EditedPaper[]) => list.map((paper) => <JournalPaperCard paper={paper} fields={fields} editing={editing} showReading={showReading} key={paper.id || paper.title} />);

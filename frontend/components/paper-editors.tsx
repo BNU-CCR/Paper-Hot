@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, PencilLine, Plus, X } from "lucide-react";
+import { Check, ChevronDown, ChevronUp, PencilLine, Plus, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { METHOD_LABELS } from "../lib/methods";
 import type { EditPatch, NoteSaveResult, PaperEdit } from "../lib/paper-edits";
@@ -52,15 +52,19 @@ export function MethodEditor({ method, aiMethod, edit, canEdit, onSave }: Method
 interface ReadingEditorProps {
   reading: boolean;
   aiReading: boolean;
+  /** Position in the journal's 精读 list. */
   rank: number | null;
+  count: number;
   edit?: PaperEdit;
   canEdit: boolean;
+  /** Arrows and the number box work only in the full, unfiltered 精读 list. */
+  canReorder: boolean;
   onSave: (patch: EditPatch) => void;
-  onRank: (rank: number | null) => void;
+  onMove: (position: number, from?: HTMLElement) => void;
 }
 
-/** 精读 toggle plus its order number within the journal. Turning 精读 off drops the number. */
-export function ReadingEditor({ reading, aiReading, rank, edit, canEdit, onSave, onRank }: ReadingEditorProps) {
+/** 精读 toggle plus the paper's position in the journal's 精读 list. Turning 精读 off drops the position. */
+export function ReadingEditor({ reading, aiReading, rank, count, edit, canEdit, canReorder, onSave, onMove }: ReadingEditorProps) {
   const stored = rank ? String(rank) : "";
   const [draft, setDraft] = useState(stored);
   useEffect(() => { setDraft(stored); }, [stored]);
@@ -68,16 +72,22 @@ export function ReadingEditor({ reading, aiReading, rank, edit, canEdit, onSave,
   const edited = edit?.reading != null;
   const toggle = () => onSave({ reading: !reading === aiReading ? null : !reading, reading_rank: null });
   const commit = () => {
-    const value = draft.trim() ? Number(draft) : null;
-    if (value !== null && !(Number.isInteger(value) && value > 0)) { setDraft(stored); return; }
-    if (value !== rank) onRank(value);
+    const value = Number(draft);
+    setDraft(stored);
+    if (!rank || !draft.trim() || !Number.isInteger(value) || value < 1) return;
+    const target = Math.min(value, count);
+    if (target !== rank) onMove(target);
   };
   return <span className="reading-editor">
     <Button type="button" size="xs" variant={reading ? "default" : "outline"} aria-pressed={reading} onClick={toggle}
       title={edited ? `${edit.reading_by} 修改于 ${editedAt(edit.reading_at)}，AI 默认${aiReading ? "" : "不"}精读` : "精读"}>
       精读{edited && <PencilLine aria-label="已修改" />}
     </Button>
-    {reading && <label className="rank-field">#<Input type="number" min={1} step={1} inputMode="numeric" className="rank-input" value={draft} onChange={(event) => setDraft(event.target.value)} onBlur={commit} onKeyDown={(event) => { if (event.key === "Enter") event.currentTarget.blur(); if (event.key === "Escape") { setDraft(stored); } }} placeholder="序号" aria-label="精读序号" /></label>}
+    {reading && rank && (canReorder ? <>
+      <label className="rank-field">#<Input type="number" min={1} max={count} step={1} inputMode="numeric" className="rank-input" value={draft} onChange={(event) => setDraft(event.target.value)} onBlur={commit} onKeyDown={(event) => { if (event.key === "Enter") event.currentTarget.blur(); if (event.key === "Escape") setDraft(stored); }} aria-label="精读序号" /></label>
+      <Button type="button" variant="ghost" size="icon-xs" aria-label="上移" disabled={rank <= 1} onClick={(event) => onMove(rank - 1, event.currentTarget)}><ChevronUp className="size-3.5" aria-hidden="true" /></Button>
+      <Button type="button" variant="ghost" size="icon-xs" aria-label="下移" disabled={rank >= count} onClick={(event) => onMove(rank + 1, event.currentTarget)}><ChevronDown className="size-3.5" aria-hidden="true" /></Button>
+    </> : <span className="rank-field">#{rank}</span>)}
   </span>;
 }
 

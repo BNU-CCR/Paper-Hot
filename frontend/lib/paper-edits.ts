@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import type { Paper } from "../types/paper";
 import { supabase, useAuthUser } from "./supabase";
 
@@ -32,7 +32,7 @@ export interface PaperEdit {
 
 export type EditPatch = Partial<Pick<PaperEdit, "method" | "tags" | "note" | "reading" | "reading_rank">>;
 
-/** A paper as displayed: AI values with group edits applied. */
+/** A paper as displayed: AI values with group edits applied. `rank` is its position in the journal's 精读 list, set by the journal page. */
 export type EditedPaper = Paper & { note?: string; reading: boolean; aiReading: boolean; rank: number | null; source: Paper; edit?: PaperEdit };
 
 export function paperKey(paper: Paper): string {
@@ -48,10 +48,14 @@ export function applyEdit(paper: Paper, edit: PaperEdit | undefined, aiReading: 
     note: edit?.note || undefined,
     reading: edit?.reading ?? aiReading,
     aiReading,
-    rank: edit?.reading_rank ?? null,
+    rank: null,
     source: paper,
     edit,
   };
+}
+
+function blankEdit(doi: string): PaperEdit {
+  return { doi, method: null, method_by: null, method_at: null, tags: null, tags_by: null, tags_at: null, note: null, note_by: null, note_at: null, reading: null, reading_rank: null, reading_by: null, reading_at: null };
 }
 
 const PAGE_SIZE = 1000;
@@ -133,16 +137,19 @@ export function usePaperEdits() {
     return data as PaperEdit;
   }, [store]);
 
-  /** Writes several order numbers in one request, so a renumbering lands whole or not at all. */
-  const saveRanks = useCallback(async (rows: Array<{ doi: string; reading_rank: number | null }>) => {
-    if (!supabase) return;
-    const { data, error } = await supabase.from("paper_edits").upsert(rows, { onConflict: "doi" }).select();
-    if (error) {
-      setSaveFailed(true);
-      return;
-    }
-    setEdits((current) => ({ ...current, ...Object.fromEntries((data as PaperEdit[]).map((row) => [row.doi, row])) }));
-    setSaveFailed(false);
+  // Order numbers are applied locally at once, so the list reorders on click; the
+  // writes run one after another so rapid moves reach the database in order.
+  const rankWrites = useRef(Promise.resolve());
+  const saveRanks = useCallback((rows: Array<{ doi: string; reading_rank: number }>) => {
+    const client = supabase;
+    if (!client || !rows.length) return;
+    setEdits((current) => ({ ...current, ...Object.fromEntries(rows.map((row) => [row.doi, { ...(current[row.doi] ?? blankEdit(row.doi)), reading_rank: row.reading_rank }])) }));
+    rankWrites.current = rankWrites.current.then(async () => {
+      const { error } = await client.from("paper_edits").upsert(rows, { onConflict: "doi" });
+      setSaveFailed(Boolean(error));
+      // Reload on failure, so the list shows what is actually stored.
+      if (error) setAttempt((current) => current + 1);
+    });
   }, []);
 
   /** Saves a note unless someone else saved it after `baseAt`; `force` overwrites anyway. */
