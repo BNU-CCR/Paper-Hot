@@ -1,27 +1,40 @@
 {
   "topic_id": "topic_17c37711",
-  "label": "人工智能治理与专业传播伦理",
-  "description": "关注人工智能在公共关系等传播实践中的规范、采纳与信任，并考察事实核查者对人工智能知识权威的审视。",
-  "why_hot": "近30天日均发表速度约为此前150天的0.43倍，近期活动降温。",
-  "hot_score": 41,
-  "growth": -0.595,
-  "growth_rate": -0.595,
-  "recent_rate": 0.1,
-  "baseline_rate": 0.2467,
-  "recent_count": 3,
-  "baseline_count": 37,
-  "total_count": 40,
-  "journal_count": 10,
+  "label": "人工智能应用中的信任与治理",
+  "description": "关注公众对人工智能生成内容与自动化决策的信任，以及专业规范、伦理指南和治理机制。",
+  "why_hot": "近30天日均发表速度约为此前150天的0.6倍，研究活动降温。",
+  "hot_score": 46,
+  "growth": -0.39,
+  "growth_rate": -0.39,
+  "recent_rate": 0.1667,
+  "baseline_rate": 0.2733,
+  "recent_count": 5,
+  "baseline_count": 41,
+  "total_count": 46,
+  "journal_count": 12,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
     "artificial intelligence",
+    "trust",
     "AI governance",
-    "public relations",
-    "professional guidelines",
-    "epistemic authority"
+    "professional guidelines"
   ],
   "papers": [
+    {
+      "id": 2373,
+      "title": "Trusting the algorithm: exploring customer perceptions of AI-generated advertising content",
+      "journal": "International Journal of Mobile Communications",
+      "published_date": "2026-12-16",
+      "summary": "探讨消费者对由人工智能生成的广告内容的信任与感知。"
+    },
+    {
+      "id": 2353,
+      "title": "When algorithms govern: experimental evidence on AI administrative decisions and public trust in government",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-12-12",
+      "summary": "基于中国499名参与者的情境实验，考察AI行政审批及其感知能动性、透明度和程序公正如何影响公众对政府的信任。感知能动性是主要中介路径，审批结果和服务场景未显著调节相关关系。"
+    },
     {
       "id": 2322,
       "title": "Regulating Artificial Intelligence Use in Public Relations: A Case Study of Publicly Available English-Language Professional Guidelines",
@@ -177,6 +190,13 @@
       "summary": "通过实验操纵AI/人类/无署名标签、情绪化程度与叙事视角，考察AI撰写的抑郁症叙事能否通过认同降低污名化，发现各变量间存在有条件的调节中介关系。"
     },
     {
+      "id": 2037,
+      "title": "Modeling Civic Engagement in the Age of AI: A Communication Mediation Approach to AI News, Multifaceted Trust, and Participation in a Two-Wave Panel Study",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-09-14",
+      "summary": "基于美国成年人两波面板数据，运用 O-S-R-O-R 框架，考察 AI 相关新闻消费（电视、报纸、网站、社交媒体）如何经人际讨论与对 AI 生成新闻、传统媒体及机构的多元信任，影响 AI 相关线下公民参与，发现选择性传播路径。"
+    },
+    {
       "id": 2023,
       "title": "Examining the Mediating Effects of Mutuality and Openness in the Adoption of Generative Artificial Intelligence in Public Relations Practice: A Predictive PLS-SEM Approach",
       "journal": "International Journal of Strategic Communication",
@@ -205,11 +225,25 @@
       "summary": "实验研究社交媒体暴露于身份标签如何激活温暖和能力刻板印象及情绪反应，基于刻板印象内容模型。"
     },
     {
+      "id": 1954,
+      "title": "Toward inclusive online safety: evaluating the role of intersectionality on online abuse in the United Kingdom",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-17",
+      "summary": "论文评估交叉性因素在英国在线滥用中的作用，旨在促进包容性在线安全，可能采用数据驱动方法分析网络言论。"
+    },
+    {
       "id": 1945,
       "title": "From Ally – Enemy Conflict to Emotional Communion: Exploring an Attitudinal Ambivalence Toward Emotional Artificial Intelligence",
       "journal": "Journal of Broadcasting & Electronic Media",
       "published_date": "2026-08-11",
       "summary": "基于911名中国用户调查，探究感知情感能力通过自我披露影响对对话AI的态度矛盾，并提出情感共融效应。"
+    },
+    {
+      "id": 1898,
+      "title": "Corporate digital responsibility: what drives public expectations towards companies’ role in the digital society?",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-07",
+      "summary": "研究公众对企业数字责任角色的期望，探讨企业在数字社会中的责任认知，但缺乏具体方法与数据信息。"
     },
     {
       "id": 4,
@@ -259,6 +293,13 @@
       "journal": "Social Media + Society",
       "published_date": "2026-07-01",
       "summary": "基于关系辩证理论与符号学，考察103名青年与社交机器人的首次互动，揭示在场与缺席等辩证张力，强调机器人作为交流基础设施的作用。"
+    },
+    {
+      "id": 2022,
+      "title": "Constructing Online Harms: How “Trust and Safety” Translates Safety Into Risk",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "通过对42位“信任与安全”从业者的访谈及行业论坛观察，作者揭示平台内部如何将用户伤害建构为可操作的公司风险（法律责任、声誉、营收），并描述其倡导者定位、风险转译与行业展演三重机制。"
     },
     {
       "id": 402,

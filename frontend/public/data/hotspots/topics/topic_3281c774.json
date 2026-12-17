@@ -1,27 +1,33 @@
 {
   "topic_id": "topic_3281c774",
-  "label": "政治信任与平台治理回应",
-  "description": "研究政治意识形态和政府信任如何关联公众对人工智能监控的支持，并考察平台所有权变动对协作贡献者的差异影响。",
-  "why_hot": "近30天日均发表速度约为此前150天的0.65倍，近期活动降温。",
-  "hot_score": 37,
-  "growth": -0.565,
-  "growth_rate": -0.565,
-  "recent_rate": 0.0667,
+  "label": "平台互动、政治信任与人工智能",
+  "description": "研究直播平台互动与价值共创，并探讨政治意识形态、政府信任如何影响公众对人工智能监控的支持。",
+  "why_hot": "近30天日均发表速度约为此前150天的1.3倍，研究活动略有升温。",
+  "hot_score": 52,
+  "growth": -0.13,
+  "growth_rate": -0.13,
+  "recent_rate": 0.1333,
   "baseline_rate": 0.1533,
-  "recent_count": 2,
+  "recent_count": 4,
   "baseline_count": 23,
-  "total_count": 25,
-  "journal_count": 9,
+  "total_count": 27,
+  "journal_count": 11,
   "lineage_status": "continued",
-  "status": "emerging",
+  "status": "hot",
   "keywords": [
-    "political ideology",
+    "social presence",
+    "platform interaction",
     "government trust",
-    "AI surveillance",
-    "platform governance",
-    "peer production"
+    "AI surveillance"
   ],
   "papers": [
+    {
+      "id": 2374,
+      "title": "When interaction fails: the dominant role of social presence in value co-creation on live-streaming platforms",
+      "journal": "International Journal of Mobile Communications",
+      "published_date": "2026-12-16",
+      "summary": "论文探讨直播平台中互动失效时，社会临场感在价值共创中的作用；摘要缺失，无法确认具体研究设计。"
+    },
     {
       "id": 2305,
       "title": "When ideology meets trust: political ideology, government trust, and public support for AI surveillance",
@@ -35,6 +41,20 @@
       "journal": "Human Communication Research",
       "published_date": "2026-12-01",
       "summary": "以微软收购GitHub为准实验，追踪超12万活跃用户和2亿活动，发现平台所有权变更降低用户参与，且内在导向贡献者下降更明显，外在导向者反应较弱。"
+    },
+    {
+      "id": 2261,
+      "title": "The Hype Versus the Reality of Generative AI in Elections: The Case of the 2024 Indian Elections",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-11-20",
+      "summary": "研究采集印度6000余个WhatsApp群组超550万条消息，检测生成式AI内容占比并分类，发现AI主要用于礼仪性图像生产而非深度伪造欺骗，挑战AI威胁选举的炒作。"
+    },
+    {
+      "id": 2214,
+      "title": "Synthetic humanitarianism and algorithmic witnessing: generative AI and the politics of humanitarian representation",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-10-28",
+      "summary": "文章提出“合成人道主义”与“算法见证”概念，分析2022至2025年间13个生成式AI图像用于人道传播的案例，批判其延续殖民与提取逻辑并削弱受影响社群的表征参与。"
     },
     {
       "id": 2199,
@@ -58,6 +78,27 @@
       "summary": "论文考察西班牙公众对AI统治（算法权威）的支持度，以相对剥夺感与等级观念作为解释变量，属AI政治合法性与公众态度的实证研究。"
     },
     {
+      "id": 2108,
+      "title": "Skewed toward uniformity? Investigating algorithmic stereotyping and amplification in AI-generated images",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-10-01",
+      "summary": "该研究以Draw-a-Scientist框架审计DALL·E 3生成的科学家图像，对比Google Images，通过16项刻板印象指标与潜类别分析识别六类刻板呈现模式，发现DALL·E强化了刻板印象并造成'认知窄化'，讨论算法可见性及缓解策略。"
+    },
+    {
+      "id": 2129,
+      "title": "Seeing Is Believing? Most People Struggle to Detect AI-Generated Images",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "通过预注册调查实验，检验人们辨别AI生成图像与真实照片的能力。发现人们平均仅相当于随机猜测，仅25岁以下年轻人、分析型思维者及AI熟练用户表现较好，且图像情境不影响辨别信心。"
+    },
+    {
+      "id": 2063,
+      "title": "Perceptions of artificial intelligence bias and gender inclusivity: toward a gendered divergence",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-09-22",
+      "summary": "论文考察公众对人工智能偏见的感知及其与性别包容性态度的关系，提出性别分化（gendered divergence）的分析视角，探讨不同性别群体在AI偏见认知上的差异及其传播意涵。"
+    },
+    {
       "id": 2069,
       "title": "AI for democratic participation? Citizens’ perceptions of problems in online participation processes and AI-based solutions",
       "journal": "Journal of Information Technology & Politics",
@@ -72,11 +113,11 @@
       "summary": "基于美国全国在线调查（N=521），考察党派新闻接触如何经由政府与AI社群信任、感知收益及焦虑间接影响公众对AI发展的支持，并检验政治意识形态的调节作用。"
     },
     {
-      "id": 2037,
-      "title": "Modeling Civic Engagement in the Age of AI: A Communication Mediation Approach to AI News, Multifaceted Trust, and Participation in a Two-Wave Panel Study",
-      "journal": "The International Journal of Press/Politics",
-      "published_date": "2026-09-14",
-      "summary": "基于美国成年人两波面板数据，运用 O-S-R-O-R 框架，考察 AI 相关新闻消费（电视、报纸、网站、社交媒体）如何经人际讨论与对 AI 生成新闻、传统媒体及机构的多元信任，影响 AI 相关线下公民参与，发现选择性传播路径。"
+      "id": 1979,
+      "title": "Digital ID as surreptitious experimentation in the humanitarian-tech industry: an ethnography of a biometric pilot in a refugee camp in the Thailand-Myanmar border",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-09-03",
+      "summary": "通过18个月民族志研究，分析泰国-缅甸边境难民营中数字ID试点如何作为隐秘实验实施，揭示其缺乏知情同意、加剧权力不对称，并延续殖民逻辑。"
     },
     {
       "id": 1993,
@@ -84,13 +125,6 @@
       "journal": "Journal of Information Technology & Politics",
       "published_date": "2026-08-28",
       "summary": "研究NGO在土耳其可持续性话语中如何针对不同利益相关者调整传播，结合社交网络与情感分析8万余条推文。"
-    },
-    {
-      "id": 1983,
-      "title": "When politics shapes technology adoption: a cross-national study of chatbot acceptance",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-08-23",
-      "summary": "基于四国调查，研究政治价值观、国家来源等对聊天机器人接受度的影响，验证TAM/UTAUT模型并发现政治感知作用。"
     },
     {
       "id": 1931,
@@ -107,18 +141,18 @@
       "summary": "通过Kiwi Farms案例提出'replatformization'概念，分析另类平台如何在市场治理下通过社会、技术、组织策略规避去平台化，并揭示其扩展机制。"
     },
     {
-      "id": 14,
-      "title": "Feeling Informed and Feeling Heard: Recommender Systems Usage and Political Efficacy",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-07-29",
-      "summary": "基于荷兰样本（N=2930），分析推荐系统使用与政治内外部效能的关系，发现频繁使用通过感知信息接触和观点一致影响效能。"
-    },
-    {
       "id": 243,
       "title": "Navigating the hybrid media landscape? Danish green NGOs’ use of digital platforms for internal and external communication",
       "journal": "Journal of Information Technology & Politics",
       "published_date": "2026-07-27",
       "summary": "探讨20个丹麦绿色NGO在混合媒体环境中对数字平台的内外沟通使用，发现其平台偏好相似但策略不同，外部以受众为导向，内部采用工具拼凑，Facebook占据核心但存在依赖悖论。"
+    },
+    {
+      "id": 246,
+      "title": "Digital transformation and contested sovereignty in humanitarian action",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-23",
+      "summary": "研究人道主义组织数字化转型对主权和治理的影响，通过内容分析和调查揭示数字效率话语与治理关切的张力。"
     },
     {
       "id": 65,
@@ -133,13 +167,6 @@
       "journal": "Information Communication & Society",
       "published_date": "2026-07-07",
       "summary": "基于访谈和社交媒体语料，探讨中国数据限速如何作为速度分配机制治理数字公民身份，提出以可用最低速度定义数字不平等。"
-    },
-    {
-      "id": 613,
-      "title": "Exploring the forces driving ChatGPT diffusion on X: An integrated theoretical perspective",
-      "journal": "Global Media and Communication",
-      "published_date": "2026-07-02",
-      "summary": "该研究基于媒体效果与创新扩散理论，分析X平台上推动ChatGPT扩散的关键因素，发现感知有用性讨论多于政府监管，正面和中性情绪主导。"
     },
     {
       "id": 71,
@@ -177,25 +204,11 @@
       "summary": "基于台湾环保NGO与公民科技社群合作的案例，探讨环境数据行动主义中NGO作为公民数据中介的角色，提出数据正义的实践理论。"
     },
     {
-      "id": 254,
-      "title": "Trust in ChatGPT for political information consumption: the roles of use, perceived threat, and political ideology",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-06-26",
-      "summary": "探讨ChatGPT使用频率、对大语言模型的威胁感知及政治意识形态如何影响用户对ChatGPT用于政治信息消费的信任，发现使用与信任正相关，威胁感知负相关，且存在交互效应。"
-    },
-    {
       "id": 405,
       "title": "AI as “Artificial Immigrants”? A Content Analysis of the U.S. News Media Framing of AI Threats",
       "journal": "Journal of Broadcasting & Electronic Media",
       "published_date": "2026-06-26",
       "summary": "分析美国四家媒体1005篇报道，探讨AI被视为“人工移民”的威胁框架，发现现实威胁强调多于象征威胁，技术报道偏向现实框架。"
-    },
-    {
-      "id": 81,
-      "title": "Italians’ attitudes towards AI: how technology issues travel across social conversation",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-06-17",
-      "summary": "基于2023-2024年意大利全国调查，分析公众对AI的信息获取、工具使用及态度差异，发现知识鸿沟和情境依赖，呈现批判性矛盾心态，强调多元公众参与治理。"
     }
   ],
   "paper_edges": []

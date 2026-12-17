@@ -1,27 +1,61 @@
 {
   "topic_id": "topic_15d0f24a",
-  "label": "算法新闻与生成式人工智能的信任判断",
-  "description": "研究算法推荐新闻及生成式人工智能信息的来源识别、可信度与信任形成，涉及健康纠错、事实核查和选举传播。",
-  "why_hot": "近30天日均发表速度约为此前150天的1.19倍，近期活动温和升温。",
-  "hot_score": 72,
-  "growth": 0.19,
-  "growth_rate": 0.19,
-  "recent_rate": 0.1667,
-  "baseline_rate": 0.14,
-  "recent_count": 5,
-  "baseline_count": 21,
-  "total_count": 26,
-  "journal_count": 8,
+  "label": "社交媒体中的信息信任与受众影响",
+  "description": "关注媒介怀疑、新闻来源识别与算法推荐如何影响信息消费和核验，并考察平台内容对受众态度的影响。",
+  "why_hot": "近30天日均发表速度约为此前150天的1.0倍，研究活动基本持平。",
+  "hot_score": 69,
+  "growth": 0.023,
+  "growth_rate": 0.023,
+  "recent_rate": 0.3,
+  "baseline_rate": 0.2933,
+  "recent_count": 9,
+  "baseline_count": 44,
+  "total_count": 53,
+  "journal_count": 12,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
+    "media skepticism",
+    "information verification",
     "algorithmic news",
-    "generative AI",
-    "source credibility",
-    "trust",
-    "fact-checking"
+    "audience effects"
   ],
   "papers": [
+    {
+      "id": 2357,
+      "title": "‘You have to piece together what the truth is’: how media skepticism shapes information consumption and verification online",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-12-15",
+      "summary": "研究新闻不信任与政治意识形态如何影响在线信息消费和核验行为，结合调查、访谈与行为追踪数据，发现不信任与保守派的信息选择及核验规范相关。"
+    },
+    {
+      "id": 2369,
+      "title": "When Virality Backfires: Effects of CSR Timing and Crowd Endorsement on Perceived Metric Trustworthiness and Consumer Responses in a Crisis",
+      "journal": "International Journal of Strategic Communication",
+      "published_date": "2026-12-15",
+      "summary": "研究危机情境下企业社会责任传播的时机与社交媒体群体背书线索如何影响受众对互动指标可信度的感知及其对企业的态度，发现高背书可能降低指标可信度，且效果因传播时机而异。"
+    },
+    {
+      "id": 2348,
+      "title": "Platforms or content? How social media shapes adolescents’ acceptance of discrimination",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-12-10",
+      "summary": "论文探讨社交媒体平台或内容如何影响青少年对歧视的接受度，属于社交媒体效果研究，但缺少摘要与方法信息。"
+    },
+    {
+      "id": 2339,
+      "title": "Stereotypes of Americans and American Society on Chinese Social Media: A Content Analysis of RedNote Users’ Posts",
+      "journal": "Journal of Language and Social Psychology",
+      "published_date": "2026-12-09",
+      "summary": "对小红书美国TikTok难民帖子下571条评论进行内容分析，考察中国用户对美国人与美国社会的刻板印象类型及表达层次。"
+    },
+    {
+      "id": 2340,
+      "title": "(Re)Assessing Bias in Group Access to the News Media: From Appearances to Voice",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-12-08",
+      "summary": "论文从200万篇澳大利亚新闻中程序化提取近1600个利益集团的提及与直接发言，比较“出现”与“发声”两类媒体访问，发现发声层面偏差更明显，揭示资源型经济行为体的双重优势。"
+    },
     {
       "id": 2321,
       "title": "Navigating trust in algorithmically recommended news: the mediating effects of perceived news source recognition and perceived news problem severity",
@@ -44,11 +78,11 @@
       "summary": "通过两项研究（N=2,996）让用户浏览模拟平台SocialPulse，检验既有Facebook、Twitter、Reddit使用习惯是否迁移到新在线环境中的点赞、点踩和推荐行为。"
     },
     {
-      "id": 2261,
-      "title": "The Hype Versus the Reality of Generative AI in Elections: The Case of the 2024 Indian Elections",
-      "journal": "The International Journal of Press/Politics",
-      "published_date": "2026-11-20",
-      "summary": "研究采集印度6000余个WhatsApp群组超550万条消息，检测生成式AI内容占比并分类，发现AI主要用于礼仪性图像生产而非深度伪造欺骗，挑战AI威胁选举的炒作。"
+      "id": 2284,
+      "title": "Self-reports vs. web-browsing: a multiverse analysis of media use comparison regarding timeframe, media use types, and web-browsing data pre-processing strategies",
+      "journal": "Communication Methods and Measures",
+      "published_date": "2026-11-26",
+      "summary": "研究基于德国成人样本（N=445，逾80万次网页访问）的问卷与网页浏览并行数据，用多宇宙分析检验不同自我报告测量、媒介使用类别及浏览数据处理策略如何影响两类数据的一致性，发现相关普遍较弱（平均r=.27），认为偏差源于测量本身。"
     },
     {
       "id": 2258,
@@ -58,13 +92,6 @@
       "summary": "通过3×2在线实验考察AI事实核查中赞助方与训练数据两层来源线索对专业性、可信赖性、善意感知及信念纠正的影响，发现训练数据微调提升专业性感知，但无间接信念纠正效应。"
     },
     {
-      "id": 2249,
-      "title": "AI governance, disinformation, and democratic resilience: mapping the 2019–2025 literature and developing a Taiwan-informed framework",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-11-12",
-      "summary": "研究以2019–2025年211篇文献构建语料，做文献计量图谱，识别AI、虚假信息、深度伪造、平台与信任的交叉，并结合台湾证据综合，提出民主韧性的瓶颈框架，强调验证、问责与学习接口的衔接。"
-    },
-    {
       "id": 2244,
       "title": "Foreign Faces in the False: Immigrant-Targeting False Posts on Social Media and Their Impact on Immigrant Perceptions",
       "journal": "Communication Research",
@@ -72,18 +99,25 @@
       "summary": "研究美国社交媒体上针对移民的虚假帖子：分析PolitiFact数据的内容特征，并通过实验检验媒体框架与事实核查标签对移民感知的影响。"
     },
     {
-      "id": 2159,
-      "title": "Two Paths of Conversation: How Stories and Statistics are Associated With Community Engagement in Online Debate Surrounding Vaccine Science Skeptical Content",
-      "journal": "Communication Research",
-      "published_date": "2026-10-17",
-      "summary": "该研究基于Reddit r/DebateVaccines大规模数据，结合LLM辅助观察分析，考察叙事与统计证据如何关联疫苗科学怀疑内容的社区参与和对话演化。"
+      "id": 2240,
+      "title": "Morale in Political Campaigning: Are Political Candidates’ Moral Concerns Coherent with Their Campaign Rhetoric?",
+      "journal": "Political Communication",
+      "published_date": "2026-11-09",
+      "summary": "研究结合德国州选举候选人调查与其Meta帖子，通过众包标注和Transformer模型预测道德标签，检验候选人道德信念与竞选修辞的一致性及党派差异。"
     },
     {
-      "id": 2164,
-      "title": "Real versus AI-generated war videos: comparative effects on viewer attitudes, emotional arousal, and behavioral intentions",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-10-14",
-      "summary": "研究通过随机实验比较真实与AI生成战争视频对社交媒体用户感知真实性、信任、情绪唤醒、态度及行为意向的影响。"
+      "id": 2239,
+      "title": "Too Much, Too Little, or Just Right? Identity Processes and Motivations Explain Everyday Evaluations of Time Spent on Social Media",
+      "journal": "Communication Research",
+      "published_date": "2026-11-08",
+      "summary": "研究探讨新兴成年人对社交媒体使用时间的评价如何与身份发展差异及身份相关使用动机相关，基于纵向田野研究数据发现平衡感知取决于使用是否契合身份需求。"
+    },
+    {
+      "id": 2156,
+      "title": "Evolution of Crisis Communication: Exploring Organizational Perceptions and Social Media Adoption in Vietnam’s Dynamic Digital Landscape",
+      "journal": "International Journal of Strategic Communication",
+      "published_date": "2026-10-13",
+      "summary": "论文比较2018与2023年越南公共关系从业者的访谈数据，探讨社交媒体在危机传播中角色的演变，结合创新扩散理论分析媒体特征与文化因素对社交媒体采纳的影响，聚焦非西方快速数字化转型情境。"
     },
     {
       "id": 2148,
@@ -100,18 +134,11 @@
       "summary": "该文对2020—2025年65项移民语境下社交媒体效果研究进行范围综述，基于差异易感性模型分析内容类型、样本特征、效果类型及中介调节因素，发现宿主群体量化研究与移民群体质性研究相互脱节，呼吁整合性研究。"
     },
     {
-      "id": 2108,
-      "title": "Skewed toward uniformity? Investigating algorithmic stereotyping and amplification in AI-generated images",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-10-01",
-      "summary": "该研究以Draw-a-Scientist框架审计DALL·E 3生成的科学家图像，对比Google Images，通过16项刻板印象指标与潜类别分析识别六类刻板呈现模式，发现DALL·E强化了刻板印象并造成'认知窄化'，讨论算法可见性及缓解策略。"
-    },
-    {
-      "id": 2129,
-      "title": "Seeing Is Believing? Most People Struggle to Detect AI-Generated Images",
+      "id": 2167,
+      "title": "Social Media Platform Repertoires in Everyday Life: Measuring Social Media Use With Passive Metering",
       "journal": "Social Media + Society",
       "published_date": "2026-10-01",
-      "summary": "通过预注册调查实验，检验人们辨别AI生成图像与真实照片的能力。发现人们平均仅相当于随机猜测，仅25岁以下年轻人、分析型思维者及AI熟练用户表现较好，且图像情境不影响辨别信心。"
+      "summary": "研究对1457名意大利成年人进行6周手机与电脑被动计量，量化Facebook、Instagram、TikTok、YouTube、Twitter/X的使用时间及社会人口差异。发现Facebook与YouTube占近四分之三使用时长，超90%为App端使用，年龄是最强预测因素。"
     },
     {
       "id": 2201,
@@ -128,6 +155,20 @@
       "summary": "论文结合7天日记调查与Twitter计算痕迹，分析算法策展信息线索如何影响感知算法响应性及其社交连接结果。"
     },
     {
+      "id": 2276,
+      "title": "Managing Visibility in the Gray Zone: Quasi-Visibility and the Relational Practice of Algorithmic Resistance",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "文章提出“准可见性”概念，基于2093条微博文本分析与“裸童”事件参与观察，探讨用户在灰色地带中通过空间、话语和关系实践管理算法可见性并展开抵抗。"
+    },
+    {
+      "id": 2288,
+      "title": "Digital Migration and Cross-Cultural Adaptation: #CatTax Culture as a Bridge for TikTok Refugees on Rednote",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "研究TikTok被禁后美国用户迁移至小红书，以#CatTax现象分析其跨文化适应策略，发现用户通过分享猫图、混合语言和文化符号融入社区并改变互动礼仪。"
+    },
+    {
       "id": 2062,
       "title": "Where belief is filtered: how truthfulness and source credibility shape trust, skepticism, and worry in vaccine communication",
       "journal": "Information Communication & Society",
@@ -135,11 +176,81 @@
       "summary": "通过 2×2 被试间实验（N=210）考察社交媒体癌症疫苗信息的真假、来源可信度与欺骗识别自我效能如何影响信任、怀疑与担忧，发现真信息提升信任、来源可信度放大该效应，而欺骗识别信心反而增强怀疑。"
     },
     {
-      "id": 2063,
-      "title": "Perceptions of artificial intelligence bias and gender inclusivity: toward a gendered divergence",
+      "id": 1977,
+      "title": "Less Effort to Believe and More Effort to Disbelieve: Examining the Interplay between News-Finds-Me and Affective Polarization in Political Fake News Susceptibility in the United States",
+      "journal": "Communication Research",
+      "published_date": "2026-08-26",
+      "summary": "通过调查719名美国成年人，结合反应时数据，研究News-Finds-Me与情感极化对政治假新闻易感性的交互影响，发现处理精力差异。"
+    },
+    {
+      "id": 1985,
+      "title": "Incivility Among Politicians: Driven by Rational Minds or Personal Drives?",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-08-26",
+      "summary": "研究探讨政治人物不文明话语受理性因素与个人特质影响，整合精英调查、个体特质测量及社交媒体沟通观察，在比利时进行检验。"
+    },
+    {
+      "id": 1983,
+      "title": "When politics shapes technology adoption: a cross-national study of chatbot acceptance",
       "journal": "Information Communication & Society",
-      "published_date": "2026-09-22",
-      "summary": "论文考察公众对人工智能偏见的感知及其与性别包容性态度的关系，提出性别分化（gendered divergence）的分析视角，探讨不同性别群体在AI偏见认知上的差异及其传播意涵。"
+      "published_date": "2026-08-23",
+      "summary": "基于四国调查，研究政治价值观、国家来源等对聊天机器人接受度的影响，验证TAM/UTAUT模型并发现政治感知作用。"
+    },
+    {
+      "id": 1961,
+      "title": "Rethinking Assumptions About Moral Content Selection: Moral-Emotional Content May Be Less Appealing Than Assumed",
+      "journal": "Political Communication",
+      "published_date": "2026-08-21",
+      "summary": "通过三个预注册研究考察用户是否主动选择道德情感内容，发现人们并不偏好此类信息，对既有传播研究提出补充。"
+    },
+    {
+      "id": 1952,
+      "title": "Generational warfare online? Social media use and intergroup attitudes in a national survey",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-20",
+      "summary": "利用美国全国调查数据（n=1,221），检验社交媒体使用与代际态度关联，发现总体关联微弱，平台特异性影响有限，讨论极端话语的可见性机制。"
+    },
+    {
+      "id": 1966,
+      "title": "Hierarchical barriers: how media-flow networks reproduce inequality on X",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-08-20",
+      "summary": "研究通过分析X上223家媒体及15613个账户的互动网络，运用ERGM揭示媒体间关系性可见性在国家地位层级间的等级性障碍，探讨平台化数字不平等。"
+    },
+    {
+      "id": 1959,
+      "title": "How Recipients Compose Their News Sources Online: Utilizing Tracking Data to Investigate Digital News Media Repertoires",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-08-18",
+      "summary": "基于805名德国受访者11周的行为追踪数据，通过潜在类别分析识别出八种数字新闻媒体使用模式，并比较其话题、多样性等差异。"
+    },
+    {
+      "id": 1903,
+      "title": "The Knowledge Gap in a High-Choice Media Environment: Experimental Evidence from Online Search",
+      "journal": "Political Communication",
+      "published_date": "2026-08-06",
+      "summary": "通过在线搜索实验探究高选择媒体环境中的知识差距，属于政治传播与数字媒介交叉研究。"
+    },
+    {
+      "id": 14,
+      "title": "Feeling Informed and Feeling Heard: Recommender Systems Usage and Political Efficacy",
+      "journal": "Journal of Broadcasting & Electronic Media",
+      "published_date": "2026-07-29",
+      "summary": "基于荷兰样本（N=2930），分析推荐系统使用与政治内外部效能的关系，发现频繁使用通过感知信息接触和观点一致影响效能。"
+    },
+    {
+      "id": 242,
+      "title": "Search engines in polarized media environment: auditing political information curation on Google and Bing prior to 2024 US elections",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-28",
+      "summary": "该研究在2024年美国大选前审计Google和Bing的搜索结果，分析查询主题、用户位置和时间对政治信息偏向的影响，发现两大引擎优先呈现左倾媒体，且不同主题下意识形态偏向程度不同。"
+    },
+    {
+      "id": 13,
+      "title": "Social media, social identity, and the construction of perceived gender conflict: evidence from a national survey in South Korea",
+      "journal": "Asian Journal of Communication",
+      "published_date": "2026-07-27",
+      "summary": "基于韩国社会融合调查数据，分析通讯应用、视频平台和SNS使用与感知性别冲突的关系，并考察年龄、教育和政治倾向的调节作用。"
     },
     {
       "id": 394,
@@ -156,11 +267,60 @@
       "summary": "研究评估2022年美国中期选举期间政治事实核查的局限性，发现其覆盖不足、发布滞后、在党派社群中传播受限，并反驳党派偏见假设。"
     },
     {
+      "id": 395,
+      "title": "Tactics of the Weak: Digital Resistance and Identity Reconstruction of TikTok Refugees on RedNote",
+      "journal": "Journal of Broadcasting & Electronic Media",
+      "published_date": "2026-07-19",
+      "summary": "研究美国TikTok用户迁移至RedNote后的数字抵抗策略，基于de Certeau理论分析426个视频，总结情感动员、狂欢表演和基础设施抵抗三种战术。"
+    },
+    {
+      "id": 61,
+      "title": "Media effects, selection effects, or no effects? A longitudinal analysis of the relationship between media use and misperceptions",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-07-17",
+      "summary": "论文通过纵向数据分析媒体使用与错误认知的关系，探讨媒体效应与选择效应，但未说明计算方法。"
+    },
+    {
+      "id": 248,
+      "title": "“TikTok refugees”: motivations and political correlates of international platform migration",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-13",
+      "summary": "探讨国际用户从TikTok迁移至其他平台的动机及其政治相关因素，属于社交媒体平台与政治传播交叉研究。"
+    },
+    {
       "id": 398,
       "title": "Explaining AI-Generated News: How Explanation Strategies and Machine Heuristic Influence Perceived Credibility",
       "journal": "Journal of Broadcasting & Electronic Media",
       "published_date": "2026-07-12",
       "summary": "通过2x4被试间实验，考察不同解释策略（开发者、程序、组合、无）对AI生成新闻可信度的影响，发现程序性和组合解释提升可信度，且机器启发式起中介作用。"
+    },
+    {
+      "id": 211,
+      "title": "Does the Method Affect the Outcome? How Measures of Partisan Slant of Media Outlets and Affective Polarization Drive Results About Polarization in the United States",
+      "journal": "Political Communication",
+      "published_date": "2026-07-05",
+      "summary": "基于2020年美国大选调查数据，系统检验测量党派媒体倾向和极化的不同方法如何影响研究结果，通过504种操作化方式的规范曲线分析发现方法选择显著影响关系强度。"
+    },
+    {
+      "id": 613,
+      "title": "Exploring the forces driving ChatGPT diffusion on X: An integrated theoretical perspective",
+      "journal": "Global Media and Communication",
+      "published_date": "2026-07-02",
+      "summary": "该研究基于媒体效果与创新扩散理论，分析X平台上推动ChatGPT扩散的关键因素，发现感知有用性讨论多于政府监管，正面和中性情绪主导。"
+    },
+    {
+      "id": 282,
+      "title": "Navigating, Selecting, and Engaging: A Multi-Method Study of Social Media Information Use Practices Among Older Adults",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "通过观察和访谈研究60岁以上德国老年人如何使用Facebook和Instagram进行信息导航、选择与参与，发现其信息实践多样且存在被动倾向，受媒体社会化影响。"
+    },
+    {
+      "id": 284,
+      "title": "When Herstory Goes Viral: Popular Resistance in the State-Platform Nexus in China",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "论文基于对抖音的数字化田野调查，提出“流行抵抗”概念，分析女性主义内容在平台与国家的双重结构下如何获得可见性并受制于算法与政治商业逻辑。"
     },
     {
       "id": 286,
@@ -170,11 +330,25 @@
       "summary": "通过肯尼亚7000人调查实验，考察社交评论对政治深度伪造效果的影响，发现质疑评论可部分恢复政治家支持，且党派偏见影响判断，强调集体意义建构的作用。"
     },
     {
+      "id": 1904,
+      "title": "Revisiting the Communication Mediation Model in the Age of Social Media: Longitudinal Evidence From Climate Misinformation Responses in China",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "基于中国三波面板调查，检验社交媒体时代传播中介模型，发现媒体关注通过人际讨论影响气候错误信息纠正行为，且具有同时性。"
+    },
+    {
       "id": 1907,
       "title": "Unpacking the Relationship Between Algorithmic Literacy and Misinformation: A Multidimensional Approach Using Two Sequential Studies",
       "journal": "Social Media + Society",
       "published_date": "2026-07-01",
       "summary": "基于智利两项概率调查，分析算法素养的认知与行为维度对错误信息接触、分享和知识的影响，发现认知维度关联更强。"
+    },
+    {
+      "id": 1994,
+      "title": "“Fairness Labels” in Feeds: Process Disclosures, Provenance, and User Choice Among Short‑Video Creators in Mainland China",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "通过移动在线实验，研究面向中国短视频创作者的公平性披露对感知程序正义、分配公平及合法性的影响。"
     },
     {
       "id": 2103,
@@ -184,6 +358,20 @@
       "summary": "论文通过两项实验考察TikTok用户对猴痘相关信息视频的感知，测试信源类型（记者vs网红）与信息真伪的影响，并评估横幅标签、贴片视频、点击警告三种虚假信息干预的效果及心理逆反的中介作用。"
     },
     {
+      "id": 29,
+      "title": "Partisanship in Context: The (A)symmetric Influence of Local Newspaper Availability and Selective Exposure on Political Misperceptions in the U.S.",
+      "journal": "Communication Research",
+      "published_date": "2026-06-29",
+      "summary": "利用准实验设计，比较有无本地报纸的县域居民，发现缺乏本地报纸减少主流媒体使用，加剧自由派选择性接触，并影响两党虚假信息信念。"
+    },
+    {
+      "id": 253,
+      "title": "No time or tech for online news: How social and digital inequalities contribute to gender gaps in online news consumption",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-06-29",
+      "summary": "研究结合英国和巴西的调查数据与浏览器/App被动跟踪数据，分析数字素养、技术问题、经济不安全感和照料时间等社会不平等指标如何中介性别与新闻消费的关系，发现女性新闻消费更少且选择性回避更多。"
+    },
+    {
       "id": 403,
       "title": "Citation Choices in AI-Generated Fact-Checking: Perceptual Outcomes and Corrective Effectiveness in Political Fake News",
       "journal": "Journal of Broadcasting & Electronic Media",
@@ -191,18 +379,18 @@
       "summary": "通过2x3在线实验(N=682)考察AI事实核查中，假新闻党派一致性与引用来源一致性如何共同影响信念纠正和感知，发现同向配置（用内群体来源辟谣内群体假新闻）效果最佳，强调来源引用和期望机制的作用。"
     },
     {
+      "id": 254,
+      "title": "Trust in ChatGPT for political information consumption: the roles of use, perceived threat, and political ideology",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-06-26",
+      "summary": "探讨ChatGPT使用频率、对大语言模型的威胁感知及政治意识形态如何影响用户对ChatGPT用于政治信息消费的信任，发现使用与信任正相关，威胁感知负相关，且存在交互效应。"
+    },
+    {
       "id": 79,
       "title": "Inaccuracies, omissions, and bullshit: 2024 U.S. elections through the eyes of ChatGPT",
       "journal": "Information Communication & Society",
       "published_date": "2026-06-22",
       "summary": "通过审计ChatGPT-4o mini在2024年美国大选前的输出，发现其存在不准确、遗漏和胡扯等问题，提出从 curative governance 到 generative governance 的转变，揭示生成式AI对民主信息环境的潜在危害。"
-    },
-    {
-      "id": 410,
-      "title": "Algorithmized Teenagers in the Age of Artificial Intelligence: Information Cocoons, Algorithmic Literacy, and Media Literacy",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-06-16",
-      "summary": "基于美国437名青少年全国调查，考察算法新闻消费与算法素养对新闻认知、动机、情感等多元取向的影响，发现关联有限且非决定性。"
     }
   ],
   "paper_edges": []

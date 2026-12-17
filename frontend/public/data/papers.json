@@ -1,5 +1,116 @@
 [
   {
+    "id": 2365,
+    "title": "From platform governance to national security: political institutions, media translation, and the US regulation of TikTok",
+    "title_zh": "从平台治理到国家安全：政治制度、媒体翻译与美国对 TikTok 的监管",
+    "authors": [
+      "Yue Zhang",
+      "Kevin Fernandez",
+      "王宪生"
+    ],
+    "institutions": [],
+    "journal": "Journal of Information Technology & Politics",
+    "published_date": "2026-12-14",
+    "relevance": "High",
+    "score": null,
+    "abstract": "This study develops geopolitical recoding to explain how ownership tied to a geopolitical rival changes the political meaning of familiar platform risks. It examines how US political institutions defined TikTok as a security problem and how news translated those definitions across the 2019–2025 policy cycle. The analysis compares 4,429 official discourse units and 4,836 news headlines, using latent Dirichlet allocation for official texts and GSDMM for short titles. Semantic comparison, monthly trends and logistic regressions show that national-security and foreign-control definitions were reproduced most directly, while legislative and governance concerns were translated into deadlines, litigation, ownership negotiations and service consequences. Most associations surviving false-discovery correction occurred within the same month. Geopolitical recoding connects these findings by identifying how Chinese ownership links ordinary questions of data collection and algorithmic governance to foreign access and national control. Regulatory instruments also create reportable events through which institutional threat definitions acquire legal, commercial and social consequences. The findings explain how political institutions and journalism jointly organize the public interpretation of technology regulation.",
+    "abstract_zh": "本研究提出“地缘政治重编码”这一概念，以解释与地缘政治对手相关联的所有权如何改变人们对熟悉的平台风险的政治解读。研究考察了美国政治机构如何将 TikTok 界定为安全问题，以及新闻报道如何在 2019—2025 年政策周期中转述这些界定。分析比较了 4,429 个官方话语单元和 4,836 条新闻标题：对官方文本采用潜在狄利克雷分配（LDA），对短标题采用 GSDMM。语义比较、月度趋势分析和逻辑回归结果表明，国家安全和外国控制相关界定得到最直接的再现；立法和治理方面的关切则被转述为截止期限、诉讼、所有权谈判及服务影响。经错误发现校正后仍然成立的大多数关联都出现在同一个月内。地缘政治重编码将这些发现联系起来，揭示了中国所有权如何把对数据收集和算法治理的常见疑问，与外国访问和国家控制联系起来。监管工具也会促成可供报道的事件，使机构对威胁的界定产生法律、商业和社会后果。这些发现阐明了政治机构与新闻业如何共同塑造公众对技术监管的理解。",
+    "summary": "研究美国政治机构如何将 TikTok 界定为国家安全问题，以及新闻媒体如何转译相关定义。分析官方文本和新闻标题，发现国家安全与外国控制框架传播最直接，治理议题则通过监管事件呈现。",
+    "reason": "研究 TikTok 监管与政治传播，使用 LDA、GSDMM 和回归分析大规模官方文本与新闻标题。",
+    "tags": [
+      "TikTok",
+      "平台治理",
+      "政治传播",
+      "主题模型",
+      "新闻分析"
+    ],
+    "method": "计算传播学",
+    "doi": "10.1080/19331681.2026.2777353",
+    "source_url": "https://doi.org/10.1080/19331681.2026.2777353",
+    "detail_slug": "from-platform-governance-to-national-security-political-institutions-media-translation-and-the-us-regulation-of-tiktok",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Journal of Information Technology & Politics",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2352,
+    "title": "Democratic and undemocratic discourse in encrypted spaces: analyzing authentic WhatsApp messages and user behavior during the 2024 Sri Lankan presidential election",
+    "title_zh": "加密空间中的民主与非民主话语：分析2024年斯里兰卡总统选举期间真实的 WhatsApp 消息与用户行为",
+    "authors": [
+      "Margaret Olivia Leu",
+      "Iris Ong",
+      "Elias Davis",
+      "Claire Goldman",
+      "Daniel Richardson et al."
+    ],
+    "institutions": [],
+    "journal": "Journal of Information Technology & Politics",
+    "published_date": "2026-12-13",
+    "relevance": "High",
+    "score": null,
+    "abstract": "Encrypted messaging platforms like WhatsApp play a dual role in contemporary electoral contexts: they facilitate democratic engagement while also enabling the spread of disinformation. We examine WhatsApp’s influence during Sri Lanka’s 2024 presidential election – a competitive contest held months after the country enacted criminal penalties for online speech – drawing on an original dataset of anonymized messages collected from publicly advertised groups and channels. We investigate whether particular characteristics of WhatsApp groups correlate with democratic or undemocratic message content and user behaviors, thereby informing the conditions under which WhatsApp acts as a tool for political manipulation versus civic mobilization. Our findings highlight the platform’s role as both amplifier and filter of political discourse, raising new questions about accountability, transparency, and democratic resilience in closed digital environments. Our work contributes to the growing literature on political communication in encrypted spaces and underscores the need for greater research into regulatory and civic strategies tailored to these unique information environments.",
+    "abstract_zh": "WhatsApp 等加密通信平台在当代选举情境中发挥着双重作用：既促进民主参与，也为虚假信息传播提供了便利。我们考察 WhatsApp 在斯里兰卡 2024 年总统选举期间的影响。此次竞争激烈的选举举行于该国对网络言论施加刑事处罚数月之后。研究基于一套原创数据集，其中包含从公开宣传的群组和频道收集的匿名化消息。我们探究 WhatsApp 群组的特定特征是否与民主或非民主的消息内容及用户行为相关，从而揭示 WhatsApp 在何种条件下会成为政治操纵工具，或成为公民动员手段。研究结果凸显了该平台作为政治话语放大器和过滤器的双重作用，并引发了关于封闭数字环境中的问责制、透明度与民主韧性的新问题。本研究为加密空间中的政治传播研究不断扩展的文献作出贡献，并强调有必要进一步研究针对这些独特信息环境的监管与公民策略。",
+    "summary": "研究斯里兰卡 2024 年总统选举期间 WhatsApp 群组的民主与非民主话语及用户行为，分析群组特征与政治内容之间的关联。",
+    "reason": "研究选举期间 WhatsApp 群组中的政治传播，基于匿名消息数据分析内容与用户行为。",
+    "tags": [
+      "WhatsApp",
+      "政治传播",
+      "选举",
+      "虚假信息",
+      "数字方法"
+    ],
+    "method": "计算传播学",
+    "doi": "10.1080/19331681.2026.2771964",
+    "source_url": "https://doi.org/10.1080/19331681.2026.2771964",
+    "detail_slug": "democratic-and-undemocratic-discourse-in-encrypted-spaces-analyzing-authentic-whatsapp-messages-and-user-behavior-during-the-2024-sri-lankan-presidential-election",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Journal of Information Technology & Politics",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2351,
+    "title": "Political Violence Against Women on X and Democratic Erosion: Mexico’s 2024 Presidential Election",
+    "title_zh": "X平台上针对女性的政治暴力与民主侵蚀：墨西哥2024年总统选举",
+    "authors": [
+      "Cárdenas-Arguedas S.",
+      "Hernandez-Gutiérrez J. C",
+      "Gorostiza-Cervino A."
+    ],
+    "institutions": [
+      "Universidad Nacional Autónoma de México",
+      "Universidad de Granada",
+      "Universidad de Málaga"
+    ],
+    "journal": "Political Communication",
+    "published_date": "2026-12-10",
+    "relevance": "High",
+    "score": null,
+    "abstract": "This article examines discursive political violence against women on social media as an understudied mechanism of democratic erosion during Mexico’s 2024 presidential election, a historic contest in which, for the first time, the two leading candidates with real chances of victory were women: Claudia Sheinbaum Pardo and Xóchitl Gálvez Ruiz. Moving beyond general partisan attack discourse, we examine how such violence operates as a structural political discourse and a communicative mechanism, silencing counter-hegemonic female voices in the digital public sphere, discouraging their future political participation, and eroding the foundational democratic norm of political equality and plurality. Using X’s API and Python, we collected and analyzed 1,429,150 replies to the candidates’ posts between 12 June 2023, and 18 January 2024. Our findings reveal how digital platforms become sites for discursive autocratic and patriarchal expressions, deploying systematic patterns of aggression rooted in gender stereotypes and intersecting forms of violence. Results show that Sheinbaum was primarily targeted with accusations of political dependence on former president Andrés Manuel López Obrador (AMLO), a narrative strategically crafted to undermine her autonomy and legitimacy as a leader. In contrast, Gálvez faced persistent attacks targeting her physical appearance and questioning the legitimacy of her Indigenous self-identification, framing her background as an opportunistic electoral gimmick. This demonstrates how hegemonic political discourses intersect sexism with racism and classism to exclude non-conforming voices from public life. We propose an analytical framework of discursive political violence against women, highlighting how online spaces reproduce patriarchal structures and discourses that corrode democratic norms. These findings underscore the urgent need for communication-focused strategies and regulatory responses to counter this form of democratic backsliding.",
+    "abstract_zh": "本文探讨社交媒体上针对女性的言语政治暴力，将其视为墨西哥2024年总统选举期间民主侵蚀的一种尚未得到充分研究的机制。这场具有历史意义的选举中，两位最有望获胜的候选人首次均为女性：Claudia Sheinbaum Pardo 和 Xóchitl Gálvez Ruiz。我们不再局限于一般性的党派攻击言论，而是考察此类暴力如何作为一种结构性政治话语和传播机制运作：它在数字公共领域压制反霸权女性声音，打击她们未来参与政治的意愿，并侵蚀政治平等与多元这一民主的根本规范。我们利用 X 的 API 和 Python，收集并分析了2023年6月12日至2024年1月18日期间针对两位候选人帖文的1,429,150条回复。研究发现，数字平台已成为言语专制主义和父权主义表达的场所，系统性地施加根植于性别刻板印象及交织性暴力形式的攻击。结果显示，Sheinbaum 主要遭到指控，被称为依附于前总统 Andrés Manuel López Obrador（AMLO）；这一叙事经过策略性建构，意在削弱她作为领导者的自主性与正当性。相比之下，Gálvez 持续遭受针对其外貌的攻击，其原住民身份认同的正当性也受到质疑；她的出身被描绘成投机取巧的选举噱头。这表明，霸权政治话语如何将性别歧视与种族主义、阶级歧视交织起来，把不符合规范的声音排斥在公共生活之外。我们提出一个针对女性的言语政治暴力分析框架，强调网络空间如何再生产父权结构与话语，从而侵蚀民主规范。研究结果凸显了迫切需要制定以传播为重点的策略并采取监管措施，以遏制这种民主倒退。",
+    "summary": "基于墨西哥2024年总统选举期间 X 平台逾142万条回复，分析针对女性候选人的话语暴力，揭示性别、种族与阶级歧视如何削弱政治平等与民主规范。",
+    "reason": "研究社交媒体政治传播，使用 X API、Python 对逾 140 万条回复进行计算分析。",
+    "tags": [
+      "社交媒体",
+      "政治传播",
+      "性别暴力",
+      "民主侵蚀",
+      "数字方法"
+    ],
+    "method": "计算传播学",
+    "doi": "10.1080/10584609.2026.2764439",
+    "source_url": "https://doi.org/10.1080/10584609.2026.2764439",
+    "detail_slug": "political-violence-against-women-on-x-and-democratic-erosion-mexico-s-2024-presidential-election",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Political Communication",
+    "volume": "",
+    "issue": ""
+  },
+  {
     "id": 2349,
     "title": "Las redes sociales del deporte español: Interacción y compromiso digital con las federaciones deportivas",
     "title_zh": "西班牙体育的社交网络：与体育联合会的数字互动与参与度",

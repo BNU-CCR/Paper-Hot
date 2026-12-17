@@ -1,32 +1,32 @@
 {
   "topic_id": "topic_101c253c",
-  "label": "社交媒体中的身份表征与数字不平等",
-  "description": "关注社交媒体如何呈现群体刻板印象、回应污名与推动抵抗，并考察残障群体的互联网使用差距。",
-  "why_hot": "近30天日均发表速度约为此前150天的0.45倍，近期活动明显降温。",
-  "hot_score": 42,
-  "growth": -0.545,
-  "growth_rate": -0.545,
-  "recent_rate": 0.1,
-  "baseline_rate": 0.22,
-  "recent_count": 3,
-  "baseline_count": 33,
-  "total_count": 36,
-  "journal_count": 6,
+  "label": "数字媒介中的性别、残障与参与",
+  "description": "考察数字技术促成的性别暴力、女性议题表达、残障者数字接入，以及参与式数字文化实践。",
+  "why_hot": "近30天日均发表速度约为此前150天的0.6倍，研究活动降温。",
+  "hot_score": 43,
+  "growth": -0.412,
+  "growth_rate": -0.412,
+  "recent_rate": 0.1333,
+  "baseline_rate": 0.2267,
+  "recent_count": 4,
+  "baseline_count": 34,
+  "total_count": 38,
+  "journal_count": 7,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
-    "social media",
-    "identity representation",
-    "stigma",
-    "digital divide"
+    "technology-facilitated violence",
+    "gender",
+    "digital disability divide",
+    "participatory culture"
   ],
   "papers": [
     {
-      "id": 2339,
-      "title": "Stereotypes of Americans and American Society on Chinese Social Media: A Content Analysis of RedNote Users’ Posts",
-      "journal": "Journal of Language and Social Psychology",
-      "published_date": "2026-12-09",
-      "summary": "对小红书美国TikTok难民帖子下571条评论进行内容分析，考察中国用户对美国人与美国社会的刻板印象类型及表达层次。"
+      "id": 2359,
+      "title": "The AirDrop trap: technology-facilitated sexual violence in the everyday lives of women",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-12-14",
+      "summary": "基于对16名巴勒斯坦和以色列女性的访谈及走查，分析AirDrop如何被用于发送未经请求的色情内容，以及相关恐惧、日常行动受限、应对策略与社会政治因素。"
     },
     {
       "id": 2343,
@@ -43,6 +43,27 @@
       "summary": "基于泰国2022年残障调查近19万样本，用逻辑回归比较残障与非残障群体的互联网使用差异，并分析七类障碍内部的异质性，提出教育资源难以转化为实际使用的“数字转换鸿沟”。"
     },
     {
+      "id": 2265,
+      "title": "YouTube como archivo cultural digital participativo: evolución del canal Onda Cádiz Carnaval (2014–2024)",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-11-18",
+      "summary": "论文将西班牙Onda Cádiz狂欢节YouTube频道视为参与式数字文化遗产档案，纵向分析2014—2024年3706个视频的发布量、观看量与互动率，并用LDA对52,593条评论做主题建模，发现互动率稳健上升、七个稳定话语维度及跨国地域认同。"
+    },
+    {
+      "id": 2257,
+      "title": "Engagement digital y participación del fandom de Critical Role en YouTube",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-11-16",
+      "summary": "分析Critical Role粉丝在YouTube六集共1864条评论的参与形式、讨论主题与情感倾向，发现观点类评论最多，但信息性评论引发最高互动并塑造争议话题，揭示数字粉丝行为与跨媒体内容接受中的社区能动性。"
+    },
+    {
+      "id": 2316,
+      "title": "Engagement digital y participación del fandom de Critical Role en YouTube",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-11-16",
+      "summary": "研究分析 Critical Role 粉丝在 YouTube 六个剧集 1,864 条评论中的参与形式、讨论议题与情感倾向，发现观点类评论最多，但信息类评论引发更高互动与讨论热度。"
+    },
+    {
       "id": 2212,
       "title": "Participation in the smart city: disability and autonomous public transport in Singapore",
       "journal": "Information Communication & Society",
@@ -57,18 +78,25 @@
       "summary": "论文通过民族志研究瑞典市政非工作时间养老照护服务中拟议的LLM反馈系统，分析数据驱动治理逻辑与一线照护情境判断之间的张力，探讨照护质量如何被定义和认可。"
     },
     {
-      "id": 2214,
-      "title": "Synthetic humanitarianism and algorithmic witnessing: generative AI and the politics of humanitarian representation",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-10-28",
-      "summary": "文章提出“合成人道主义”与“算法见证”概念，分析2022至2025年间13个生成式AI图像用于人道传播的案例，批判其延续殖民与提取逻辑并削弱受影响社群的表征参与。"
+      "id": 2184,
+      "title": "Digital communication of Spanish art museums on Instagram",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-10-22",
+      "summary": "分析12家西班牙艺术博物馆在Instagram上的3646条帖子，考察文本、视听呈现与参与度的关系，发现视频/轮播图参与度更高且机构传播以遗产为中心。"
     },
     {
-      "id": 2156,
-      "title": "Evolution of Crisis Communication: Exploring Organizational Perceptions and Social Media Adoption in Vietnam’s Dynamic Digital Landscape",
-      "journal": "International Journal of Strategic Communication",
-      "published_date": "2026-10-13",
-      "summary": "论文比较2018与2023年越南公共关系从业者的访谈数据，探讨社交媒体在危机传播中角色的演变，结合创新扩散理论分析媒体特征与文化因素对社交媒体采纳的影响，聚焦非西方快速数字化转型情境。"
+      "id": 2317,
+      "title": "Digital communication of Spanish art museums on Instagram: Textual and audiovisual analysis and engagement",
+      "journal": "Revista ICONO14",
+      "published_date": "2026-10-22",
+      "summary": "分析12家西班牙艺术博物馆在Instagram上的3646条帖子，考察文本、视听呈现、帖子形式与参与度的关系，发现视频/轮播帖参与度更高。"
+    },
+    {
+      "id": 2182,
+      "title": "Data visualisation as an ‘emotional repository’",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-10-21",
+      "summary": "论文提出“情感仓库”概念，基于34个半结构化访谈和13个随访访谈，分析社交媒体用户对气候数据可视化的情感反应，强调视觉、数据与社会政治语境共同塑造情感附着与意义生成。"
     },
     {
       "id": 2121,
@@ -85,6 +113,13 @@
       "summary": "考察法国黄马甲运动在 Facebook 上的话语如何影响地方报纸的语言使用与新闻框架，涉及社交媒体与主流媒体间的话语流动与议程互动。"
     },
     {
+      "id": 2154,
+      "title": "Webs of Ainu Mosir: Indigenous Creative Networks on YouTube",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "研究利用YouTube API采集428个阿伊努相关视频，分类合作者并量化网络关系，分析个人、社群等合作模式及中心性，探讨原住民在虚拟Mosir中的多媒体生产与社交网络协作。"
+    },
+    {
       "id": 2155,
       "title": "Careful Dis/Connection: Bringing Digital (Inter)Dependent Relations Out From the Shadows of Autonomy",
       "journal": "Social Media + Society",
@@ -99,18 +134,25 @@
       "summary": "研究将TikTok概念化为补充性信息基础设施，通过访谈14位发布灵活工作内容的女性创作者，分析其关系性信息实践、可信度维护、平台风险与职场监视，揭示性别化条件下的创作者劳动与信息正义的不均衡。"
     },
     {
-      "id": 2276,
-      "title": "Managing Visibility in the Gray Zone: Quasi-Visibility and the Relational Practice of Algorithmic Resistance",
+      "id": 2251,
+      "title": "Fandom Rupture in the Movement Society: Reactive Collective Participation Through Affective Practices",
       "journal": "Social Media + Society",
       "published_date": "2026-10-01",
-      "summary": "文章提出“准可见性”概念，基于2093条微博文本分析与“裸童”事件参与观察，探讨用户在灰色地带中通过空间、话语和关系实践管理算法可见性并展开抵抗。"
+      "summary": "论文以2023年蔡徐坤事件为例，结合13人深度访谈与13.9万微博帖子和20.5万评论的计算分析，提出“反应性集体参与”概念，识别定位、叙事、调适与校准四类情感实践。"
     },
     {
-      "id": 2288,
-      "title": "Digital Migration and Cross-Cultural Adaptation: #CatTax Culture as a Bridge for TikTok Refugees on Rednote",
+      "id": 2290,
+      "title": "Navigating Ecological Distress: A Multimodal Ethnography of #EcoAnxiety and #ClimateAnxiety on Instagram",
       "journal": "Social Media + Society",
       "published_date": "2026-10-01",
-      "summary": "研究TikTok被禁后美国用户迁移至小红书，以#CatTax现象分析其跨文化适应策略，发现用户通过分享猫图、混合语言和文化符号融入社区并改变互动礼仪。"
+      "summary": "论文以拼贴式数字（自我）民族志与多模态批评话语分析，考察 #EcoAnxiety 与 #ClimateAnxiety 标签下 Instagram 帖子如何建构、展演与争夺生态焦虑，归纳出情感自白、心理教育幻灯片与讥讽式环境帖三种视觉解释语库及其对应的主体位置。"
+    },
+    {
+      "id": 2354,
+      "title": "Grief as Influence: Everyday Mundanities, Collective Vernacular, and Commercial Branding of Grief on TikTok",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "通过分析 TikTok 创作者的 257 条帖子及受众评论，探讨哀伤表达如何转化为集体平台话语，并进一步成为商业品牌。"
     },
     {
       "id": 2085,
@@ -120,18 +162,18 @@
       "summary": "研究基于深度访谈与观察，考察中国自闭症儿童家长在抖音上如何想象并实践与算法的关系，提出算法扮演法官、管家和工具三种角色。"
     },
     {
+      "id": 2065,
+      "title": "When Movement Widens the Gap: The Contingent Effect of the Chinese #MeToo Movement on Feminist Attitudes",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-09-21",
+      "summary": "论文基于中国综合社会调查2010—2023年全国代表性数据，检验中国#MeToo运动对公众女性主义态度的影响，发现亲女性主义态度总体上升但沿性别身份与数字鸿沟呈现不均衡分化，提出社会技术权变框架解释运动的文化后果。"
+    },
+    {
       "id": 2028,
       "title": "How Do Social Media Influencers Motivate Prosocial Intentions? The Interaction of SMI Gender and Expertise",
       "journal": "International Journal of Strategic Communication",
       "published_date": "2026-09-10",
       "summary": "研究探讨社交媒体影响者的性别与专业度如何交互影响受众的亲社会行为意向，属战略传播领域的说服效果研究，采用实验或调查方法验证假设。"
-    },
-    {
-      "id": 1979,
-      "title": "Digital ID as surreptitious experimentation in the humanitarian-tech industry: an ethnography of a biometric pilot in a refugee camp in the Thailand-Myanmar border",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-09-03",
-      "summary": "通过18个月民族志研究，分析泰国-缅甸边境难民营中数字ID试点如何作为隐秘实验实施，揭示其缺乏知情同意、加剧权力不对称，并延续殖民逻辑。"
     },
     {
       "id": 1980,
@@ -141,18 +183,18 @@
       "summary": "通过政策文档分析和批判性自传民族志，探讨泰国盲人在数字转型中遭遇的排斥，提出数字致残循环及认知不正义等机制。"
     },
     {
-      "id": 1949,
-      "title": "Influence operations 2.0: the evolution of social media manipulation in Southeast Asia",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-08-21",
-      "summary": "通过访谈分析泰国、印尼、菲律宾国内在线影响行动的演变，识别客户、外包、账号策略、内容与传播方式的五个转变。"
-    },
-    {
       "id": 1950,
       "title": "Calibration labour: making careers machine-legible under algorithmic hiring",
       "journal": "Information Communication & Society",
       "published_date": "2026-08-21",
       "summary": "通过两年民族志田野调查，探讨算法招聘如何改变求职沟通条件，提出算法可读性概念，分析求职者被迫进行校准劳动以适配机器系统，重塑社会认可与公民参与。"
+    },
+    {
+      "id": 1963,
+      "title": "Reclaiming Place Through Symbolic Geographies: Visual Resistance on Palestinian Instagram",
+      "journal": "Political Communication",
+      "published_date": "2026-08-16",
+      "summary": "分析2023-2024年巴勒斯坦Instagram用户的9126条帖子，识别三种视觉主题，并与国际新闻标题比较，展示用户生成内容如何抵抗主流叙事和算法压制。"
     },
     {
       "id": 1928,
@@ -183,13 +225,6 @@
       "summary": "探讨智能音箱如何支持处于数字排斥风险的老年人的独立性、能力感和关联性，属于AI技术在社会情境中的应用研究。"
     },
     {
-      "id": 395,
-      "title": "Tactics of the Weak: Digital Resistance and Identity Reconstruction of TikTok Refugees on RedNote",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-07-19",
-      "summary": "研究美国TikTok用户迁移至RedNote后的数字抵抗策略，基于de Certeau理论分析426个视频，总结情感动员、狂欢表演和基础设施抵抗三种战术。"
-    },
-    {
       "id": 63,
       "title": "Platforming pocket money: family finance apps and the datafication of child economies",
       "journal": "Information Communication & Society",
@@ -204,18 +239,11 @@
       "summary": "探讨智能城市中AI系统对残障人士的无障碍、能动性与意识的影响，关注混合空间中的技术使用与社会公平问题。"
     },
     {
-      "id": 248,
-      "title": "“TikTok refugees”: motivations and political correlates of international platform migration",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-07-13",
-      "summary": "探讨国际用户从TikTok迁移至其他平台的动机及其政治相关因素，属于社交媒体平台与政治传播交叉研究。"
-    },
-    {
-      "id": 284,
-      "title": "When Herstory Goes Viral: Popular Resistance in the State-Platform Nexus in China",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "论文基于对抖音的数字化田野调查，提出“流行抵抗”概念，分析女性主义内容在平台与国家的双重结构下如何获得可见性并受制于算法与政治商业逻辑。"
+      "id": 68,
+      "title": "Linking names with frames: the interplay of moral entities and moral frames in Chinese online gender debates",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-07-07",
+      "summary": "该研究通过词嵌入分析中国三起性别暴力事件评论，考察道德实体扩展与道德框架采用的关系，发现性别特定术语更贴近道德基础，而中性术语侧重程序性评价，揭示道德边界建构机制。"
     },
     {
       "id": 285,
@@ -230,13 +258,6 @@
       "journal": "Social Media + Society",
       "published_date": "2026-07-01",
       "summary": "通过65个访谈，探讨中国年轻男同性恋者在算法环境下如何协商（不）智能性，提出“liminal intelligibility”概念，强调人机交互与人人交互的交叉。"
-    },
-    {
-      "id": 1904,
-      "title": "Revisiting the Communication Mediation Model in the Age of Social Media: Longitudinal Evidence From Climate Misinformation Responses in China",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "基于中国三波面板调查，检验社交媒体时代传播中介模型，发现媒体关注通过人际讨论影响气候错误信息纠正行为，且具有同时性。"
     },
     {
       "id": 1942,
@@ -265,13 +286,6 @@
       "journal": "Information Communication & Society",
       "published_date": "2026-06-23",
       "summary": "通过18位专家访谈，探究老年人社交辅助机器人开发中个性化与隐私的张力，揭示数据化悖论，提出四类机器人分类。"
-    },
-    {
-      "id": 80,
-      "title": "Consumptive curation for self-care: in search of clumsier algorithms",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-06-18",
-      "summary": "研究青年如何通过算法互动进行自我关照的策展实践，基于四国125份访谈与自传数据，发现算法反应不当导致协商困难，提出设计“笨拙算法”以优化幸福感。"
     }
   ],
   "paper_edges": []

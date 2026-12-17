@@ -1,5 +1,744 @@
 [
   {
+    "id": 2374,
+    "title": "When interaction fails: the dominant role of social presence in value co-creation on live-streaming platforms",
+    "title_zh": "当互动失效：社会临场感在直播平台价值共创中的主导作用",
+    "authors": [
+      "Ahmed Naayif",
+      "Bingsen Zhao",
+      "Xiantong Yang",
+      "Rafał �špiewak",
+      "Fathmath Shaistha Ali"
+    ],
+    "institutions": [],
+    "journal": "International Journal of Mobile Communications",
+    "published_date": "2026-12-16",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "",
+    "abstract_zh": "",
+    "summary": "论文探讨直播平台中互动失效时，社会临场感在价值共创中的作用；摘要缺失，无法确认具体研究设计。",
+    "reason": "研究涉及直播平台上的互动与社会临场感，但未见计算方法或数字数据分析证据。",
+    "tags": [
+      "直播平台",
+      "社会临场感",
+      "价值共创"
+    ],
+    "method": "量化分析",
+    "doi": "10.1504/ijmc.2027.10082893",
+    "source_url": "https://doi.org/10.1504/ijmc.2027.10082893",
+    "detail_slug": "when-interaction-fails-the-dominant-role-of-social-presence-in-value-co-creation-on-live-streaming-platforms",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "International Journal of Mobile Communications",
+    "volume": "1",
+    "issue": "1"
+  },
+  {
+    "id": 2373,
+    "title": "Trusting the algorithm: exploring customer perceptions of AI-generated advertising content",
+    "title_zh": "信任算法：探索顾客对人工智能生成广告内容的感知",
+    "authors": [
+      "Rami Farhat",
+      "Qing Yang"
+    ],
+    "institutions": [],
+    "journal": "International Journal of Mobile Communications",
+    "published_date": "2026-12-16",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "",
+    "abstract_zh": "",
+    "summary": "探讨消费者对由人工智能生成的广告内容的信任与感知。",
+    "reason": "研究聚焦消费者对 AI 生成广告内容的感知，符合 AI 与传播效果议题；但无摘要，无法确认具体方法。",
+    "tags": [
+      "人工智能",
+      "生成式广告",
+      "消费者感知",
+      "广告传播"
+    ],
+    "method": "量化分析",
+    "doi": "10.1504/ijmc.2027.10082892",
+    "source_url": "https://doi.org/10.1504/ijmc.2027.10082892",
+    "detail_slug": "trusting-the-algorithm-exploring-customer-perceptions-of-ai-generated-advertising-content",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "International Journal of Mobile Communications",
+    "volume": "30",
+    "issue": "1"
+  },
+  {
+    "id": 2368,
+    "title": "Beyond entertainment: the relationship between Chinese main melody films and political participation through hybrid experiences",
+    "title_zh": "超越娱乐：通过混合体验探讨中国主旋律电影与政治参与之间的关系",
+    "authors": [
+      "Jin-Lian Zhou",
+      "Jingjun Wang",
+      "J. Pu",
+      "Zhi‐Jin Zhong"
+    ],
+    "institutions": [
+      "Jinan University",
+      "Wuhan Donghu University",
+      "City University of Hong Kong",
+      "Sun Yat-sen University"
+    ],
+    "journal": "Asian Journal of Communication",
+    "published_date": "2026-12-16",
+    "relevance": "Low",
+    "score": null,
+    "abstract": "Political entertainment has received growing attention in political communication research, yet less is known about how entertainment experiences translate political entertainment consumption into political participation, particularly within state-sponsored political entertainment. Chinese main melody films provide an important context for examining this question. Drawing on the dual-process model of entertainment, this study investigates whether hedonic and eudaimonic entertainment experiences sequentially explain the relationship between main melody film consumption and political participation with a survey among 1,200 Chinese netizens. Results reveal a sequential experiential process whereby consumption of main melody films promotes hedonic experience, which facilitates eudaimonic experience. Eudaimonic experience, in turn, is positively associated with both online and offline political participation. These findings advance entertainment research by highlighting the dynamic interplay between hedonic and eudaimonic experiences and demonstrating how political entertainment may contribute to civic engagement through sequential experiential processes.",
+    "abstract_zh": "政治娱乐日益受到政治传播研究的关注，但娱乐体验如何将政治娱乐消费转化为政治参与，尤其是在国家主导的政治娱乐领域，仍知之甚少。中国主旋律电影为探讨这一问题提供了重要背景。本研究基于娱乐的双加工模型，通过对1,200名中国网民开展调查，考察享乐型与意义型娱乐体验是否依次解释主旋律电影消费与政治参与之间的关系。结果揭示了一个依序展开的体验过程：主旋律电影消费促进享乐体验，而享乐体验又推动意义型体验。反过来，意义型体验与线上和线下政治参与均呈正相关。这些发现凸显了享乐型与意义型体验之间的动态互动，并表明政治娱乐可能通过依序展开的体验过程促进公民参与，从而拓展了娱乐研究。",
+    "summary": "基于1200名中国网民的问卷，研究主旋律电影消费如何通过享乐与意义体验，关联线上和线下政治参与。",
+    "reason": "基于传统问卷分析电影消费与政治参与关系，未涉及计算方法或数字传播议题。",
+    "tags": [
+      "政治传播",
+      "政治娱乐",
+      "政治参与",
+      "问卷调查"
+    ],
+    "method": "量化分析",
+    "doi": "10.1080/01292986.2026.2772647",
+    "source_url": "https://doi.org/10.1080/01292986.2026.2772647",
+    "detail_slug": "beyond-entertainment-the-relationship-between-chinese-main-melody-films-and-political-participation-through-hybrid-experiences",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Asian Journal of Communication",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2361,
+    "title": "Some Local Restrictions Apply: Local Media Availability and Voting Patterns in U.S. Midterm Elections",
+    "title_zh": "部分地方性限制适用：美国中期选举中的地方媒体可及性与投票模式",
+    "authors": [
+      "Abby Youran Qin",
+      "Wil Dubree",
+      "Michael W. Wagner"
+    ],
+    "institutions": [
+      "University of Wisconsin–Madison",
+      "University of Amsterdam"
+    ],
+    "journal": "The International Journal of Press/Politics",
+    "published_date": "2026-12-16",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "Voters rely heavily on mass media to learn about political candidates. When information is scarce, citizens are less likely to participate in elections. Even among those who do vote, limited knowledge about candidates can lead to roll-off, where voters neglect lower-salience state and local offices on their ballots. Ballot roll-off and low voter turnout reduce electoral participation, leaving the selection of officeholders to a smaller proportion of eligible voters. In the context of a nationwide local news decline in the United States, we demonstrate that comparatively abundant and persistent local media presence enhances electoral competitiveness for sheriff races, which, in turn, reduces ballot roll-off in such races. We also observe positive, though less conclusive, associations between local media presence and overall turnout. However, local media seem to reproduce or even amplify, rather than correct, the attention gap between high- and low-salience races.",
+    "abstract_zh": "选民主要依靠大众媒体了解政治候选人。信息匮乏时，公民参与选举的可能性较低。即使在投票者中，对候选人的了解有限也可能导致选票弃投，即选民忽视选票上关注度较低的州和地方职位。选票弃投和投票率低下会削弱选举参与，使公职人员最终由较小比例的合资格选民选出。在美国地方新闻普遍衰退的背景下，我们证明，相对充足且持续的地方媒体存在有助于提升警长选举的竞争性，进而减少此类选举中的选票弃投。我们还观察到，地方媒体存在与整体投票率之间存在正相关关系，不过这一发现的确定性较低。然而，地方媒体似乎并未弥合高关注度与低关注度选举之间的注意力差距，反而重现甚至加剧了这一差距。",
+    "summary": "研究美国地方媒体可获得性与中期选举投票行为的关系，发现地方媒体较充足时警长选举竞争性更高、弃选率更低，并可能提升总体投票率。",
+    "reason": "研究地方媒体与选举参与，属于政治传播议题；摘要未显示使用计算方法或大规模数字数据。",
+    "tags": [
+      "地方媒体",
+      "选举",
+      "政治传播"
+    ],
+    "method": "量化分析",
+    "doi": "10.1177/19401612261511098",
+    "source_url": "https://doi.org/10.1177/19401612261511098",
+    "detail_slug": "some-local-restrictions-apply-local-media-availability-and-voting-patterns-in-u-s-midterm-elections",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "The International Journal of Press/Politics",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2372,
+    "title": "Digital Authoritarianism as Structural Violence: A Study of Everyday Life in Jammu and Kashmir",
+    "title_zh": "数字威权主义作为结构性暴力：查谟和克什米尔日常生活研究",
+    "authors": [
+      "Amit Arora Swaranjit Singh",
+      "Anindya Jayanta Mishra"
+    ],
+    "institutions": [
+      "Indian Institute of Technology Roorkee"
+    ],
+    "journal": "Communication and the Public",
+    "published_date": "2026-12-15",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "Internet shutdown as a form of digital authoritarianism has become a global phenomenon. The increasing incidents of internet shutdowns in democratic states embody structural violence. This article situates lived experience as an interpretative category to provide a broad understanding of the impact of internet shutdowns on daily lives. Based on fieldwork in Kashmir, this article explores the intersectionality of internet shutdown and limited physical mobility as unavoidable impairments of fundamental human needs. Using Johan Galtung’s “Structural Violence” theory and Ben Wagner’s conceptualization of “Internet Shutdowns as an Authoritarian Practice,” this article argues that the growing difference between “actual and potential realisations” due to the deliberate internet shutdowns has developed unequal life chances and constrained individual agency. The denied access to resources and opportunities produces dualistic and competing emotions based on identity, power, and rights.",
+    "abstract_zh": "作为一种数字威权主义形式，互联网关停已成为一种全球现象。民主国家互联网关停事件日益增多，体现了结构性暴力。本文将生活经验置于阐释范畴的核心位置，以全面理解互联网关停对日常生活的影响。基于在克什米尔开展的田野调查，本文探讨互联网关停与行动自由受限的交织作用，二者都是基本人类需求遭受的不可避免的损害。本文运用约翰·加尔通的“结构性暴力”理论，以及本·瓦格纳关于“互联网关停作为一种威权主义实践”的概念化论述，指出蓄意实施的互联网关停导致“实际实现”与“潜在实现”之间的差距不断扩大，进而造成生活机会不平等，并限制个人能动性。获取资源和机会的权利遭到剥夺，由此产生基于身份、权力和权利的双重且相互冲突的情绪。",
+    "summary": "文章基于克什米尔田野研究，探讨互联网关闭与行动受限如何损害日常生活、基本需求与个人能动性，并加剧不平等和身份相关的情绪冲突。",
+    "reason": "研究互联网关闭及其社会影响，议题相关；但基于田野经验与理论分析，未采用计算方法。",
+    "tags": [
+      "互联网关闭",
+      "数字威权主义",
+      "结构性暴力",
+      "克什米尔"
+    ],
+    "method": "质性分析",
+    "doi": "10.1177/20570473261510647",
+    "source_url": "https://doi.org/10.1177/20570473261510647",
+    "detail_slug": "digital-authoritarianism-as-structural-violence-a-study-of-everyday-life-in-jammu-and-kashmir",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Communication and the Public",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2369,
+    "title": "When Virality Backfires: Effects of CSR Timing and Crowd Endorsement on Perceived Metric Trustworthiness and Consumer Responses in a Crisis",
+    "title_zh": "当病毒式传播适得其反：危机情境下 CSR 时机与大众认可对感知指标可信度及消费者反应的影响",
+    "authors": [
+      "Yu Meng Tian",
+      "Erika J. Schneider"
+    ],
+    "institutions": [
+      "Fudan University",
+      "Syracuse University"
+    ],
+    "journal": "International Journal of Strategic Communication",
+    "published_date": "2026-12-15",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "Proactive CSR has been acknowledged as a routinized practice for corporates to diffuse crisis damage. However, the fast-paced, dialogical, and decentralized social media environments have introduced significant complexity wherein feedback from other lay users (e.g. likes and comments) may challenge proactivity’s effectiveness. Addressing the research gap, this research examines how CSR timing (proactive vs. reactive) and crowd endorsement cues (high vs. low) individually and interact with each other in impacting perceived metric trustworthiness and the subsequent CSR outcomes. Complicating the widely assumed metric-bandwagon heuristic in strategic communication effectiveness, our results demonstrated an alternative reverse bandwagon mechanism for CSR in crisis, in which high crowd endorsement cues decreased perceived legitimacy of engagement metrics, which in turn led to lower altruistic attributions and negative attitudes toward the company. Moreover, this negative effect of high popularity cues was significantly more pronounced in pre-crisis CSR contexts, but was nullified under reactive CSR contexts. These findings highlight the potential tension between communicative visibility and credibility of crowd endorsement in digital CSR during crises, underpinning the importance of aligning organizational messaging with promotion strategies to safeguard trust – an asset that is increasingly central among socially conscious online stakeholders.",
+    "abstract_zh": "主动型企业社会责任（CSR）已被视为企业减轻危机损害的一种常规做法。然而，社交媒体环境节奏快、强调对话且高度去中心化，由此带来了显著的复杂性：其他普通用户的反馈（如点赞和评论）可能会削弱主动性的效果。为弥补这一研究空白，本研究考察了CSR时机（主动型与反应型）和群体认同线索（高与低）各自及其交互作用，如何影响人们对互动指标可信度的感知，以及后续的CSR结果。我们的研究结果对战略传播效果研究中广为假定的“指标从众”启发式提出了挑战，并揭示了危机情境下CSR的一种相反的“逆向从众”机制：较强的群体认同线索会降低人们对互动指标正当性的感知，进而导致较低的利他归因和对公司的负面态度。此外，在危机前的CSR情境中，高人气线索的负面影响显著更强；而在反应型CSR情境下，这种影响则不再显著。这些发现凸显了危机期间数字CSR中传播可见性与群体认同可信度之间可能存在的张力，也表明组织信息传达与推广策略相协调，对于维护信任至关重要——对于具有社会责任意识的在线利益相关者而言，信任正日益成为一种核心资产。",
+    "summary": "研究危机情境下企业社会责任传播的时机与社交媒体群体背书线索如何影响受众对互动指标可信度的感知及其对企业的态度，发现高背书可能降低指标可信度，且效果因传播时机而异。",
+    "reason": "研究社交媒体中的群体背书线索及传播效果，但摘要显示采用实验检验，未涉及计算方法。",
+    "tags": [
+      "社交媒体",
+      "群体背书",
+      "危机传播",
+      "企业社会责任"
+    ],
+    "method": "量化分析",
+    "doi": "10.1080/1553118x.2026.2774763",
+    "source_url": "https://doi.org/10.1080/1553118x.2026.2774763",
+    "detail_slug": "when-virality-backfires-effects-of-csr-timing-and-crowd-endorsement-on-perceived-metric-trustworthiness-and-consumer-responses-in-a-crisis",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "International Journal of Strategic Communication",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2367,
+    "title": "Groupe μ (Francis Édeline and Jean-Marie Klinkenberg), Principia Semiotica. The sources of meaning. De Gruyter Mouton, 2026 (xvi + 384 pp)",
+    "title_zh": "μ学派（Francis Édeline 和 Jean-Marie Klinkenberg），《符号学原理：意义的来源》。De Gruyter Mouton，2026年（xvi + 384页）",
+    "authors": [
+      "John A. Bateman"
+    ],
+    "institutions": [
+      "University of Bremen"
+    ],
+    "journal": "Visual Communication",
+    "published_date": "2026-12-15",
+    "relevance": "Low",
+    "score": null,
+    "abstract": "The subject of this review is the new English translation of the most significant and extensive treatment of semiotics to date of the Belgian research collective Groupe μ – its 2015 treatise on the ‘sources of meaning’. Previously, only fragments of this work have been available in English as well as an English-language review of the original French version by Delahaye, both of which are discussed below. As might be expected from any book invoking ‘Principia’ in its title, the authors’ aims in this work are nothing if not ambitious, and so this review will be selective, offering a broad skeleton structure of the development of the approach, its motivations and principal mechanisms. After placing the work briefly in its intellectual context, the review presents a chapter-by-chapter breakdown of the motivations and core theoretical developments pursued in the book. This is followed by a consideration of the translation itself and some issues it raises, before proceeding to some particular points of criticism concerning the work and its presentation as a whole. The review concludes with some brief evaluative final words.",
+    "abstract_zh": "本文评述的对象是比利时研究团体 Groupe μ 关于符号学迄今最重要、篇幅最宏大的论著的一部全新英文译本——其 2015 年出版的《意义的来源》论著。此前，这部作品只有部分内容以英文形式刊出，另有 Delahaye 对法文原版所作的一篇英文书评；下文将对二者一并讨论。正如任何标题中含有“Principia”的著作所暗示的那样，作者在此书中的目标无疑十分宏大，因此本文将有所取舍，仅勾勒该研究路径的发展脉络、其动机与主要机制。在简要交代该书的思想背景后，本文将逐章梳理作者的研究动机以及书中展开的核心理论。随后，本文将讨论译文及其引发的一些问题，再对该书及其整体呈现提出若干具体批评意见。最后，本文将简要作出评价。",
+    "summary": "评述Groupe μ关于意义来源的符号学著作，梳理其理论框架、章节内容与英译问题，并提出批评和评价。",
+    "reason": "这是对符号学理论著作的书评，不涉及计算方法或计算传播议题。",
+    "tags": [
+      "符号学",
+      "书评",
+      "理论"
+    ],
+    "method": "综述",
+    "doi": "10.1177/14703572261491817",
+    "source_url": "https://doi.org/10.1177/14703572261491817",
+    "detail_slug": "groupe-francis-deline-and-jean-marie-klinkenberg-principia-semiotica-the-sources-of-meaning-de-gruyter-mouton-2026-xvi-384-pp",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Visual Communication",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2364,
+    "title": "Collective behavior under heterogeneous information exposure",
+    "title_zh": "异质信息接触下的集体行为",
+    "authors": [
+      "Jianan Zhao"
+    ],
+    "institutions": [
+      "Tohoku University"
+    ],
+    "journal": "Journal of Information Technology & Politics",
+    "published_date": "2026-12-15",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "Online information exposure is heterogeneous. Although such exposure may help individuals develop shared awareness of ongoing events, it can also lead them to interpret the broader context of those events differently. These differences in interpretation may therefore constitute an important source of variation in collective behavior. This study examines collective behavior under heterogeneous information exposure by extending the classical threshold model. In the extended framework, individuals may observe the same number of active actors while perceiving different sizes of the potential-actor population; the same observation may therefore be interpreted as different perceived participation proportions, so that a given true threshold, reflecting an individual’s underlying disposition toward participation, may correspond to different operational thresholds that govern participation in practice. Computational analyses show how the true-threshold and population-size perception-error distributions jointly determine the operational-threshold distribution, which in turn shapes participation dynamics and thereby alters equilibrium participation. Taken together, these findings indicate that collective outcomes depend not only on the threshold composition of a population, but also on the informational context within which that composition translates into participation dynamics. More broadly, information environments shape collective behavior not only through what individuals observe, but also through how they interpret those observations.",
+    "abstract_zh": "在线信息接触具有异质性。尽管这种接触有助于个体形成对正在发生事件的共同认知，但也可能使他们对事件的整体背景产生不同解读。因此，这些解读差异可能构成集体行为差异的重要来源。本研究通过扩展经典阈值模型，考察异质信息接触下的集体行为。在扩展后的框架中，个体可能观察到相同数量的活跃参与者，却对潜在参与者群体的规模有不同认知；因此，同一观察结果可能被解读为不同的感知参与比例。由此，反映个体内在参与倾向的给定真实阈值，可能对应于不同的操作阈值，而后者决定了个体在实践中是否参与。计算分析表明，真实阈值分布与人口规模感知误差分布共同决定操作阈值分布；操作阈值分布进而塑造参与动态，并由此改变均衡参与水平。总体而言，这些发现表明，集体结果不仅取决于群体的阈值构成，也取决于这种构成转化为参与动态时所处的信息环境。更广泛地说，信息环境不仅通过个体观察到的内容塑造集体行为，也通过个体对这些观察结果的解读方式塑造集体行为。",
+    "summary": "论文扩展经典阈值模型，分析个体对潜在参与者规模的感知误差如何影响操作阈值分布、参与动态及集体参与均衡。",
+    "reason": "研究在线信息暴露与集体行为，采用扩展阈值模型进行计算分析，但未使用数字平台数据或典型计算传播方法。",
+    "tags": [
+      "在线信息暴露",
+      "集体行为",
+      "阈值模型",
+      "计算建模"
+    ],
+    "method": "理论分析",
+    "doi": "10.1080/19331681.2026.2777358",
+    "source_url": "https://doi.org/10.1080/19331681.2026.2777358",
+    "detail_slug": "collective-behavior-under-heterogeneous-information-exposure",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Journal of Information Technology & Politics",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2362,
+    "title": "Do Lifestyle Cues from Politicians Boost Voter Support?",
+    "title_zh": "政治人物的生活方式线索会提升选民支持吗？",
+    "authors": [
+      "Rasmus Kappelgaard Gustafsson"
+    ],
+    "institutions": [
+      "Aarhus University"
+    ],
+    "journal": "Political Communication",
+    "published_date": "2026-12-15",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "As social media is central to political communication, politicians increasingly share private lifestyle content alongside political messages. While some scholars suggest that such cues boost voter likability, this article argues that lifestyle displays may also trigger backlash, undermining perceptions of politicians’ competence. I propose a dual-component model of lifestyle cues to theorize these potentially cross-cutting effects on voter evaluations. The argument is tested through two pre-registered survey experiments in Denmark. Footnote1 Study 1 uses real Facebook posts from MPs to compare the effects of lifestyle versus political cues. Study 2 employs a factorial design with posts from hypothetical MPs, varying both lifestyle and political content. Across both studies, lifestyle cues (1) consistently reduce perceived competence, (2) fail to increase likability or vote intention – and may even harm them, and (3) repel in-party voters without attracting out-party voters. These findings challenge optimistic views of personalization, suggesting that voters are more discerning than assumed and prefer politicians who focus on substantive political matters.",
+    "abstract_zh": "随着社交媒体成为政治传播的核心渠道，政客越来越多地在分享政治信息的同时发布私人生活内容。尽管一些学者认为，这类线索能够提升选民对政客的好感度，但本文指出，生活方式展示也可能引发反感，削弱选民对政客能力的评价。为理论化生活方式线索对选民评价可能产生的交叉影响，我提出了一个由两个组成部分构成的生活方式线索模型。本文通过在丹麦开展的两项预注册调查实验检验这一论点。¹研究1采用议员发布的真实 Facebook 帖子，比较生活方式线索与政治线索的影响。研究2采用析因设计，使用虚构议员发布的帖子，同时改变生活方式内容与政治内容。在两项研究中，生活方式线索均会：（1）持续降低选民对政客能力的评价；（2）未能提升好感度或投票意愿，甚至可能产生负面影响；（3）疏远本党选民，却无法吸引外党选民。这些发现对有关个性化传播的乐观观点提出了质疑，表明选民比人们想象的更有辨别力，并且更偏好专注于实质性政治议题的政客。",
+    "summary": "通过两项丹麦调查实验，考察政治人物在社交媒体发布生活方式内容对选民评价的影响，发现此类内容会降低能力感知，且未能提升好感或投票意愿。",
+    "reason": "研究社交媒体政治传播，但采用预注册调查实验，未使用计算方法。",
+    "tags": [
+      "社交媒体",
+      "政治传播",
+      "调查实验",
+      "生活方式线索"
+    ],
+    "method": "量化分析",
+    "doi": "10.1080/10584609.2026.2747085",
+    "source_url": "https://doi.org/10.1080/10584609.2026.2747085",
+    "detail_slug": "do-lifestyle-cues-from-politicians-boost-voter-support",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Political Communication",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2358,
+    "title": "Cloud infrastructure, scalability, and scale-making",
+    "title_zh": "云基础设施、可扩展性与规模建构",
+    "authors": [
+      "Devika Narayan",
+      "Jean‐Christophe Plantin"
+    ],
+    "institutions": [
+      "University of Bristol",
+      "London School of Economics and Political Science"
+    ],
+    "journal": "Information Communication & Society",
+    "published_date": "2026-12-15",
+    "relevance": "Low",
+    "score": null,
+    "abstract": "This special issue introduction argues that cloud infrastructure is a central, yet still understudied, mechanism of scale-making in contemporary digital capitalism. Cloud infrastructure is not a single technology but rather a multifaceted paradigm for organising hardware-software assemblages using large-scale data centres, in service of hyper-scalability, with modularity and elasticity at its core. We define scalability as the potential for sociotechnical systems to grow suddenly and dynamically, and scale-making as the socio-material practices through which this growth is achieved. Although we push the larger scholarly field to take the cloud’s infrastructural affordances very seriously, we highlight the variety of frictions, politics, and tensions that emerge from cloud dominance across industries and society. The introduction is organised around three thematic domains that frame key aspects of the field and the articles in the issue: Genealogies of Cloud Infrastructure; Power, Politics and Governance; and Industries, Organisations & Business Models. Taken together, the contributions deepen the understanding of what the cloud is, where it came from, and its cascading impacts, making the case that cloud infrastructure is a critical dimension of digital capitalism today.",
+    "abstract_zh": "本特刊导言指出，云基础设施是当代数字资本主义中塑造规模的核心机制，但至今仍未得到充分研究。云基础设施并非单一技术，而是一种多层面的范式：它利用大型数据中心组织硬件—软件组合，以实现超大规模扩展，其核心在于模块化与弹性。我们将可扩展性定义为社会技术系统突然且动态增长的潜能，将规模塑造定义为实现这种增长的社会物质实践。尽管我们呼吁更广泛的学术领域认真看待云基础设施所提供的条件，但也着重指出，云在各行业与社会中的主导地位引发了种种摩擦、政治问题与张力。本导言围绕三个主题领域展开，勾勒该领域及本期文章的关键面向：云基础设施的谱系；权力、政治与治理；以及产业、组织与商业模式。综上所述，本期论文加深了我们对云的本质、起源及其连锁影响的理解，并论证云基础设施是当今数字资本主义的一个关键维度。",
+    "summary": "文章将云基础设施视为当代数字资本主义中的规模化机制，梳理其历史、权力治理及产业组织影响，并介绍专题研究的主题框架。",
+    "reason": "主要为云基础设施与数字资本主义的理论性专题导论，未采用计算方法分析传播问题。",
+    "tags": [
+      "云基础设施",
+      "数字资本主义",
+      "理论综述"
+    ],
+    "method": "综述",
+    "doi": "10.1080/1369118x.2026.2767605",
+    "source_url": "https://doi.org/10.1080/1369118x.2026.2767605",
+    "detail_slug": "cloud-infrastructure-scalability-and-scale-making",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Information, Communication & Society",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2357,
+    "title": "‘You have to piece together what the truth is’: how media skepticism shapes information consumption and verification online",
+    "title_zh": "“你必须拼凑出真相究竟是什么”：媒体怀疑主义如何塑造在线信息消费与核实方式",
+    "authors": [
+      "Sang Jung Kim",
+      "Katy Biddle",
+      "Brian Ekdale"
+    ],
+    "institutions": [
+      "University of Iowa",
+      "Bradley University"
+    ],
+    "journal": "Information Communication & Society",
+    "published_date": "2026-12-15",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "This study examines how news distrust moderates the effects of political ideology on information consumption and verification practices online. Using a mixed-methods approach combining survey data (w1 = 1,869; w2 = 1,100), interviews (N = 76), and behavioral trace data (N = 1,446), we examine how trust and ideology shape information consumption and verification. Results show that news distrust is a distinct predictor of media behavior beyond partisanship. Conservatives high in news distrust consume lower quality, more ideologically slanted information than their most trusting counterparts. At the same time, lower-quality and more ideologically slanted information consumption among conservatives fosters greater distrust toward news outlets over time. Qualitative findings reveal divergent verification norms: news trusters rely on professional sources and lateral reading, whereas distrusters prioritize peer validation and personal judgment. These findings highlight how news distrust moderates partisan news consumption and information verification, and how such distrust is often intertwined with political ideology in online information consumption and validation.",
+    "abstract_zh": "本研究考察新闻不信任如何调节政治意识形态对在线信息消费与核验实践的影响。我们采用混合方法，结合调查数据（w1 = 1,869；w2 = 1,100）、访谈（N = 76）和行为轨迹数据（N = 1,446），考察信任与意识形态如何影响信息消费和核验。结果表明，除党派认同之外，新闻不信任也是媒体行为的一个独特预测因素。新闻不信任程度较高的保守派，相较于最信任新闻的保守派，会消费质量较低、意识形态倾向更强的信息。同时，保守派消费质量较低、意识形态倾向更强的信息，会随着时间推移加深其对新闻机构的不信任。定性研究结果揭示了不同的核验规范：信任新闻者依赖专业来源并采用横向阅读，而不信任新闻者则优先依靠同伴验证和个人判断。这些发现凸显了新闻不信任如何调节党派化新闻消费与信息核验，也表明这种不信任常与政治意识形态交织在一起，影响在线信息消费与验证。",
+    "summary": "研究新闻不信任与政治意识形态如何影响在线信息消费和核验行为，结合调查、访谈与行为追踪数据，发现不信任与保守派的信息选择及核验规范相关。",
+    "reason": "研究在线信息消费与核验，使用行为追踪数据，但摘要未明确采用计算分析方法。",
+    "tags": [
+      "在线信息消费",
+      "新闻信任",
+      "信息核验",
+      "行为追踪数据"
+    ],
+    "method": "量化分析",
+    "doi": "10.1080/1369118x.2026.2779114",
+    "source_url": "https://doi.org/10.1080/1369118x.2026.2779114",
+    "detail_slug": "you-have-to-piece-together-what-the-truth-is-how-media-skepticism-shapes-information-consumption-and-verification-online",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Information, Communication & Society",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2371,
+    "title": "Perpetrator erasure and responsibility framing in Western media headlines on child deaths in Gaza",
+    "title_zh": "西方媒体关于加沙儿童死亡事件的标题中的施害者抹除与责任框定",
+    "authors": [
+      "Alperen AVCI"
+    ],
+    "institutions": [
+      "Muş Alparslan University"
+    ],
+    "journal": "Media War & Conflict",
+    "published_date": "2026-12-14",
+    "relevance": "Low",
+    "score": null,
+    "abstract": "Media discourse shapes not only the visibility of civilian suffering but also how agency, causality and responsibility become publicly intelligible. This study examines how child deaths and suffering in Gaza are represented in 744 English-language headlines published between 7 October 2024 and 7 October 2025 across Reuters, BBC, The Wall Street Journal, National Post and Sky News. Using discourse-informed thematic analysis, the study identifies four interconnected representational mechanisms: perpetrator erasure, humanitarian crisis framing, emotional personalization without structural attribution and responsibility redistribution through moral equivalence and epistemic contestation. The findings reveal a central tension between the visibility of suffering and the visibility of responsibility. Palestinian children were frequently made visible through hunger, injury, displacement, illness and evacuation, while political agency, causal responsibility and the credibility of knowledge about their suffering were represented with varying degrees of explicitness across outlets. Rather than indicating a homogeneous Western media pattern or deliberate journalistic intent, these configurations varied substantially across the sampled organizations. The study contributes to genocide and mass atrocity scholarship, war-reporting research and the politics of recognition by demonstrating how humanitarian visibility can coexist with causal abstraction, constrained child agency and contested epistemic authority. It argues that the representation of children in mass civilian violence depends not only on whether suffering is visible, but also on how responsibility for that suffering becomes attributable, recognizable and publicly knowable.",
+    "abstract_zh": "媒体话语不仅塑造平民苦难的可见性，也影响行动主体性、因果关系与责任如何为公众所理解。本研究考察了 2024 年 10 月 7 日至 2025 年 10 月 7 日间，路透社、BBC、《华尔街日报》、《国家邮报》和天空新闻发表的 744 篇英文标题如何呈现加沙儿童的死亡与苦难。研究采用受话语分析启发的主题分析，识别出四种相互关联的表征机制：抹去施害者、人道主义危机框架、情感化个体呈现而不归因于结构性因素，以及通过道德等同和认识论争议转移责任。研究结果揭示了苦难的可见性与责任的可见性之间的核心张力。巴勒斯坦儿童经常通过饥饿、受伤、流离失所、疾病和撤离等情境进入公众视野；而在不同媒体机构的报道中，政治行动主体性、因果责任以及有关其苦难的知识之可信度，则以不同程度的明确性呈现。这些表征方式并不意味着西方媒体存在同质化模式，也不表明记者蓄意如此；它们在所抽取的媒体机构之间差异显著。本研究通过揭示人道主义层面的可见性如何与因果关系的抽象化、儿童行动主体性的受限以及认识论权威的争议并存，为种族灭绝与大规模暴行研究、战争报道研究及承认政治领域作出贡献。研究指出，在大规模平民暴力中，儿童形象的呈现不仅取决于其苦难是否可见，也取决于苦难责任如何得到归因、辨识，并成为公众能够获知的事实。",
+    "summary": "分析五家西方媒体关于加沙儿童死亡的744条英文标题，探讨受害者呈现、责任归因及加害者隐去等话语机制。",
+    "reason": "研究以话语主题分析考察传统新闻媒体标题，未涉及数字平台或计算方法。",
+    "tags": [
+      "媒体话语",
+      "战争报道",
+      "主题分析"
+    ],
+    "method": "质性分析",
+    "doi": "10.1177/17506352261509437",
+    "source_url": "https://doi.org/10.1177/17506352261509437",
+    "detail_slug": "perpetrator-erasure-and-responsibility-framing-in-western-media-headlines-on-child-deaths-in-gaza",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Media, War & Conflict",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2370,
+    "title": "Coercive ambiguity: How uncertainty controls journalism in Taliban-ruled Afghanistan",
+    "title_zh": "胁迫性模糊：不确定性如何控制塔利班统治下的阿富汗新闻业",
+    "authors": [
+      "Kaweh Kerami"
+    ],
+    "institutions": [
+      "Durham University"
+    ],
+    "journal": "Media War & Conflict",
+    "published_date": "2026-12-14",
+    "relevance": "Low",
+    "score": null,
+    "abstract": "This article develops the concept of coercive ambiguity to explain how journalists operate under uncertain media constraints in Taliban-ruled Afghanistan. The concept describes a configuration where laws are unstable or absent, some red lines are strictly enforced, and practices vary between provinces, making experience in one location an unreliable guide for another. Drawing on 32 semi-structured interviews across five geographical regions, 21 Taliban media directives, and a descriptive probe of domestic and exile news coverage, this article considers these conditions from the perspective of journalists. Respondents describe working amidst threats of arrest, violence, and economic insecurity. They often self-censor their reporting before receiving an explicit directive, sometimes beyond the rules known to them. These accounts indicate that uncertainty itself can box in journalism. The study cannot tell whether the ambiguity was deliberate, or isolate its effects from other forms of pressure.",
+    "abstract_zh": "本文提出“强制性模糊”这一概念，用以解释在塔利班统治下的阿富汗，记者如何在不确定的媒体限制中开展工作。该概念描述了一种情形：法律不稳定或缺失，某些红线却受到严格执行，各省的做法也不尽相同，因此在一地积累的经验无法可靠地指导另一地的工作。本文以记者的视角考察这些状况，依据包括对五个地理区域的32次半结构式访谈、21项塔利班媒体指令，以及对国内媒体和流亡媒体新闻报道的描述性考察。受访者称，他们在面临被捕、暴力和经济不安全等威胁的情况下工作。他们往往在收到明确指令之前就对报道进行自我审查，有时甚至超出他们所知的规则范围。这些叙述表明，不确定性本身就能限制新闻工作。本研究无法判断这种模糊性是否蓄意造成，也无法将其影响与其他形式的压力区分开来。",
+    "summary": "基于对记者的访谈、塔利班媒体指令及新闻报道，提出“强制性模糊”概念，分析规则不确定性如何促使阿富汗记者自我审查。",
+    "reason": "研究采用半结构式访谈和描述性材料分析，未涉及计算方法或计算传播核心议题。",
+    "tags": [
+      "新闻自由",
+      "自我审查",
+      "阿富汗",
+      "塔利班"
+    ],
+    "method": "质性分析",
+    "doi": "10.1177/17506352261498121",
+    "source_url": "https://doi.org/10.1177/17506352261498121",
+    "detail_slug": "coercive-ambiguity-how-uncertainty-controls-journalism-in-taliban-ruled-afghanistan",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Media, War & Conflict",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2365,
+    "title": "From platform governance to national security: political institutions, media translation, and the US regulation of TikTok",
+    "title_zh": "从平台治理到国家安全：政治制度、媒体翻译与美国对 TikTok 的监管",
+    "authors": [
+      "Yue Zhang",
+      "Kevin Fernandez",
+      "王宪生"
+    ],
+    "institutions": [],
+    "journal": "Journal of Information Technology & Politics",
+    "published_date": "2026-12-14",
+    "relevance": "High",
+    "score": null,
+    "abstract": "This study develops geopolitical recoding to explain how ownership tied to a geopolitical rival changes the political meaning of familiar platform risks. It examines how US political institutions defined TikTok as a security problem and how news translated those definitions across the 2019–2025 policy cycle. The analysis compares 4,429 official discourse units and 4,836 news headlines, using latent Dirichlet allocation for official texts and GSDMM for short titles. Semantic comparison, monthly trends and logistic regressions show that national-security and foreign-control definitions were reproduced most directly, while legislative and governance concerns were translated into deadlines, litigation, ownership negotiations and service consequences. Most associations surviving false-discovery correction occurred within the same month. Geopolitical recoding connects these findings by identifying how Chinese ownership links ordinary questions of data collection and algorithmic governance to foreign access and national control. Regulatory instruments also create reportable events through which institutional threat definitions acquire legal, commercial and social consequences. The findings explain how political institutions and journalism jointly organize the public interpretation of technology regulation.",
+    "abstract_zh": "本研究提出“地缘政治重编码”这一概念，以解释与地缘政治对手相关联的所有权如何改变人们对熟悉的平台风险的政治解读。研究考察了美国政治机构如何将 TikTok 界定为安全问题，以及新闻报道如何在 2019—2025 年政策周期中转述这些界定。分析比较了 4,429 个官方话语单元和 4,836 条新闻标题：对官方文本采用潜在狄利克雷分配（LDA），对短标题采用 GSDMM。语义比较、月度趋势分析和逻辑回归结果表明，国家安全和外国控制相关界定得到最直接的再现；立法和治理方面的关切则被转述为截止期限、诉讼、所有权谈判及服务影响。经错误发现校正后仍然成立的大多数关联都出现在同一个月内。地缘政治重编码将这些发现联系起来，揭示了中国所有权如何把对数据收集和算法治理的常见疑问，与外国访问和国家控制联系起来。监管工具也会促成可供报道的事件，使机构对威胁的界定产生法律、商业和社会后果。这些发现阐明了政治机构与新闻业如何共同塑造公众对技术监管的理解。",
+    "summary": "研究美国政治机构如何将 TikTok 界定为国家安全问题，以及新闻媒体如何转译相关定义。分析官方文本和新闻标题，发现国家安全与外国控制框架传播最直接，治理议题则通过监管事件呈现。",
+    "reason": "研究 TikTok 监管与政治传播，使用 LDA、GSDMM 和回归分析大规模官方文本与新闻标题。",
+    "tags": [
+      "TikTok",
+      "平台治理",
+      "政治传播",
+      "主题模型",
+      "新闻分析"
+    ],
+    "method": "计算传播学",
+    "doi": "10.1080/19331681.2026.2777353",
+    "source_url": "https://doi.org/10.1080/19331681.2026.2777353",
+    "detail_slug": "from-platform-governance-to-national-security-political-institutions-media-translation-and-the-us-regulation-of-tiktok",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Journal of Information Technology & Politics",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2363,
+    "title": "“By Blood, Sweat, and Tears”: Exploring Economically Marginalized Black Women’s Political Information Seeking Habits",
+    "title_zh": "“凭借鲜血、汗水与泪水”：探索经济边缘化的黑人女性寻求政治信息的习惯",
+    "authors": [
+      "Chelsea Peterson‐Salahuddin"
+    ],
+    "institutions": [
+      "University of Michigan"
+    ],
+    "journal": "Political Communication",
+    "published_date": "2026-12-14",
+    "relevance": "Low",
+    "score": null,
+    "abstract": "Ensuring all individuals can equitably engage in political information seeking (PIS) without institutional or systemic barriers is paramount to allowing equitable political knowledge and participation within our society. However, studies suggest economic marginalization, or limited access to resources necessary for full economic inclusion, in particular creates systemic barriers to PIS. Moreover, research suggests the impact of economic marginalization on equitable PIS may be particularly consequential for U.S. Black women, potentially due to socioeconomic implications of their historical PIS and participation habits as informed by their disenfranchisement at the intersection of anti-Black racist and sexist laws and policies. However, despite quantitative evidence, there is a paucity of qualitative research on the specific nuances of how U.S. Black women’s economic experiences of racial, gender, and economic marginalization dynamically interact to inform their contemporary PIS habits, and how this informs their political participation more broadly. To address this gap, this study conducted focus groups with N = 34 low-income U.S. Black women and follow-up interviews with a strategic sample of n = 17 participants following the 2024 national election. Findings reveal how individual and structural economic constraints distinctly shape PIS and participation for economically marginalized Black women, highlighting the role of political information access in shaping their political participation, and unsettling predominant social and academic narratives around political engagement.",
+    "abstract_zh": "确保所有个体都能在不存在制度性或系统性障碍的情况下，公平地寻求政治信息（political information seeking，PIS），对于实现社会中的政治知识获取与政治参与公平至关重要。然而，研究表明，经济边缘化——即获取充分融入经济所必需资源的机会有限——尤其会为 PIS 制造系统性障碍。此外，研究指出，经济边缘化对公平开展 PIS 的影响可能对美国黑人女性尤为深远，这或许是因为她们在反黑人种族主义与性别歧视法律和政策交织作用下遭受剥夺公民权，其历史上的 PIS 与参与习惯由此产生了社会经济层面的影响。尽管已有定量证据，但关于美国黑人女性在当代的种族、性别和经济边缘化经历如何动态交互作用，进而影响她们的 PIS 习惯，以及这又如何进一步影响其更广泛的政治参与，相关细节仍缺乏定性研究。为弥补这一空白，本研究在 2024 年全国大选后，对 N = 34 名低收入美国黑人女性开展焦点小组讨论，并从中策略性地选取 n = 17 名参与者进行后续访谈。研究结果揭示，个体层面与结构层面的经济限制以不同方式塑造了经济边缘化黑人女性的 PIS 与政治参与，凸显了政治信息获取在影响其政治参与方面的作用，并对有关政治参与的主流社会叙事与学术叙事提出了质疑。",
+    "summary": "研究通过焦点小组和访谈，探讨低收入黑人女性的经济限制如何影响其政治信息寻求与政治参与。",
+    "reason": "研究政治信息寻求，但仅采用焦点小组和访谈，未涉及计算方法或数字传播议题。",
+    "tags": [
+      "政治信息寻求",
+      "政治参与",
+      "经济边缘化",
+      "黑人女性"
+    ],
+    "method": "质性分析",
+    "doi": "10.1080/10584609.2026.2770499",
+    "source_url": "https://doi.org/10.1080/10584609.2026.2770499",
+    "detail_slug": "by-blood-sweat-and-tears-exploring-economically-marginalized-black-women-s-political-information-seeking-habits",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Political Communication",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2360,
+    "title": "Southern American English: Attitudes and (Non)Consensus Among Southerners and Non-Southerners",
+    "title_zh": "美国南方英语：南方人与非南方人之间的态度与（非）共识",
+    "authors": [
+      "Marko Dragojević",
+      "Jennifer Cramer",
+      "Zane Dayton"
+    ],
+    "institutions": [
+      "University of Kentucky",
+      "Marshall University"
+    ],
+    "journal": "Journal of Language and Social Psychology",
+    "published_date": "2026-12-14",
+    "relevance": "Low",
+    "score": null,
+    "abstract": "Americans typically rate Southern American English (SAE) speakers as less competent, but warmer, than General American English (GAE) speakers. This evaluative asymmetry is also transposed onto the varieties themselves, with SAE typically rated as less correct, but more pleasant, than GAE. The present study examined whether these evaluative patterns are consensual or vary as a function of Americans’ regional identity. Self-identified Southerners (n = 60) and non-Southerners (n = 84) listened to audio recordings of SAE and GAE speakers and rated them and their language on various traits. Findings showed that Americans’ ratings of speakers’ competence and language correctness were more consensual than their ratings of speakers’ warmth and language pleasantness, which varied as a function of listeners’ regional identity.",
+    "abstract_zh": "美国人通常认为，与通用美式英语（GAE）使用者相比，南部美式英语（SAE）使用者能力较弱，但更热情。这种评价上的不对称也投射到两种语言变体本身：南部美式英语通常被评为较不规范，但更悦耳。本研究考察这些评价模式是否具有共识性，还是会因美国人的地域身份而异。自我认同为南方人的受试者（n = 60）和非南方人（n = 84）听取了南部美式英语和通用美式英语使用者的录音，并对说话者及其语言的多种特征进行评分。研究结果表明，美国人对说话者能力和语言规范性的评价比对说话者热情度和语言悦耳度的评价更具共识性；后两者会随听者的地域身份而变化。",
+    "summary": "通过听音评分实验比较南方人与非南方人对南方英语和标准美式英语及其使用者的评价，发现能力与正确性评价较一致，温暖与愉悦度评价则因听者区域身份而异。",
+    "reason": "研究语言态度的实验性评分，未涉及计算方法、数字平台或传播技术议题。",
+    "tags": [
+      "语言态度",
+      "区域身份",
+      "实验研究"
+    ],
+    "method": "量化分析",
+    "doi": "10.1177/0261927x261516184",
+    "source_url": "https://doi.org/10.1177/0261927x261516184",
+    "detail_slug": "southern-american-english-attitudes-and-non-consensus-among-southerners-and-non-southerners",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Journal of Language and Social Psychology",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2359,
+    "title": "The AirDrop trap: technology-facilitated sexual violence in the everyday lives of women",
+    "title_zh": "隔空投送陷阱：技术助长的性暴力对女性日常生活的影响",
+    "authors": [
+      "Tom Divon",
+      "Nicolette Little"
+    ],
+    "institutions": [
+      "Hebrew University of Jerusalem",
+      "University of Alberta"
+    ],
+    "journal": "Information Communication & Society",
+    "published_date": "2026-12-14",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "AirDrop has become an unexpected site of technology-facilitated sexual violence (TFSV). We examine how Apple's iOS feature is weaponized by predatory men to send unsolicited sexually explicit content to Palestinian and Israeli women in public spaces, a practice participants describe as the ‘AirDrop trap.’ Drawing on interviews with 16 women (8 Israeli, 8 Palestinian), we use reflective remembering and walkthrough methods to reconstruct how these incidents unfold. Our findings reveal the hybrid nature of online and offline harms, with participants describing fear, disgust, and powerlessness, alongside disruptions to everyday mobility, as public space becomes a site of gendered constraint. While women adopted coping strategies such as humor, solidarity, and adjusting device settings or daily routines, many noted that visible religious and political markers, such as a hijab or an Israel Defense Forces (IDF) uniform, intensified their vulnerability, making them feel like ‘moving targets.’ Our findings underscore the need for improved user-centered design and legal responses to TFSV, while highlighting its broader neglect in non-Western contexts. By linking AirDrop's technical affordances to women's lived experiences, we show how sociopolitical conditions shape both technology-facilitated harm and possibilities for resistance.",
+    "abstract_zh": "AirDrop 已成为技术促成的性暴力（TFSV）意外滋生的场所。我们考察了掠夺性男性如何滥用 Apple 的 iOS 功能，在公共空间向巴勒斯坦女性和以色列女性发送未经请求的露骨色情内容；参与者将这种做法称为“AirDrop 陷阱”。通过访谈 16 名女性（8 名以色列女性、8 名巴勒斯坦女性），我们采用反思性回忆和情境走查方法，重构这些事件的发生过程。研究发现，线上与线下伤害具有混合性。参与者描述了恐惧、厌恶和无力感，以及日常出行受到干扰；公共空间由此成为限制女性行动的场所。女性采取了幽默、互助、调整设备设置或改变日常安排等应对策略，但许多人指出，可见的宗教和政治标识（如头巾或以色列国防军（IDF）制服）会加剧她们的脆弱处境，使她们觉得自己成了“移动靶子”。研究结果凸显了改进以用户为中心的设计以及针对 TFSV 的法律应对措施的必要性，同时也揭示了非西方语境下对此问题的普遍忽视。通过将 AirDrop 的技术特性与女性的亲身经历联系起来，我们展示了社会政治条件如何影响技术促成的伤害及抵抗的可能性。",
+    "summary": "基于对16名巴勒斯坦和以色列女性的访谈及走查，分析AirDrop如何被用于发送未经请求的色情内容，以及相关恐惧、日常行动受限、应对策略与社会政治因素。",
+    "reason": "研究技术媒介促成的性暴力与女性经验，议题与数字传播相关；但采用访谈和走查等质性方法，无计算分析。",
+    "tags": [
+      "技术促成的性暴力",
+      "AirDrop",
+      "数字传播",
+      "性别与技术"
+    ],
+    "method": "质性分析",
+    "doi": "10.1080/1369118x.2026.2685115",
+    "source_url": "https://doi.org/10.1080/1369118x.2026.2685115",
+    "detail_slug": "the-airdrop-trap-technology-facilitated-sexual-violence-in-the-everyday-lives-of-women",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Information, Communication & Society",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2352,
+    "title": "Democratic and undemocratic discourse in encrypted spaces: analyzing authentic WhatsApp messages and user behavior during the 2024 Sri Lankan presidential election",
+    "title_zh": "加密空间中的民主与非民主话语：分析2024年斯里兰卡总统选举期间真实的 WhatsApp 消息与用户行为",
+    "authors": [
+      "Margaret Olivia Leu",
+      "Iris Ong",
+      "Elias Davis",
+      "Claire Goldman",
+      "Daniel Richardson et al."
+    ],
+    "institutions": [],
+    "journal": "Journal of Information Technology & Politics",
+    "published_date": "2026-12-13",
+    "relevance": "High",
+    "score": null,
+    "abstract": "Encrypted messaging platforms like WhatsApp play a dual role in contemporary electoral contexts: they facilitate democratic engagement while also enabling the spread of disinformation. We examine WhatsApp’s influence during Sri Lanka’s 2024 presidential election – a competitive contest held months after the country enacted criminal penalties for online speech – drawing on an original dataset of anonymized messages collected from publicly advertised groups and channels. We investigate whether particular characteristics of WhatsApp groups correlate with democratic or undemocratic message content and user behaviors, thereby informing the conditions under which WhatsApp acts as a tool for political manipulation versus civic mobilization. Our findings highlight the platform’s role as both amplifier and filter of political discourse, raising new questions about accountability, transparency, and democratic resilience in closed digital environments. Our work contributes to the growing literature on political communication in encrypted spaces and underscores the need for greater research into regulatory and civic strategies tailored to these unique information environments.",
+    "abstract_zh": "WhatsApp 等加密通信平台在当代选举情境中发挥着双重作用：既促进民主参与，也为虚假信息传播提供了便利。我们考察 WhatsApp 在斯里兰卡 2024 年总统选举期间的影响。此次竞争激烈的选举举行于该国对网络言论施加刑事处罚数月之后。研究基于一套原创数据集，其中包含从公开宣传的群组和频道收集的匿名化消息。我们探究 WhatsApp 群组的特定特征是否与民主或非民主的消息内容及用户行为相关，从而揭示 WhatsApp 在何种条件下会成为政治操纵工具，或成为公民动员手段。研究结果凸显了该平台作为政治话语放大器和过滤器的双重作用，并引发了关于封闭数字环境中的问责制、透明度与民主韧性的新问题。本研究为加密空间中的政治传播研究不断扩展的文献作出贡献，并强调有必要进一步研究针对这些独特信息环境的监管与公民策略。",
+    "summary": "研究斯里兰卡 2024 年总统选举期间 WhatsApp 群组的民主与非民主话语及用户行为，分析群组特征与政治内容之间的关联。",
+    "reason": "研究选举期间 WhatsApp 群组中的政治传播，基于匿名消息数据分析内容与用户行为。",
+    "tags": [
+      "WhatsApp",
+      "政治传播",
+      "选举",
+      "虚假信息",
+      "数字方法"
+    ],
+    "method": "计算传播学",
+    "doi": "10.1080/19331681.2026.2771964",
+    "source_url": "https://doi.org/10.1080/19331681.2026.2771964",
+    "detail_slug": "democratic-and-undemocratic-discourse-in-encrypted-spaces-analyzing-authentic-whatsapp-messages-and-user-behavior-during-the-2024-sri-lankan-presidential-election",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Journal of Information Technology & Politics",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2355,
+    "title": "Time-critical discipline: Shooting in the game and the military media",
+    "title_zh": "时间紧迫型训练：游戏中的射击与军事媒体",
+    "authors": [
+      "Michał Dawid Żmuda"
+    ],
+    "institutions": [
+      "University of Rzeszów"
+    ],
+    "journal": "Media War & Conflict",
+    "published_date": "2026-12-12",
+    "relevance": "Low",
+    "score": null,
+    "abstract": "The scientific discourse tends to posit video games as representations or simulations of military actions. I argue that the game medium itself materializes a militaristic model: the apparatus of shooting. I explore the apparatus through the technical relations between games (Wild Gunman and Dragon’s Lair), weapon-like devices used to run them (a cathode ray tube shooting electron particles, a laserdisc player shooting light), and militaristic uses of photography (the Rapatronic). All the analyzed devices base their work around a time-critical reaction to light (a flash on the screen, a laser, an atomic explosion). The apparatus of shooting implements light and timing as disciplinary methods, producing subjects who embody firing weapons and follow the principles of synchronization. The media archeological analysis shows that the relation between the game and the military media rests not only in the depictions of war but also in the shooting operation, which exploits the temporal limits of the human mind.",
+    "abstract_zh": "科学论述往往将电子游戏视为军事行动的再现或模拟。我认为，游戏媒介本身就物质化了一种军事主义模式：射击装置。我通过考察游戏（《Wild Gunman》和《Dragon’s Lair》）、用于运行这些游戏的类武器设备（以阴极射线管发射电子粒子、以激光影碟机发射光线），以及摄影的军事用途（Rapatronic）之间的技术关系，探讨这一装置。所有分析的设备都围绕对光线的限时反应展开（屏幕闪光、激光、原子爆炸）。射击装置将光线与计时用作规训手段，塑造出体现武器开火行为、遵循同步原则的主体。媒介考古学分析表明，游戏与军事媒介之间的关联不仅在于对战争的描绘，也在于射击操作本身——这种操作利用了人类心智的时间局限。",
+    "summary": "文章分析电子游戏中的射击操作及相关技术装置，指出其通过光线与时间反应塑造军事化的纪律与主体。",
+    "reason": "论文以媒介考古和批判性理论分析游戏与军事媒介的关系，未使用计算方法或经验数据。",
+    "tags": [
+      "电子游戏",
+      "军事媒介",
+      "媒介考古",
+      "批判性分析"
+    ],
+    "method": "理论分析",
+    "doi": "10.1177/17506352261509436",
+    "source_url": "https://doi.org/10.1177/17506352261509436",
+    "detail_slug": "time-critical-discipline-shooting-in-the-game-and-the-military-media",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Media, War & Conflict",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2353,
+    "title": "When algorithms govern: experimental evidence on AI administrative decisions and public trust in government",
+    "title_zh": "当算法行使治理权：关于人工智能行政决策与公众政府信任的实验性证据",
+    "authors": [
+      "Xuchuan Lei",
+      "Lihao Wang"
+    ],
+    "institutions": [],
+    "journal": "Journal of Information Technology & Politics",
+    "published_date": "2026-12-12",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "As AI systems are increasingly used in administrative decision-making, understanding how they shape citizens’ trust in government is an important governance question. Drawing on an integrative model of trust, this study compares perceived agency (competence), algorithmic transparency (integrity), and procedural justice (benevolence) as parallel mediators linking approval-agent type to public trust, while examining whether these relationships vary across approval outcomes and service scenarios. A 3 × 2 × 2 vignette experiment in China (N = 499, March 2026) was analyzed using observed-variable path analysis and regression-based parallel mediation with 5,000 bootstrap replications. Perceived agency was the only full-sample indirect pathway whose 95% confidence interval excluded zero and was significantly stronger than procedural justice, but not algorithmic transparency. Formal comparisons found no significant moderation by approval outcome or service scenario. The study offers a bounded account of trust in AI administrative decisions and indicates that case-specific judgment merits attention alongside transparency, procedural safeguards, and institutional accountability.",
+    "abstract_zh": "随着 AI 系统日益应用于行政决策，理解其如何塑造公民对政府的信任，已成为一项重要的治理议题。本研究基于信任整合模型，将感知能动性（能力）、算法透明度（正直性）和程序正义（善意）作为并行中介变量，考察它们如何连接审批主体类型与公众信任，同时探讨这些关系是否因审批结果和服务情境而异。研究对中国的一项 3 × 2 × 2 情境实验（N = 499，2026 年 3 月）进行分析，采用观测变量路径分析和基于回归的并行中介分析，并进行 5,000 次自助法重复抽样。感知能动性是全样本中唯一一个 95% 置信区间不包含零的间接路径，其效应显著强于程序正义，但与算法透明度相比并无显著差异。正式比较未发现审批结果或服务情境具有显著调节作用。本研究对 AI 行政决策中的信任作出了有限范围的阐述，并指出，除透明度、程序保障和机构问责外，也应关注针对具体个案的判断。",
+    "summary": "基于中国499名参与者的情境实验，考察AI行政审批及其感知能动性、透明度和程序公正如何影响公众对政府的信任。感知能动性是主要中介路径，审批结果和服务场景未显著调节相关关系。",
+    "reason": "研究人工智能行政决策对公众政府信任的影响，但采用传统情境实验与回归分析，未使用计算方法。",
+    "tags": [
+      "人工智能",
+      "公众信任",
+      "行政决策",
+      "情境实验"
+    ],
+    "method": "量化分析",
+    "doi": "10.1080/19331681.2026.2777352",
+    "source_url": "https://doi.org/10.1080/19331681.2026.2777352",
+    "detail_slug": "when-algorithms-govern-experimental-evidence-on-ai-administrative-decisions-and-public-trust-in-government",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Journal of Information Technology & Politics",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2351,
+    "title": "Political Violence Against Women on X and Democratic Erosion: Mexico’s 2024 Presidential Election",
+    "title_zh": "X平台上针对女性的政治暴力与民主侵蚀：墨西哥2024年总统选举",
+    "authors": [
+      "Cárdenas-Arguedas S.",
+      "Hernandez-Gutiérrez J. C",
+      "Gorostiza-Cervino A."
+    ],
+    "institutions": [
+      "Universidad Nacional Autónoma de México",
+      "Universidad de Granada",
+      "Universidad de Málaga"
+    ],
+    "journal": "Political Communication",
+    "published_date": "2026-12-10",
+    "relevance": "High",
+    "score": null,
+    "abstract": "This article examines discursive political violence against women on social media as an understudied mechanism of democratic erosion during Mexico’s 2024 presidential election, a historic contest in which, for the first time, the two leading candidates with real chances of victory were women: Claudia Sheinbaum Pardo and Xóchitl Gálvez Ruiz. Moving beyond general partisan attack discourse, we examine how such violence operates as a structural political discourse and a communicative mechanism, silencing counter-hegemonic female voices in the digital public sphere, discouraging their future political participation, and eroding the foundational democratic norm of political equality and plurality. Using X’s API and Python, we collected and analyzed 1,429,150 replies to the candidates’ posts between 12 June 2023, and 18 January 2024. Our findings reveal how digital platforms become sites for discursive autocratic and patriarchal expressions, deploying systematic patterns of aggression rooted in gender stereotypes and intersecting forms of violence. Results show that Sheinbaum was primarily targeted with accusations of political dependence on former president Andrés Manuel López Obrador (AMLO), a narrative strategically crafted to undermine her autonomy and legitimacy as a leader. In contrast, Gálvez faced persistent attacks targeting her physical appearance and questioning the legitimacy of her Indigenous self-identification, framing her background as an opportunistic electoral gimmick. This demonstrates how hegemonic political discourses intersect sexism with racism and classism to exclude non-conforming voices from public life. We propose an analytical framework of discursive political violence against women, highlighting how online spaces reproduce patriarchal structures and discourses that corrode democratic norms. These findings underscore the urgent need for communication-focused strategies and regulatory responses to counter this form of democratic backsliding.",
+    "abstract_zh": "本文探讨社交媒体上针对女性的言语政治暴力，将其视为墨西哥2024年总统选举期间民主侵蚀的一种尚未得到充分研究的机制。这场具有历史意义的选举中，两位最有望获胜的候选人首次均为女性：Claudia Sheinbaum Pardo 和 Xóchitl Gálvez Ruiz。我们不再局限于一般性的党派攻击言论，而是考察此类暴力如何作为一种结构性政治话语和传播机制运作：它在数字公共领域压制反霸权女性声音，打击她们未来参与政治的意愿，并侵蚀政治平等与多元这一民主的根本规范。我们利用 X 的 API 和 Python，收集并分析了2023年6月12日至2024年1月18日期间针对两位候选人帖文的1,429,150条回复。研究发现，数字平台已成为言语专制主义和父权主义表达的场所，系统性地施加根植于性别刻板印象及交织性暴力形式的攻击。结果显示，Sheinbaum 主要遭到指控，被称为依附于前总统 Andrés Manuel López Obrador（AMLO）；这一叙事经过策略性建构，意在削弱她作为领导者的自主性与正当性。相比之下，Gálvez 持续遭受针对其外貌的攻击，其原住民身份认同的正当性也受到质疑；她的出身被描绘成投机取巧的选举噱头。这表明，霸权政治话语如何将性别歧视与种族主义、阶级歧视交织起来，把不符合规范的声音排斥在公共生活之外。我们提出一个针对女性的言语政治暴力分析框架，强调网络空间如何再生产父权结构与话语，从而侵蚀民主规范。研究结果凸显了迫切需要制定以传播为重点的策略并采取监管措施，以遏制这种民主倒退。",
+    "summary": "基于墨西哥2024年总统选举期间 X 平台逾142万条回复，分析针对女性候选人的话语暴力，揭示性别、种族与阶级歧视如何削弱政治平等与民主规范。",
+    "reason": "研究社交媒体政治传播，使用 X API、Python 对逾 140 万条回复进行计算分析。",
+    "tags": [
+      "社交媒体",
+      "政治传播",
+      "性别暴力",
+      "民主侵蚀",
+      "数字方法"
+    ],
+    "method": "计算传播学",
+    "doi": "10.1080/10584609.2026.2764439",
+    "source_url": "https://doi.org/10.1080/10584609.2026.2764439",
+    "detail_slug": "political-violence-against-women-on-x-and-democratic-erosion-mexico-s-2024-presidential-election",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Political Communication",
+    "volume": "",
+    "issue": ""
+  },
+  {
     "id": 2349,
     "title": "Las redes sociales del deporte español: Interacción y compromiso digital con las federaciones deportivas",
     "title_zh": "西班牙体育的社交网络：与体育联合会的数字互动与参与度",
@@ -6010,7 +6749,10 @@
     "authors": [
       "Fabrizio Li Vigni"
     ],
-    "institutions": [],
+    "institutions": [
+      "Centre d'Etudes et de Recherches Administratives, Politiques et Sociales",
+      "Centre Internet et Société"
+    ],
     "journal": "Journal of Information Technology & Politics",
     "published_date": "2026-10-12",
     "relevance": "Low",
@@ -7177,6 +7919,79 @@
     "tracked_journal": "Information, Communication & Society",
     "volume": "",
     "issue": ""
+  },
+  {
+    "id": 2366,
+    "title": "Curated Collectives of Conspiracism: The Co-Construction of (Paranoid) Misogyny in X’s “Incel Talk” Community",
+    "title_zh": "阴谋论主义的策展式集体：X 的“Incel Talk”社群中（偏执型）厌女主义的共同建构",
+    "authors": [
+      "Piotr Marczyński",
+      "Mathilda Åkerlund"
+    ],
+    "institutions": [
+      "Université libre de Bruxelles",
+      "University of Gothenburg"
+    ],
+    "journal": "Social Media + Society",
+    "published_date": "2026-10-01",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "Among the lesser-studied changes introduced following Musk’s takeover of Twitter/X was the increased emphasis on the now-deprecated “Communities” feature. In this article, we use the “Incel Talk” Community as a case study to analyze how the feature enabled the collective curation and amplification of extremist expressions of misogyny. We pose two interrelated research questions: (RQ1) What kinds of users engaged in the Community, and how and to what extent did different users contribute? (RQ2) What characterized misogynist discourse in the Community, and how did users collectively construct and negotiate it? To answer these questions, we collected all posts published in the “Incel Talk” Community between June 15 and September 15, 2025, totaling 16,688 posts by 2,959 unique users. Our analysis shows great variation in user activity and self-representation. We identify account types spanning from dedicated incels and ideologically driven users to seemingly ordinary accounts unaffiliated with incel culture. Despite heterogeneous activity and self-expressed identity, we find that incel-centered identity and community building, misogynist meaning-making, and overtly dehumanizing discourse were at the core of the Community. We show how some users played key roles in facilitating discussion and how the nested reply structure enabled by X helps curate content, allowing users to co-construct the Community’s identity by building on each other’s contributions. Taken together, we illustrate how the Incel Talk Community—as an example of X’s push for insulated spaces and an absence of meaningful moderation—fosters persecution-driven misogyny, enabling both affective validation and ideological elaboration of conspiratorial misogynist worldviews.",
+    "abstract_zh": "在马斯克收购 Twitter/X 后推出、但研究相对较少的一项变化，是提高了对现已弃用的“Communities”功能的重视。本文以“Incel Talk”Community 为案例，分析该功能如何促进对极端厌女表达的集体策展与放大。我们提出两个相互关联的研究问题：（RQ1）哪些类型的用户参与了该 Community，不同用户如何以及在多大程度上作出贡献？（RQ2）该 Community 中的厌女话语有何特征？用户又如何共同构建和协商这些话语？为回答这些问题，我们收集了 2025 年 6 月 15 日至 9 月 15 日期间发布在“Incel Talk”Community 中的全部帖子，共计 2,959 名独立用户发布的 16,688 条帖子。分析显示，用户的活跃程度和自我呈现方式差异很大。我们识别出多种账号类型，从专门从事 incel 活动、受意识形态驱动的用户，到看似普通且与 incel 文化无关的账号。尽管用户的活跃程度和自我表达的身份各不相同，但我们发现，以 incel 为中心的身份与社群建构、厌女意义的塑造，以及公然非人化的话语，是该 Community 的核心。我们展示了部分用户如何在促进讨论方面发挥关键作用，以及 X 所支持的嵌套回复结构如何帮助策展内容，使用户得以在彼此贡献的基础上共同建构 Community 的身份。总而言之，我们以 Incel Talk Community 为例说明，X 推动封闭空间、却缺乏实质性内容审核，这一做法如何助长由受迫害感驱动的厌女主义，使用户既能在情感层面获得认同，也能在意识形态层面拓展阴谋论式的厌女世界观。",
+    "summary": "以 X 的“Incel Talk”社区为案例，分析用户参与及厌女话语的集体建构，指出社区互动与回复结构促进了身份凝聚和阴谋式厌女观念的传播。",
+    "reason": "研究聚焦 X 社区及厌女话语，议题相关；但摘要未明确使用 NLP、网络分析等计算方法。",
+    "tags": [
+      "社交媒体",
+      "X社区",
+      "极端主义",
+      "厌女话语",
+      "阴谋论"
+    ],
+    "method": "质性分析",
+    "doi": "10.1177/20563051261512661",
+    "source_url": "https://doi.org/10.1177/20563051261512661",
+    "detail_slug": "curated-collectives-of-conspiracism-the-co-construction-of-paranoid-misogyny-in-x-s-incel-talk-community",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Social Media + Society",
+    "volume": "12",
+    "issue": "4"
+  },
+  {
+    "id": 2354,
+    "title": "Grief as Influence: Everyday Mundanities, Collective Vernacular, and Commercial Branding of Grief on TikTok",
+    "title_zh": "作为影响力的悲伤：TikTok 上日常琐事、集体俗语与悲伤的商业品牌化",
+    "authors": [
+      "Himani Joshi",
+      "Nilou Davoudi"
+    ],
+    "institutions": [
+      "RMIT University",
+      "University of British Columbia"
+    ],
+    "journal": "Social Media + Society",
+    "published_date": "2026-10-01",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "This article examines the emergence of grief influencers on TikTok through a case study of @kaitgrange, a creator who has amassed over 346,000 followers by documenting her experience of loss through a serialised content playlist titled ‘lets not rot ’ (lnr). Analysing 257 posts alongside audience comments, we trace a trajectory from documenting her grief experience, through the collective vernacularisation of ‘lets not rot’, to the conversion of the phrase into her commercial brand. Our analysis makes three contributions to scholarship on digital grief and influencer culture. First, we introduce the concept of quotidian persistence to describe a mode of grief expression that resists spectacular representations of loss in favour of the visible performance of everyday routine. Second, we demonstrate how a creator’s grief experience can be collectively renegotiated by audiences into a shared platform vernacular (Gibbs et al., 2015) that accommodates diagnostic, permissive, and adaptive uses. Third, we show how this collectively produced vernacular can be converted into proprietary merchandise. We argue that this documentation-to-vernacular-to-brand arc exposes a condition of grief-influencing under platform capitalism, wherein personal grief narratives, community formation and commercial enterprise merge as concurrent operations.",
+    "abstract_zh": "本文通过对 TikTok 创作者 @kaitgrange 的案例研究，探讨哀伤网红的兴起。她通过名为“lets not rot”（lnr）的系列内容播放列表记录自己的丧失经历，已积累超过 346,000 名粉丝。我们分析了 257 条帖子及其受众评论，梳理出一条发展轨迹：从记录个人哀伤经历，到“lets not rot”一词在集体中转化为平台惯用语，再到该词被打造为其商业品牌。我们的分析为数字哀伤与网红文化研究作出三点贡献。首先，我们提出“日常延续性”这一概念，用以描述一种哀伤表达方式：它不采用引人瞩目的丧失呈现，而是通过可见地展演日常惯例来表达哀伤。其次，我们表明，受众可以集体重新协商创作者的哀伤经历，将其转化为共享的平台惯用语（Gibbs et al., 2015），并赋予其诊断性、许可性和适应性用途。第三，我们展示了这种集体生成的惯用语如何被转化为专有商品。我们认为，在平台资本主义下，从记录到惯用语再到品牌的这一发展轨迹，揭示了哀伤网红所处的一种状况：个人哀伤叙事、社群形成与商业经营作为并行实践彼此交融。",
+    "summary": "通过分析 TikTok 创作者的 257 条帖子及受众评论，探讨哀伤表达如何转化为集体平台话语，并进一步成为商业品牌。",
+    "reason": "研究聚焦 TikTok 网红与平台传播，但采用单个创作者案例的质性内容分析，未使用计算方法。",
+    "tags": [
+      "TikTok",
+      "数字哀伤",
+      "网红文化",
+      "平台商业化"
+    ],
+    "method": "质性分析",
+    "doi": "10.1177/20563051261512536",
+    "source_url": "https://doi.org/10.1177/20563051261512536",
+    "detail_slug": "grief-as-influence-everyday-mundanities-collective-vernacular-and-commercial-branding-of-grief-on-tiktok",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Social Media + Society",
+    "volume": "12",
+    "issue": "4"
   },
   {
     "id": 2307,
@@ -8946,6 +9761,46 @@
     "tracked_journal": "Information, Communication & Society",
     "volume": "",
     "issue": ""
+  },
+  {
+    "id": 2356,
+    "title": "How populist messages influence (non-)normative collective action intentions: a social identity approach",
+    "title_zh": "民粹主义信息如何影响（非）规范性集体行动意向：一种社会认同视角",
+    "authors": [
+      "Darian Harff",
+      "Odysseas Sylamianakis",
+      "Michael Hameleers",
+      "Desirée Schmuck"
+    ],
+    "institutions": [
+      "University of Vienna",
+      "GESIS - Leibniz Institute for the Social Sciences",
+      "KU Leuven",
+      "University of Amsterdam"
+    ],
+    "journal": "International Journal of Public Opinion Research",
+    "published_date": "2026-09-21",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "Although populism has become an increasing societal concern in recent years, research on the association between populist messages and nonnormative forms of political participation (e.g., road blockings or vandalism) remains limited. More specifically, psychological mechanisms behind this relationship have only partly been explored. Addressing this research gap, we investigated the link between exposure to populist mobilization frames and collective action intentions (CAIs) in the context of student protests against university police in Greece, using the Social Identity Model of Collective Action (SIMCA) as a theoretical framework. To test our hypotheses, we conducted a longitudinal between-subjects experiment with three time points among Greek university students (NT1 = 212; NT3 = 163). Findings showed that exposure to populist mobilizing messages compared with neutral political messages on the same topic is associated with heightened levels of relative deprivation, group identification, and collective efficacy among students, but only directly following stimulus exposure. In turn, relative deprivation (at time point 1) was positively linked to normative and nonnormative nonviolent CAIs at time point 2. Meanwhile, the SIMCA was less suitable for predicting the relationship between populist mobilization frames and violent CAIs, even when taking varying levels of political cynicism among students into account.",
+    "abstract_zh": "尽管近年来民粹主义日益成为社会关注的问题，但关于民粹主义信息与非规范性政治参与形式（如封堵道路或蓄意破坏公物）之间关联的研究仍然有限。更具体而言，这种关联背后的心理机制仅得到部分探讨。为弥补这一研究空白，我们以希腊学生抗议大学警察为背景，采用集体行动社会认同模型（SIMCA）作为理论框架，考察了接触民粹主义动员框架与集体行动意向（CAIs）之间的联系。为检验假设，我们对希腊大学生开展了一项包含三个时间点的纵向被试间实验（NT1 = 212；NT3 = 163）。研究结果表明，与同一议题上的中性政治信息相比，接触民粹主义动员信息与学生相对剥夺感、群体认同和集体效能感的提升相关，但这种关联仅出现在接触刺激之后。进而，相对剥夺感（时间点1）与时间点2的规范性和非规范性非暴力集体行动意向呈正相关。与此同时，即便考虑到学生政治犬儒主义程度的差异，SIMCA在预测民粹主义动员框架与暴力集体行动意向之间的关系方面仍不太适用。",
+    "summary": "基于希腊大学生的纵向实验，考察民粹主义动员信息如何通过相对剥夺感、群体认同和集体效能影响规范与非规范集体行动意向。",
+    "reason": "研究政治传播与民众行动意向，但采用传统纵向实验，未涉及计算方法或数字数据分析。",
+    "tags": [
+      "民粹主义传播",
+      "集体行动",
+      "政治传播",
+      "纵向实验"
+    ],
+    "method": "量化分析",
+    "doi": "10.1093/ijpor/edag032",
+    "source_url": "https://doi.org/10.1093/ijpor/edag032",
+    "detail_slug": "how-populist-messages-influence-non-normative-collective-action-intentions-a-social-identity-approach",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "International Journal of Public Opinion Research",
+    "volume": "38",
+    "issue": "4"
   },
   {
     "id": 2350,
