@@ -1,33 +1,26 @@
 {
   "topic_id": "topic_048453e4",
-  "label": "数字平台中的集体行动与政治表达",
-  "description": "研究异质信息接触下的集体行为，以及社交平台上的政治表达、数字民粹主义与性别化暴力。",
-  "why_hot": "近30天日均发表速度约为此前150天的0.5倍，研究活动降温。",
-  "hot_score": 39,
-  "growth": -0.535,
-  "growth_rate": -0.535,
-  "recent_rate": 0.1333,
-  "baseline_rate": 0.2867,
-  "recent_count": 4,
-  "baseline_count": 43,
-  "total_count": 47,
+  "label": "社交媒体中的政治表达与参与",
+  "description": "研究社交媒体上的政治暴力、数字民粹表达与迷因传播，并关注组织账号的互动和公众参与。",
+  "why_hot": "近30天日均发表速度较此前150天下降64%，研究活动显著降温。",
+  "hot_score": 35,
+  "growth": -0.643,
+  "growth_rate": -0.643,
+  "recent_rate": 0.1,
+  "baseline_rate": 0.28,
+  "recent_count": 3,
+  "baseline_count": 42,
+  "total_count": 45,
   "journal_count": 12,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
-    "collective behavior",
-    "information exposure",
+    "social media",
+    "political communication",
     "digital populism",
-    "online political expression"
+    "online engagement"
   ],
   "papers": [
-    {
-      "id": 2364,
-      "title": "Collective behavior under heterogeneous information exposure",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-12-15",
-      "summary": "论文扩展经典阈值模型，分析个体对潜在参与者规模的感知误差如何影响操作阈值分布、参与动态及集体参与均衡。"
-    },
     {
       "id": 2349,
       "title": "Las redes sociales del deporte español: Interacción y compromiso digital con las federaciones deportivas",
@@ -272,13 +265,6 @@
       "journal": "Political Communication",
       "published_date": "2026-07-29",
       "summary": "研究美国国会男女议员政治传播中的幸福感差异，可能基于文本分析，但具体方法未明示。"
-    },
-    {
-      "id": 56,
-      "title": "The echoes from social media: modeling how filter bubbles and network structure shape echo chamber emergence",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-07-27",
-      "summary": "通过agent-based模型整合社交网络与意见动态，模拟不同同质性和选择性暴露条件下回音室的形成，发现信息暴露显著影响回音室涌现，而算法过滤不一定保证其持续。"
     },
     {
       "id": 204,

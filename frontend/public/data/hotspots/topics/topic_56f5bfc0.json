@@ -1,26 +1,33 @@
 {
   "topic_id": "topic_56f5bfc0",
-  "label": "数字威权与线上政治话语",
-  "description": "关注平台治理与国家安全、加密空间中的政治讨论，以及冲突和阴谋叙事的媒介呈现。",
-  "why_hot": "近30天日均发表速度约为此前150天的1.3倍，研究活动升温。",
-  "hot_score": 79,
-  "growth": 0.316,
-  "growth_rate": 0.316,
+  "label": "危机中的政治传播与媒体话语",
+  "description": "关注危机情境下媒体监督、政治话语与数字平台治理，及阴谋叙事和数字威权的传播机制。",
+  "why_hot": "近30天日均发表速度较此前150天提升52%，研究活动明显升温。",
+  "hot_score": 82,
+  "growth": 0.515,
+  "growth_rate": 0.515,
   "recent_rate": 0.3333,
-  "baseline_rate": 0.2533,
+  "baseline_rate": 0.22,
   "recent_count": 10,
-  "baseline_count": 38,
-  "total_count": 48,
-  "journal_count": 8,
+  "baseline_count": 33,
+  "total_count": 43,
+  "journal_count": 7,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
-    "digital authoritarianism",
+    "political communication",
+    "media discourse",
     "platform governance",
-    "political discourse",
-    "media framing"
+    "digital authoritarianism"
   ],
   "papers": [
+    {
+      "id": 2376,
+      "title": "Do Watchdogs Become Tame During Crises? Media Coverage of the German Government Across the Refugee Crisis, the COVID-19 Pandemic, and the War in Ukraine",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-12-20",
+      "summary": "基于德国媒体逾1.1万条新闻的人工内容分析，比较难民危机、新冠疫情、乌克兰战争及常规时期政府曝光度与评价，发现危机期间政府更受关注且评价较少负面。"
+    },
     {
       "id": 2372,
       "title": "Digital Authoritarianism as Structural Violence: A Study of Everyday Life in Jammu and Kashmir",
@@ -92,13 +99,6 @@
       "summary": "文章提出并扩展“压制—摧毁—引导”（SDD）框架，分析俄罗斯在瑞典加入北约过程中如何随“杠杆点”变化调整对抗性叙事策略，并归纳出“杠杆条件性叙事重校准”机制。"
     },
     {
-      "id": 2249,
-      "title": "AI governance, disinformation, and democratic resilience: mapping the 2019–2025 literature and developing a Taiwan-informed framework",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-11-12",
-      "summary": "研究以2019–2025年211篇文献构建语料，做文献计量图谱，识别AI、虚假信息、深度伪造、平台与信任的交叉，并结合台湾证据综合，提出民主韧性的瓶颈框架，强调验证、问责与学习接口的衔接。"
-    },
-    {
       "id": 2223,
       "title": "Beyond Digital Access: Social Resilience to Political Misinformation in Rural Indonesia",
       "journal": "Political Communication",
@@ -148,20 +148,6 @@
       "summary": "论文重新概念化信息行动为“宣传基础设施”，以Pravda网络文章及元数据为数据集，分析宣传网络的结构与运作机制。"
     },
     {
-      "id": 2159,
-      "title": "Two Paths of Conversation: How Stories and Statistics are Associated With Community Engagement in Online Debate Surrounding Vaccine Science Skeptical Content",
-      "journal": "Communication Research",
-      "published_date": "2026-10-17",
-      "summary": "该研究基于Reddit r/DebateVaccines大规模数据，结合LLM辅助观察分析，考察叙事与统计证据如何关联疫苗科学怀疑内容的社区参与和对话演化。"
-    },
-    {
-      "id": 2164,
-      "title": "Real versus AI-generated war videos: comparative effects on viewer attitudes, emotional arousal, and behavioral intentions",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-10-14",
-      "summary": "研究通过随机实验比较真实与AI生成战争视频对社交媒体用户感知真实性、信任、情绪唤醒、态度及行为意向的影响。"
-    },
-    {
       "id": 2151,
       "title": "The Threads that Fray: Wedge strategies and Chinese influence operations in the Indo-Pacific",
       "journal": "Journal of Information Technology & Politics",
@@ -176,25 +162,11 @@
       "summary": "研究比较俄乌战争期间两国政治精英在 Telegram 上的传播策略，基于 2019—2024 年帖文数据，分析发文量、主题内容与行为体参与度变化，发现乌克兰精英侧重战争动员而俄罗斯精英采用转移注意力的策略，且传播模式因政党规模而异。"
     },
     {
-      "id": 2366,
-      "title": "Curated Collectives of Conspiracism: The Co-Construction of (Paranoid) Misogyny in X’s “Incel Talk” Community",
-      "journal": "Social Media + Society",
-      "published_date": "2026-10-01",
-      "summary": "以 X 的“Incel Talk”社区为案例，分析用户参与及厌女话语的集体建构，指出社区互动与回复结构促进了身份凝聚和阴谋式厌女观念的传播。"
-    },
-    {
       "id": 2092,
       "title": "Filipino migrant workers navigating war online: Digital performative citizenship and the construction of belonging during the Israel–Hamas war",
       "journal": "Media War & Conflict",
       "published_date": "2026-09-25",
       "summary": "研究以色列的菲律宾住家看护在2023年10月7日哈马斯袭击及随后的战争期间如何使用Facebook。基于Facebook数字民族志，发现其帖文表达哀悼、赞颂英雄与团结，既强化菲社群内部的认同，又建构与以色列社会的联结，提出'数字表演性公民身份'概念，说明社交媒体可见性与联结性可供性如何让边缘移民在战时重构归属。"
-    },
-    {
-      "id": 2070,
-      "title": "Breeding conspiracy thinking? Investigating the longitudinal relationship between media use and conspiracy mindset",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-09-21",
-      "summary": "基于瑞典四波面板数据，考察社交媒体、主流新闻媒体与右翼替代媒体使用同阴谋论思维之间的纵向关系，发现右翼替代媒体与阴谋论思维存在双向关系，主流媒体或可缓解阴谋论思维。"
     },
     {
       "id": 2049,
@@ -349,13 +321,6 @@
       "journal": "Journal of Information Technology & Politics",
       "published_date": "2026-07-01",
       "summary": "研究阿富汗-巴基斯坦背景下的混合冲突，分析四平台2400条帖文的虚假信息传播与反国家叙事，结合300人调查，发现数字冲突加剧。"
-    },
-    {
-      "id": 281,
-      "title": "Conspiracies and Algorithms: How Reddit’s Conspiracy Community Perceives Algorithm-Driven Social Automation",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "研究通过分析Reddit上10,087个帖子，探讨阴谋社区如何感知和批判算法驱动的社会自动化，发现阴谋思维与对算法隐蔽动机的感知相关，强调算法治理需考虑社会文化背景。"
     }
   ],
   "paper_edges": []

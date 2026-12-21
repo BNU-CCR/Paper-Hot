@@ -1,17 +1,17 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-17T11:30:16",
+  "generated_at": "2026-12-21T12:36:34",
   "embedding_model": "BAAI/bge-small-en-v1.5",
   "embedding_dimension": 384,
   "period": {
-    "recent_start": "2026-11-18",
-    "recent_end": "2026-12-17",
-    "baseline_start": "2026-06-21",
-    "baseline_end": "2026-11-17"
+    "recent_start": "2026-11-22",
+    "recent_end": "2026-12-21",
+    "baseline_start": "2026-06-25",
+    "baseline_end": "2026-11-21"
   },
-  "paper_count": 344,
-  "topic_count": 8,
-  "active_topic_count": 8,
+  "paper_count": 337,
+  "topic_count": 9,
+  "active_topic_count": 9,
   "inactive_topic_count": 4,
-  "edge_count": 19
+  "edge_count": 24
 }

@@ -1,26 +1,33 @@
 {
   "topic_id": "topic_3281c774",
-  "label": "平台互动、政治信任与人工智能",
-  "description": "研究直播平台互动与价值共创，并探讨政治意识形态、政府信任如何影响公众对人工智能监控的支持。",
-  "why_hot": "近30天日均发表速度约为此前150天的1.3倍，研究活动略有升温。",
-  "hot_score": 52,
-  "growth": -0.13,
-  "growth_rate": -0.13,
+  "label": "数字平台治理与公众信任",
+  "description": "探讨平台所有权、线上互动与人工智能监控等机制，如何关联公众信任、价值共创和数字社会变迁。",
+  "why_hot": "近30天日均发表速度较此前150天下降9%，整体研究活动基本持平、略有降温。",
+  "hot_score": 53,
+  "growth": -0.091,
+  "growth_rate": -0.091,
   "recent_rate": 0.1333,
-  "baseline_rate": 0.1533,
+  "baseline_rate": 0.1467,
   "recent_count": 4,
-  "baseline_count": 23,
-  "total_count": 27,
+  "baseline_count": 22,
+  "total_count": 26,
   "journal_count": 11,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
+    "platform governance",
+    "public trust",
     "social presence",
-    "platform interaction",
-    "government trust",
     "AI surveillance"
   ],
   "papers": [
+    {
+      "id": 2377,
+      "title": "Measuring the social bases of autocratization in the digital era: an exploratory multidimensional framework",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-12-20",
+      "summary": "提出衡量威权化社会基础的多维指标框架，并比较中国、法国、英国和美国在数字转型背景下的威权化情况。"
+    },
     {
       "id": 2374,
       "title": "When interaction fails: the dominant role of social presence in value co-creation on live-streaming platforms",
@@ -50,13 +57,6 @@
       "summary": "研究采集印度6000余个WhatsApp群组超550万条消息，检测生成式AI内容占比并分类，发现AI主要用于礼仪性图像生产而非深度伪造欺骗，挑战AI威胁选举的炒作。"
     },
     {
-      "id": 2214,
-      "title": "Synthetic humanitarianism and algorithmic witnessing: generative AI and the politics of humanitarian representation",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-10-28",
-      "summary": "文章提出“合成人道主义”与“算法见证”概念，分析2022至2025年间13个生成式AI图像用于人道传播的案例，批判其延续殖民与提取逻辑并削弱受影响社群的表征参与。"
-    },
-    {
       "id": 2199,
       "title": "Enhancing Online Deliberation Through AI-Driven Counter-Attitudinal Interventions: Direct and Indirect Effects on Users’ Perceptions and Behavior",
       "journal": "Journal of Language and Social Psychology",
@@ -71,6 +71,13 @@
       "summary": "通过调查实验比较人类与AI来源的结构性解释如何影响因果归因、公共责任与政策支持，并考察受访者资产状况的调节作用；发现来源差异在责任与政策支持上依资产位置而异，财政含义明确的政策差异最大。"
     },
     {
+      "id": 2164,
+      "title": "Real versus AI-generated war videos: comparative effects on viewer attitudes, emotional arousal, and behavioral intentions",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-10-14",
+      "summary": "研究通过随机实验比较真实与AI生成战争视频对社交媒体用户感知真实性、信任、情绪唤醒、态度及行为意向的影响。"
+    },
+    {
       "id": 2127,
       "title": "Algorithmic authority in Spain: relative deprivation, hierarchy, and support for AI rule",
       "journal": "Journal of Information Technology & Politics",
@@ -78,25 +85,11 @@
       "summary": "论文考察西班牙公众对AI统治（算法权威）的支持度，以相对剥夺感与等级观念作为解释变量，属AI政治合法性与公众态度的实证研究。"
     },
     {
-      "id": 2108,
-      "title": "Skewed toward uniformity? Investigating algorithmic stereotyping and amplification in AI-generated images",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-10-01",
-      "summary": "该研究以Draw-a-Scientist框架审计DALL·E 3生成的科学家图像，对比Google Images，通过16项刻板印象指标与潜类别分析识别六类刻板呈现模式，发现DALL·E强化了刻板印象并造成'认知窄化'，讨论算法可见性及缓解策略。"
-    },
-    {
       "id": 2129,
       "title": "Seeing Is Believing? Most People Struggle to Detect AI-Generated Images",
       "journal": "Social Media + Society",
       "published_date": "2026-10-01",
       "summary": "通过预注册调查实验，检验人们辨别AI生成图像与真实照片的能力。发现人们平均仅相当于随机猜测，仅25岁以下年轻人、分析型思维者及AI熟练用户表现较好，且图像情境不影响辨别信心。"
-    },
-    {
-      "id": 2063,
-      "title": "Perceptions of artificial intelligence bias and gender inclusivity: toward a gendered divergence",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-09-22",
-      "summary": "论文考察公众对人工智能偏见的感知及其与性别包容性态度的关系，提出性别分化（gendered divergence）的分析视角，探讨不同性别群体在AI偏见认知上的差异及其传播意涵。"
     },
     {
       "id": 2069,
@@ -111,13 +104,6 @@
       "journal": "International Journal of Public Opinion Research",
       "published_date": "2026-09-21",
       "summary": "基于美国全国在线调查（N=521），考察党派新闻接触如何经由政府与AI社群信任、感知收益及焦虑间接影响公众对AI发展的支持，并检验政治意识形态的调节作用。"
-    },
-    {
-      "id": 1979,
-      "title": "Digital ID as surreptitious experimentation in the humanitarian-tech industry: an ethnography of a biometric pilot in a refugee camp in the Thailand-Myanmar border",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-09-03",
-      "summary": "通过18个月民族志研究，分析泰国-缅甸边境难民营中数字ID试点如何作为隐秘实验实施，揭示其缺乏知情同意、加剧权力不对称，并延续殖民逻辑。"
     },
     {
       "id": 1993,
@@ -167,6 +153,13 @@
       "journal": "Information Communication & Society",
       "published_date": "2026-07-07",
       "summary": "基于访谈和社交媒体语料，探讨中国数据限速如何作为速度分配机制治理数字公民身份，提出以可用最低速度定义数字不平等。"
+    },
+    {
+      "id": 286,
+      "title": "Making Sense of AI-Generated Disinformation: How Audience Interpretations Influence the Impact of Deepfakes in Kenya",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "通过肯尼亚7000人调查实验，考察社交评论对政治深度伪造效果的影响，发现质疑评论可部分恢复政治家支持，且党派偏见影响判断，强调集体意义建构的作用。"
     },
     {
       "id": 71,

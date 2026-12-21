@@ -1,5 +1,109 @@
 [
   {
+    "id": 2377,
+    "title": "Measuring the social bases of autocratization in the digital era: an exploratory multidimensional framework",
+    "title_zh": "衡量数字时代威权化的社会基础：一种探索性多维框架",
+    "authors": [
+      "Roman Bäcker",
+      "Maciej Skrzypek"
+    ],
+    "institutions": [],
+    "journal": "Journal of Information Technology & Politics",
+    "published_date": "2026-12-20",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "The paper aims to present a way of measuring the social bases of autocratization arising from the development of new technologies, especially artificial intelligence. Our objective is to offer a set of indicators for examining these risks, extending beyond the narrow focus on political institutions and norms. We analyze data from China, France, the United Kingdom, and the United States. The paper offers several important contributions. Theoretically, it proposes a new framework for analyzing the trajectories of political systems in the context of digital transformation. Methodologically, it introduces a multidimensional approach to measuring the social bases of autocratization, operationalized across five key dimensions. Empirically, it presents a comparative analysis of autocratization across leading global economies and states at the forefront of adopting and integrating new technologies into everyday life. Together, these contributions aim to expand the conceptual and empirical tools available for understanding autocratization in the digital age.",
+    "abstract_zh": "本文旨在提出一种衡量新技术发展（尤其是人工智能）所引发的威权化社会基础的方法。我们的目标是提供一套用于考察这些风险的指标，将分析范围拓展至政治制度与规范这一狭窄焦点之外。我们分析了中国、法国、英国和美国的数据。本文作出了几项重要贡献。理论上，本文提出了一个新框架，用于分析数字化转型背景下政治体系的发展轨迹。方法上，本文引入一种多维度方法，通过五个关键维度对威权化的社会基础进行操作化测量。经验上，本文对全球主要经济体以及处于将新技术融入日常生活前沿的国家进行了威权化比较分析。总体而言，这些贡献旨在拓展数字时代理解威权化所需的概念与经验工具。",
+    "summary": "提出衡量威权化社会基础的多维指标框架，并比较中国、法国、英国和美国在数字转型背景下的威权化情况。",
+    "reason": "研究数字技术与人工智能背景下的威权化风险，符合主题相关标准；摘要未显示使用计算方法。",
+    "tags": [
+      "人工智能",
+      "数字技术",
+      "威权化",
+      "比较研究"
+    ],
+    "method": "量化分析",
+    "doi": "10.1080/19331681.2026.2777359",
+    "source_url": "https://doi.org/10.1080/19331681.2026.2777359",
+    "detail_slug": "measuring-the-social-bases-of-autocratization-in-the-digital-era-an-exploratory-multidimensional-framework",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Journal of Information Technology & Politics",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2376,
+    "title": "Do Watchdogs Become Tame During Crises? Media Coverage of the German Government Across the Refugee Crisis, the COVID-19 Pandemic, and the War in Ukraine",
+    "title_zh": "看门狗会在危机期间变得温顺吗？媒体对德国政府在难民危机、COVID-19 大流行和乌克兰战争期间的报道",
+    "authors": [
+      "Pablo B. Jost",
+      "Marcus Maurer"
+    ],
+    "institutions": [
+      "Johannes Gutenberg University Mainz"
+    ],
+    "journal": "The International Journal of Press/Politics",
+    "published_date": "2026-12-20",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "Crises are widely assumed to reshape political news coverage by amplifying executive voices and dampening journalistic criticism—a dynamic often described as rally-around-the-flag journalism. Yet empirical evidence comparing crisis reporting to routine political coverage, as well as differences across crisis types and over time, remains limited. This study examines how crises affect media coverage of government actors by analyzing executive visibility, evaluative tone, and evaluative heterogeneity in German news media. Drawing on four large-scale manual content analyses using identical coding schemes, we compare coverage of three major crises—the so-called “refugee crisis” (2015–2020), the COVID-19 pandemic (2020–2021), and the early phase of the Russian Aggression in Ukraine (2022)—with a baseline period of routine political reporting in 2023. Across more than 11,000 news items from leading German outlets, we assess (a) the distribution of government versus opposition actors, (b) mean evaluations of government performance, and (c) the dispersion of evaluative tone across outlets, as well as their temporal dynamics. The results show that government actors dominate news coverage in all contexts, but this predominance is significantly intensified during crises. Evaluative tone toward the government is, on average, less negative during crises than in routine times, consistent with rally expectations, though substantial differences emerge across crisis types. Over time, government evaluations become increasingly critical, while changes in evaluative heterogeneity vary by crisis. Overall, the findings demonstrate that rally-around-the-flag journalism is neither uniform nor static, but conditional on crisis characteristics and temporal dynamics, with important implications for media performance in democratic societies.",
+    "abstract_zh": "人们普遍认为，危机会重塑政治新闻报道，放大行政部门的声音并减弱新闻界的批评——这一动态通常被称为“团结在国旗周围”的新闻报道。然而，将危机报道与常规政治报道进行比较的实证证据，以及不同危机类型之间和随时间变化的差异，仍然有限。本研究通过分析德国新闻媒体中行政部门的曝光度、评价基调和评价异质性，考察危机如何影响媒体对政府行为者的报道。研究基于四项大规模人工内容分析，采用相同的编码方案，将三场重大危机——所谓的“难民危机”（2015–2020年）、COVID-19疫情（2020–2021年）以及俄罗斯侵略乌克兰的初期阶段（2022年）——与2023年常规政治报道的基准时期进行比较。我们考察了德国主流媒体逾11,000篇新闻报道，分析：（a）政府与反对派行为者的分布；（b）对政府施政表现的平均评价；（c）不同媒体评价基调的离散程度，以及这些指标随时间的变化。结果表明，在所有情境下，政府行为者都在新闻报道中占据主导地位，但这种优势在危机期间显著增强。平均而言，危机期间对政府的评价不如常态时期负面，这与“团结效应”的预期一致，不过不同危机类型之间存在显著差异。随着时间推移，对政府的评价变得愈发批判，而评价异质性的变化则因危机而异。总体而言，研究结果表明，“团结在国旗周围”的新闻报道既非一成不变，也非静止不变，而是取决于危机特征和时间动态，这对民主社会中的媒体表现具有重要启示。",
+    "summary": "基于德国媒体逾1.1万条新闻的人工内容分析，比较难民危机、新冠疫情、乌克兰战争及常规时期政府曝光度与评价，发现危机期间政府更受关注且评价较少负面。",
+    "reason": "研究新闻媒体与危机政治传播，议题相关；但采用大规模人工内容分析，未使用计算方法。",
+    "tags": [
+      "新闻报道",
+      "危机传播",
+      "政治传播",
+      "内容分析"
+    ],
+    "method": "量化分析",
+    "doi": "10.1177/19401612261515502",
+    "source_url": "https://doi.org/10.1177/19401612261515502",
+    "detail_slug": "do-watchdogs-become-tame-during-crises-media-coverage-of-the-german-government-across-the-refugee-crisis-the-covid-19-pandemic-and-the-war-in-ukraine",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "The International Journal of Press/Politics",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2375,
+    "title": "AI as a Transformative Mediator: Navigating the Empowerment and Recognition Shifts in AI-Mediated Romantic Conflict Management",
+    "title_zh": "人工智能作为变革性中介：应对人工智能介导的浪漫关系冲突管理中的赋能与认可转变",
+    "authors": [
+      "Hongyuan Gan",
+      "Mengyao Liu"
+    ],
+    "institutions": [
+      "Hong Kong Baptist University"
+    ],
+    "journal": "Journal of Language and Social Psychology",
+    "published_date": "2026-12-19",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "As generative artificial intelligence (AI) increasingly engages human–human relationships, this study examines how users negotiate with AI during romantic conflict management through the lens of transformative mediation. Based on semi-structured interviews with 33 participants, findings revealed that AI relocated conflict management from a triadic exchange into a private pre-interactional process. Specifically, AI functioned as an accessible iterative resource to restore users’ response capacity, while its controllable autonomy enabled users to rehearse an other-oriented stance that frequently failed during live partner encounters. Furthermore, to navigate AI’s non-human ontology, participants strategically managed the AI’s visibility by concealing or omitting the machine source to preserve their partners’ perceived relational authenticity. Theoretically, this study refines transformative mediation theory by demonstrating how AI transforms mediation into a pre-interactional scaffolding process before real interaction with the partner.",
+    "abstract_zh": "随着生成式人工智能（AI）日益参与人际关系，本研究从转化式调解视角考察用户如何在恋爱冲突管理过程中与 AI 协商。基于对 33 名参与者的半结构式访谈，研究发现，AI 将冲突管理从三方互动转变为一种私下的互动前过程。具体而言，AI 作为一种易于获取、可反复使用的资源，帮助用户恢复回应能力；同时，其可控的自主性使用户得以预演一种以他人为导向的立场，而这种立场在与伴侣的实时互动中往往难以维持。此外，为应对 AI 的非人类本体属性，参与者会策略性地管理 AI 的可见性，隐去或省略其机器来源，以维护伴侣对关系真实性的感知。从理论上看，本研究通过揭示 AI 如何将调解转变为与伴侣实际互动前的互动前支架过程，进一步完善了转化式调解理论。",
+    "summary": "基于33名参与者的半结构化访谈，探讨用户如何借助生成式 AI 管理恋爱冲突。研究发现，AI可作为冲突前的练习与支持工具，用户也会调节其可见性以维护伴侣对关系真实性的感知。",
+    "reason": "研究生成式 AI 在亲密关系冲突管理中的使用与影响，但采用半结构化访谈，未使用计算方法。",
+    "tags": [
+      "生成式AI",
+      "人际传播",
+      "亲密关系",
+      "冲突管理",
+      "访谈研究"
+    ],
+    "method": "质性分析",
+    "doi": "10.1177/0261927x261517325",
+    "source_url": "https://doi.org/10.1177/0261927x261517325",
+    "detail_slug": "ai-as-a-transformative-mediator-navigating-the-empowerment-and-recognition-shifts-in-ai-mediated-romantic-conflict-management",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Journal of Language and Social Psychology",
+    "volume": "",
+    "issue": ""
+  },
+  {
     "id": 2374,
     "title": "When interaction fails: the dominant role of social presence in value co-creation on live-streaming platforms",
     "title_zh": "当互动失效：社会临场感在直播平台价值共创中的主导作用",

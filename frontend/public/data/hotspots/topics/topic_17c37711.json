@@ -1,26 +1,33 @@
 {
   "topic_id": "topic_17c37711",
-  "label": "人工智能应用中的信任与治理",
-  "description": "关注公众对人工智能生成内容与自动化决策的信任，以及专业规范、伦理指南和治理机制。",
-  "why_hot": "近30天日均发表速度约为此前150天的0.6倍，研究活动降温。",
-  "hot_score": 46,
-  "growth": -0.39,
-  "growth_rate": -0.39,
+  "label": "人工智能应用、信任与治理",
+  "description": "关注人工智能在传播、广告与公共决策中的应用，以及用户信任、采纳意愿和专业规范。",
+  "why_hot": "近30天日均发表速度较此前150天下降19%，研究活动有所降温。",
+  "hot_score": 52,
+  "growth": -0.194,
+  "growth_rate": -0.194,
   "recent_rate": 0.1667,
-  "baseline_rate": 0.2733,
+  "baseline_rate": 0.2067,
   "recent_count": 5,
-  "baseline_count": 41,
-  "total_count": 46,
+  "baseline_count": 31,
+  "total_count": 36,
   "journal_count": 12,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
     "artificial intelligence",
     "trust",
-    "AI governance",
-    "professional guidelines"
+    "AI adoption",
+    "AI governance"
   ],
   "papers": [
+    {
+      "id": 2375,
+      "title": "AI as a Transformative Mediator: Navigating the Empowerment and Recognition Shifts in AI-Mediated Romantic Conflict Management",
+      "journal": "Journal of Language and Social Psychology",
+      "published_date": "2026-12-19",
+      "summary": "基于33名参与者的半结构化访谈，探讨用户如何借助生成式 AI 管理恋爱冲突。研究发现，AI可作为冲突前的练习与支持工具，用户也会调节其可见性以维护伴侣对关系真实性的感知。"
+    },
     {
       "id": 2373,
       "title": "Trusting the algorithm: exploring customer perceptions of AI-generated advertising content",
@@ -99,13 +106,6 @@
       "summary": "文章主张在 AI 时代建立“机器行为范式”，将智能机器纳入传播研究对象，从研究对象、研究关系与方法三个维度扩展学科边界，倡导结合文本生成温度、活跃度等计算指标应对 AI 黑箱，并讨论议程设置、沉默螺旋等理论在 AI 环境下的局限，提出个体、集体与人机混合行为的系统框架与伦理规范。"
     },
     {
-      "id": 2179,
-      "title": "Black technofeminism as critique of biological essentialism in AI anthropomorphization",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-10-22",
-      "summary": "文章以Black technofeminism批判AI拟人化中的种族化与性别化去人性化，质性审计YouTube搜索结果及Gemini、ChatGPT生成图像，揭示AI视觉文化默认白人化并扭曲黑人女性形象。"
-    },
-    {
       "id": 2193,
       "title": "Building and Maintaining Trust in AI Chatbots: Introducing Generative Information Retrieval Accountability Assessment Framework (GIRAAF)",
       "journal": "Journal of Broadcasting & Electronic Media",
@@ -127,13 +127,6 @@
       "summary": "通过实验操纵165名美国成年人对算法效能的信任信念，评估同一组在线约会档案，检验信任信念如何影响约会评价与情绪。结果显示高信任组感知约会更成功，进而更自信愉悦、更少焦虑悲伤，提示算法信念存在自我实现预言效应。"
     },
     {
-      "id": 2153,
-      "title": "Algorithms of Injustice: An Ethnographic Content Analysis of Black Youth’s Experiences with Racial Trauma Online",
-      "journal": "Social Media + Society",
-      "published_date": "2026-10-01",
-      "summary": "研究以批判种族技术理论为框架，用民族志内容分析考察社交媒体上种族创伤性内容（黑人死亡、数字骚扰、深伪、战争内容）对黑人青少年心理的影响，指出算法放大此类内容并造成替代性创伤，同时平台也是行动主义与互助空间。"
-    },
-    {
       "id": 2287,
       "title": "Correctness Costs Credibility? The Emotional Loop in AI-Powered Fact-Checking",
       "journal": "Social Media + Society",
@@ -153,13 +146,6 @@
       "journal": "Journal of Language and Social Psychology",
       "published_date": "2026-09-30",
       "summary": "论文提出“叙事能动性”的心理学解释，刻画人类群体在数字情境中如何学习、传播与影响叙事，并据此讨论AI模型（如写作、在线共识形成）如何通过人的叙事能动性影响结果，主张围绕维护叙事能动性来设计人机系统。"
-    },
-    {
-      "id": 2099,
-      "title": "Writing the Situated Self: Intersectional and Geographic Patterning in College Admissions Essays",
-      "journal": "Journal of Language and Social Psychology",
-      "published_date": "2026-09-28",
-      "summary": "研究利用23万余篇大学申请文书及作者社会人口学与邮政编码元数据，通过机器阅读发现交叉性人口特征和地理社会经济指标显著塑造写作风格与内容，错误分类率亦随地区人口构成与社会资本变化，说明写作是社会与地理嵌入的过程。"
     },
     {
       "id": 2081,
@@ -218,32 +204,11 @@
       "summary": "通过大规模纵向实验（N=7188）检验准确性提醒能否增强事实核查效果的持久性，发现提醒可延长信念纠正至四周。"
     },
     {
-      "id": 1957,
-      "title": "Internalized Cultural Heuristics of Warmth and Competence in Identity Labels: The Indirect Indexicality of Stereotype and Emotional Reaction Activation as a Function of Social Media Exposure",
-      "journal": "Journal of Language and Social Psychology",
-      "published_date": "2026-08-18",
-      "summary": "实验研究社交媒体暴露于身份标签如何激活温暖和能力刻板印象及情绪反应，基于刻板印象内容模型。"
-    },
-    {
-      "id": 1954,
-      "title": "Toward inclusive online safety: evaluating the role of intersectionality on online abuse in the United Kingdom",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-08-17",
-      "summary": "论文评估交叉性因素在英国在线滥用中的作用，旨在促进包容性在线安全，可能采用数据驱动方法分析网络言论。"
-    },
-    {
       "id": 1945,
       "title": "From Ally – Enemy Conflict to Emotional Communion: Exploring an Attitudinal Ambivalence Toward Emotional Artificial Intelligence",
       "journal": "Journal of Broadcasting & Electronic Media",
       "published_date": "2026-08-11",
       "summary": "基于911名中国用户调查，探究感知情感能力通过自我披露影响对对话AI的态度矛盾，并提出情感共融效应。"
-    },
-    {
-      "id": 1898,
-      "title": "Corporate digital responsibility: what drives public expectations towards companies’ role in the digital society?",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-08-07",
-      "summary": "研究公众对企业数字责任角色的期望，探讨企业在数字社会中的责任认知，但缺乏具体方法与数据信息。"
     },
     {
       "id": 4,
@@ -274,32 +239,11 @@
       "summary": "通过Twitter数据分析用户如何拟人化ChatGPT，识别出人格化、情感归因等五类拟人化形式，探讨社交媒体对拟人化叙事的形塑及其对信任和传播的影响。"
     },
     {
-      "id": 1908,
-      "title": "“Hearing My People, but Not Seeing My People”: Boundaries of Blackness on TikTok",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "研究黑人用户在TikTok上如何通过九种视频子类型维护群体边界，运用批判技术文化话语分析探讨新技术对种族化体验和身份形成的影响。"
-    },
-    {
-      "id": 1998,
-      "title": "“Turns Out My Paternal Grandmother has 16% Native Blood”: Racialized DNA, Race Destabilization, and Digital Race-(re)making on Social Media",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "研究Reddit r/23andMe用户如何结合基因检测结果进行数字种族重构，提出四阶段过程，分析话语策略与身份协商。"
-    },
-    {
       "id": 1999,
       "title": "Social Robots and the Dialectics of Presence and Absence",
       "journal": "Social Media + Society",
       "published_date": "2026-07-01",
       "summary": "基于关系辩证理论与符号学，考察103名青年与社交机器人的首次互动，揭示在场与缺席等辩证张力，强调机器人作为交流基础设施的作用。"
-    },
-    {
-      "id": 2022,
-      "title": "Constructing Online Harms: How “Trust and Safety” Translates Safety Into Risk",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "通过对42位“信任与安全”从业者的访谈及行业论坛观察，作者揭示平台内部如何将用户伤害建构为可操作的公司风险（法律责任、声誉、营收），并描述其倡导者定位、风险转译与行业展演三重机制。"
     },
     {
       "id": 402,
@@ -328,20 +272,6 @@
       "journal": "Journal of Broadcasting & Electronic Media",
       "published_date": "2026-06-26",
       "summary": "通过访谈和案例比较，研究AI在阿拉伯语事实核查中的整合，发现人机协同模式，强调程序透明和人类主导。"
-    },
-    {
-      "id": 408,
-      "title": "Social Media Attention, Risk Perception, and Generative AI-Based Health Information Seeking: A Multigroup Comparison Across Varying Levels of Machine Heuristics",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-06-24",
-      "summary": "基于社会风险放大框架和机器启发式概念，调查1038名中国GenAI健康信息用户，发现社交媒体关注降低风险感知，幻觉风险影响态度和使用意愿，机器启发式起调节作用。"
-    },
-    {
-      "id": 409,
-      "title": "The Power of AI Transparency, Rewards, and Tracking: How Mobile App Features Drive the Adoption of Smart Trash Bins Through Trust and Perceived Value",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-06-22",
-      "summary": "基于助推理论与SOR框架，通过在线实验检验AI透明度、奖励和追踪功能对智能垃圾桶采纳意愿的影响，发现信任和感知价值的中介作用及交互效应。"
     }
   ],
   "paper_edges": []
