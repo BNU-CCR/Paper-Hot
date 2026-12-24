@@ -1,26 +1,34 @@
 {
   "topic_id": "topic_17c37711",
-  "label": "人工智能应用、信任与治理",
-  "description": "关注人工智能在传播、广告与公共决策中的应用，以及用户信任、采纳意愿和专业规范。",
-  "why_hot": "近30天日均发表速度较此前150天下降19%，研究活动有所降温。",
-  "hot_score": 52,
-  "growth": -0.194,
-  "growth_rate": -0.194,
-  "recent_rate": 0.1667,
-  "baseline_rate": 0.2067,
-  "recent_count": 5,
-  "baseline_count": 31,
-  "total_count": 36,
-  "journal_count": 12,
+  "label": "人工智能治理与公众信任",
+  "description": "研究人工智能介入公共决策、关系沟通与专业实践的影响，并考察算法治理、监控及制度信任之间的关联。",
+  "why_hot": "近30天日均约0.27篇，低于此前150天的0.28篇，研究活动基本持平。",
+  "hot_score": 70,
+  "growth": -0.048,
+  "growth_rate": -0.048,
+  "recent_rate": 0.2667,
+  "baseline_rate": 0.28,
+  "recent_count": 8,
+  "baseline_count": 42,
+  "total_count": 50,
+  "journal_count": 14,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
     "artificial intelligence",
-    "trust",
-    "AI adoption",
-    "AI governance"
+    "algorithmic governance",
+    "public trust",
+    "AI surveillance",
+    "public relations"
   ],
   "papers": [
+    {
+      "id": 2377,
+      "title": "Measuring the social bases of autocratization in the digital era: an exploratory multidimensional framework",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-12-20",
+      "summary": "提出衡量威权化社会基础的多维指标框架，并比较中国、法国、英国和美国在数字转型背景下的威权化情况。"
+    },
     {
       "id": 2375,
       "title": "AI as a Transformative Mediator: Navigating the Empowerment and Recognition Shifts in AI-Mediated Romantic Conflict Management",
@@ -29,11 +37,11 @@
       "summary": "基于33名参与者的半结构化访谈，探讨用户如何借助生成式 AI 管理恋爱冲突。研究发现，AI可作为冲突前的练习与支持工具，用户也会调节其可见性以维护伴侣对关系真实性的感知。"
     },
     {
-      "id": 2373,
-      "title": "Trusting the algorithm: exploring customer perceptions of AI-generated advertising content",
+      "id": 2374,
+      "title": "When interaction fails: the dominant role of social presence in value co-creation on live-streaming platforms",
       "journal": "International Journal of Mobile Communications",
       "published_date": "2026-12-16",
-      "summary": "探讨消费者对由人工智能生成的广告内容的信任与感知。"
+      "summary": "论文探讨直播平台中互动失效时，社会临场感在价值共创中的作用；摘要缺失，无法确认具体研究设计。"
     },
     {
       "id": 2353,
@@ -48,6 +56,20 @@
       "journal": "International Journal of Strategic Communication",
       "published_date": "2026-12-04",
       "summary": "对 2020–2025 年 19 份公共关系与传播专业机构发布的英文 AI 指南做质性主题分析，结合伦理 AI 框架与制度理论，识别治理问责、隐私、透明、人类监督等八大主题，发现规范趋同但操作化不足。"
+    },
+    {
+      "id": 2305,
+      "title": "When ideology meets trust: political ideology, government trust, and public support for AI surveillance",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-12-02",
+      "summary": "论文考察政治意识形态与政府信任如何共同影响公众对人工智能监控技术的支持态度，基于调查数据分析不同立场群体的接受度差异。"
+    },
+    {
+      "id": 2297,
+      "title": "Platform ownership change and the heterogeneous responses of peer production contributors with different orientations",
+      "journal": "Human Communication Research",
+      "published_date": "2026-12-01",
+      "summary": "以微软收购GitHub为准实验，追踪超12万活跃用户和2亿活动，发现平台所有权变更降低用户参与，且内在导向贡献者下降更明显，外在导向者反应较弱。"
     },
     {
       "id": 2292,
@@ -69,6 +91,13 @@
       "journal": "Journal of Language and Social Psychology",
       "published_date": "2026-11-12",
       "summary": "研究通过29名与AI有亲密关系用户的半结构化访谈，探讨机器人化体验如何影响自我理解及人际亲密关系，提出“自我机器人化”概念。"
+    },
+    {
+      "id": 2249,
+      "title": "AI governance, disinformation, and democratic resilience: mapping the 2019–2025 literature and developing a Taiwan-informed framework",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-11-12",
+      "summary": "研究以2019–2025年211篇文献构建语料，做文献计量图谱，识别AI、虚假信息、深度伪造、平台与信任的交叉，并结合台湾证据综合，提出民主韧性的瓶颈框架，强调验证、问责与学习接口的衔接。"
     },
     {
       "id": 2241,
@@ -99,6 +128,13 @@
       "summary": "通过随机提示实验考察用户提示框架如何影响ChatGPT的情感与支持性线索生产，以及这些线索是否影响用户可信度与信任评价。"
     },
     {
+      "id": 2199,
+      "title": "Enhancing Online Deliberation Through AI-Driven Counter-Attitudinal Interventions: Direct and Indirect Effects on Users’ Perceptions and Behavior",
+      "journal": "Journal of Language and Social Psychology",
+      "published_date": "2026-10-26",
+      "summary": "通过10天模拟公民议会三波实验，检验AI反态度评论推荐是否提升观点平等感知、审议体验并减少不文明表达，发现其对主观审议体验有间接效应，但对不文明行为作用有限。"
+    },
+    {
       "id": 2206,
       "title": "Machine Behavior: Paradigm Shift of Communication Research in AI Era",
       "journal": "Communication and the Public",
@@ -106,11 +142,18 @@
       "summary": "文章主张在 AI 时代建立“机器行为范式”，将智能机器纳入传播研究对象，从研究对象、研究关系与方法三个维度扩展学科边界，倡导结合文本生成温度、活跃度等计算指标应对 AI 黑箱，并讨论议程设置、沉默螺旋等理论在 AI 环境下的局限，提出个体、集体与人机混合行为的系统框架与伦理规范。"
     },
     {
-      "id": 2193,
-      "title": "Building and Maintaining Trust in AI Chatbots: Introducing Generative Information Retrieval Accountability Assessment Framework (GIRAAF)",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-10-21",
-      "summary": "提出GIRAAF框架，从信息准备度、事实正确性、规范一致性、来源实践、透明度与可解释性、响应适应性六个维度评估大模型与AI聊天机器人的问责性，为学者、开发者与政策制定者提供诊断工具与共享话语。"
+      "id": 2179,
+      "title": "Black technofeminism as critique of biological essentialism in AI anthropomorphization",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-10-22",
+      "summary": "文章以Black technofeminism批判AI拟人化中的种族化与性别化去人性化，质性审计YouTube搜索结果及Gemini、ChatGPT生成图像，揭示AI视觉文化默认白人化并扭曲黑人女性形象。"
+    },
+    {
+      "id": 2190,
+      "title": "Recognition without obligation: AI, asset position, and the limits of structural explanations",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-10-22",
+      "summary": "通过调查实验比较人类与AI来源的结构性解释如何影响因果归因、公共责任与政策支持，并考察受访者资产状况的调节作用；发现来源差异在责任与政策支持上依资产位置而异，财政含义明确的政策差异最大。"
     },
     {
       "id": 2162,
@@ -118,6 +161,13 @@
       "journal": "Information Communication & Society",
       "published_date": "2026-10-16",
       "summary": "通过对20名知识工作者的深度访谈，基于社会塑造技术（SST）视角，考察GenAI如何改变其工作方式与角色（从创作者转为编辑/核查者），并揭示效率提升与真实性、创造力、成就感及技能退化之间的张力。"
+    },
+    {
+      "id": 2127,
+      "title": "Algorithmic authority in Spain: relative deprivation, hierarchy, and support for AI rule",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-10-10",
+      "summary": "论文考察西班牙公众对AI统治（算法权威）的支持度，以相对剥夺感与等级观念作为解释变量，属AI政治合法性与公众态度的实证研究。"
     },
     {
       "id": 2120,
@@ -155,11 +205,32 @@
       "summary": "通过对1138名传播学者的问卷调查与四组焦点小组访谈，系统描绘生成式AI在传播学研究各阶段的使用情况，揭示普遍使用与持续担忧的悖论、个体与机构间的期望冲突及文化语言差异，并提出多层次负责任使用建议。"
     },
     {
+      "id": 2063,
+      "title": "Perceptions of artificial intelligence bias and gender inclusivity: toward a gendered divergence",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-09-22",
+      "summary": "论文考察公众对人工智能偏见的感知及其与性别包容性态度的关系，提出性别分化（gendered divergence）的分析视角，探讨不同性别群体在AI偏见认知上的差异及其传播意涵。"
+    },
+    {
+      "id": 2069,
+      "title": "AI for democratic participation? Citizens’ perceptions of problems in online participation processes and AI-based solutions",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-09-22",
+      "summary": "基于德国全国调查（n=484），考察公民对在线公民参与问题的感知及对AI解决方案的态度，归纳出六类问题与三类AI应用，并发现问题感知越强越不支持AI方案。"
+    },
+    {
       "id": 2072,
       "title": "Authority Over Sympathy: How AI Emotional Tone and Thinking Dispositions Shape Hallucination Detection in Health Communication",
       "journal": "Journal of Broadcasting & Electronic Media",
       "published_date": "2026-09-21",
       "summary": "基于误导信息识别与回应模型，采用Wizard-of-Oz实验（N=476）考察AI生成健康回答中权威与共情语气对用户幻觉识别敏感度的影响，发现权威语气显著降低识别敏感度，共情语气无显著效应，思维倾向无显著调节作用。"
+    },
+    {
+      "id": 2345,
+      "title": "Partisan news use and support for artificial intelligence development: examining the mediating roles of trust, perceived benefits, and anxiety",
+      "journal": "International Journal of Public Opinion Research",
+      "published_date": "2026-09-21",
+      "summary": "基于美国全国在线调查（N=521），考察党派新闻接触如何经由政府与AI社群信任、感知收益及焦虑间接影响公众对AI发展的支持，并检验政治意识形态的调节作用。"
     },
     {
       "id": 2060,
@@ -197,11 +268,25 @@
       "summary": "通过混合计算与批判话语分析，考察欧盟AI法案文本中权力叙事如何塑造AI能动性，边缘化替代视角。"
     },
     {
+      "id": 1983,
+      "title": "When politics shapes technology adoption: a cross-national study of chatbot acceptance",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-23",
+      "summary": "基于四国调查，研究政治价值观、国家来源等对聊天机器人接受度的影响，验证TAM/UTAUT模型并发现政治感知作用。"
+    },
+    {
       "id": 1960,
       "title": "Hold That Thought: Enhancing the Durability of Fact-Checking Effects Through Low-Cost Accuracy Reminders",
       "journal": "Political Communication",
       "published_date": "2026-08-21",
       "summary": "通过大规模纵向实验（N=7188）检验准确性提醒能否增强事实核查效果的持久性，发现提醒可延长信念纠正至四周。"
+    },
+    {
+      "id": 1931,
+      "title": "The Policy Umwelt: How AI Problem Representations Render Governance Alternatives Unthinkable",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-08-15",
+      "summary": "通过WPR方法分析三种AI叙事（存在风险、加速主义、批判AI）构建的Policy Umwelt，揭示其限制治理选项的认知框架。"
     },
     {
       "id": 1945,
@@ -211,18 +296,25 @@
       "summary": "基于911名中国用户调查，探究感知情感能力通过自我披露影响对对话AI的态度矛盾，并提出情感共融效应。"
     },
     {
-      "id": 4,
-      "title": "The Anatomy of Resilient Talk: Linguistic Features of Relational and Psychological Health in Couples’ Conversations About Stress",
-      "journal": "Journal of Language and Social Psychology",
-      "published_date": "2026-07-10",
-      "summary": "运用NLP分析夫妻应对压力的对话语言特征，发现义务、不确定等语言与关系压力相关，包容性语言与韧性相关，揭示微观语言反映关系健康。"
+      "id": 14,
+      "title": "Feeling Informed and Feeling Heard: Recommender Systems Usage and Political Efficacy",
+      "journal": "Journal of Broadcasting & Electronic Media",
+      "published_date": "2026-07-29",
+      "summary": "基于荷兰样本（N=2930），分析推荐系统使用与政治内外部效能的关系，发现频繁使用通过感知信息接触和观点一致影响效能。"
     },
     {
-      "id": 27,
-      "title": "Chatbots and Loneliness: How Linguistic Dynamics in Conversations with Chatbots Shape Young Adults’ Loneliness",
-      "journal": "Communication Research",
-      "published_date": "2026-07-10",
-      "summary": "研究96名孤独大学生与Replika聊天机器人一周，发现聊天可降低孤独感，语言分析揭示积极/消极情绪镜像对幸福感的不同影响。"
+      "id": 65,
+      "title": "Socioeconomic and digital divides in public support for AI-driven welfare decisions: cross-national evidence from 21 countries",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-07-14",
+      "summary": "通过21国跨国调查，考察经济困难与AI态度对AI福利决策支持度的影响，并分析国家层面数字鸿沟的调节作用。"
+    },
+    {
+      "id": 69,
+      "title": "Selling speed, suspending citizenship: data throttling, instantaneous downgrading, and the politics of connectivity in China",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-07-07",
+      "summary": "基于访谈和社交媒体语料，探讨中国数据限速如何作为速度分配机制治理数字公民身份，提出以可用最低速度定义数字不平等。"
     },
     {
       "id": 539,
@@ -246,6 +338,27 @@
       "summary": "基于关系辩证理论与符号学，考察103名青年与社交机器人的首次互动，揭示在场与缺席等辩证张力，强调机器人作为交流基础设施的作用。"
     },
     {
+      "id": 71,
+      "title": "Infrastructural hubris and platform power: the failed scalability of Google Stadia",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-06-30",
+      "summary": "通过分析170份专业媒体、Reddit和YouTube文档，探讨Google Stadia云游戏平台失败原因，提出“基础设施傲慢”概念，强调技术能力需配合平台层面的利益相关者参与。"
+    },
+    {
+      "id": 212,
+      "title": "Platform Collective Behavior as Democratic Infrastructure: Beyond Causal Effects in the DSA Era",
+      "journal": "Political Communication",
+      "published_date": "2026-06-30",
+      "summary": "提出平台集体行为概念，探讨人机协同产生的系统性风险，评估DSA数据访问对研究平台民主影响的充分性，属理论评述。"
+    },
+    {
+      "id": 614,
+      "title": "The digital panopticon: China’s Social Credit System and the postmodern surveillance state",
+      "journal": "Global Media and Communication",
+      "published_date": "2026-06-29",
+      "summary": "论文以福柯全景监狱理论分析中国社会信用体系，认为其融合儒家道德治理与算法监控，强化国家权力与意识形态，但缺乏经验数据支撑。"
+    },
+    {
       "id": 402,
       "title": "Epistemic Dislocation in AI Journalism: Fragmented Authority and the Reconfiguration of Knowledge Production",
       "journal": "Journal of Broadcasting & Electronic Media",
@@ -258,20 +371,6 @@
       "journal": "Journal of Broadcasting & Electronic Media",
       "published_date": "2026-06-28",
       "summary": "通过实验考察AI事实核查工具采用奉承语气时，用户虽更偏好使用该工具，但降低了对信息的回忆和核对行为，且不受初始答案正确性影响。"
-    },
-    {
-      "id": 406,
-      "title": "From Mass Media and Social Media to AI: A Multilevel Framework for Understanding Trust in Generative AI",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-06-26",
-      "summary": "论文提出一个多层次框架，从大众媒体、社交媒体到AI，系统理解用户对生成式AI的信任形成机制。"
-    },
-    {
-      "id": 407,
-      "title": "Beyond the Black Box: Human-AI Collaboration and Algorithmic Accountability in Arabic-Language Fact-Checking",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-06-26",
-      "summary": "通过访谈和案例比较，研究AI在阿拉伯语事实核查中的整合，发现人机协同模式，强调程序透明和人类主导。"
     }
   ],
   "paper_edges": []

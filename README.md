@@ -5,15 +5,15 @@ Paper HOT 是一个面向计算传播研究的论文情报站。项目目标是�
 <!-- paper-hot:auto-preview:start -->
 ## 本期精选（自动更新）
 
-> 更新于 2026-12-21 20:36 GMT+8，展示最新 5 篇精选论文。
+> 更新于 2026-12-24 20:15 GMT+8，展示最新 5 篇精选论文。
 
 | 日期 | 论文 | 期刊 | 推荐摘要 |
 | --- | --- | --- | --- |
+| 2026-12-22 | [Framing the adversary: A mixed-methods approach to visual rhetoric in cartoons and memes on the Russo-Ukrainian war](<https://doi.org/10.1177/14703572261472099>) | Visual Communication | 研究构建混合方法框架，分析俄乌战争相关政治漫画与网络迷因，揭示领导人形象呈现及其背后的历史、意识形态与集体叙事，并提出可复用的语料分析方法。 |
 | 2026-12-14 | [From platform governance to national security: political institutions, media translation, and the US regulation of TikTok](<https://doi.org/10.1080/19331681.2026.2777353>) | Journal of Information Technology & Politics | 研究美国政治机构如何将 TikTok 界定为国家安全问题，以及新闻媒体如何转译相关定义。分析官方文本和新闻标题，发现国家安全与外国控制框架传播最直接，治理议题则通过监管事件呈现。 |
 | 2026-12-13 | [Democratic and undemocratic discourse in encrypted spaces: analyzing authentic WhatsApp messages and user behavior during the 2024 Sri Lankan presidential election](<https://doi.org/10.1080/19331681.2026.2771964>) | Journal of Information Technology & Politics | 研究斯里兰卡 2024 年总统选举期间 WhatsApp 群组的民主与非民主话语及用户行为，分析群组特征与政治内容之间的关联。 |
 | 2026-12-10 | [Political Violence Against Women on X and Democratic Erosion: Mexico’s 2024 Presidential Election](<https://doi.org/10.1080/10584609.2026.2764439>) | Political Communication | 基于墨西哥2024年总统选举期间 X 平台逾142万条回复，分析针对女性候选人的话语暴力，揭示性别、种族与阶级歧视如何削弱政治平等与民主规范。 |
 | 2026-12-10 | [Las redes sociales del deporte español: Interacción y compromiso digital con las federaciones deportivas](<https://doi.org/10.7195/ri14.v24i1.2455>) | Revista ICONO14 | 研究西班牙66个国家体育联合会在Facebook、X、Instagram、YouTube和TikTok的234个账号三个月内发布的35,706条信息，自动抓取并进行内容与统计分析，考察组织资源结构与线上互动、参与度指标的关系，发现大型联合会相对参与度反而较低。 |
-| 2026-12-08 | [(Re)Assessing Bias in Group Access to the News Media: From Appearances to Voice](<https://doi.org/10.1177/19401612261511091>) | The International Journal of Press/Politics | 论文从200万篇澳大利亚新闻中程序化提取近1600个利益集团的提及与直接发言，比较“出现”与“发声”两类媒体访问，发现发声层面偏差更明显，揭示资源型经济行为体的双重优势。 |
 
 <!-- paper-hot:auto-preview:end -->
 
@@ -54,19 +54,19 @@ Paper HOT 是一个面向计算传播研究的论文情报站。项目目标是�
 <!-- paper-hot:auto-stats:start -->
 ### 自动更新状态
 
-> 最近更新：2026-12-21 20:36 GMT+8
+> 最近更新：2026-12-24 20:15 GMT+8
 
 | 指标 | 数量 |
 | --- | ---: |
-| 数据库论文 | 2377 |
+| 数据库论文 | 2380 |
 | 本次新增 | 3 |
-| 近七天入库 | 27 |
-| High / Medium / Low | 641 / 758 / 978 |
-| Pending / Screened / Quarantined / Error | 0 / 2377 / 0 / 0 |
-| 已发布精选 | 641 |
-| 期刊全量导出 | 2377 |
+| 近七天入库 | 6 |
+| High / Medium / Low | 642 / 759 / 979 |
+| Pending / Screened / Quarantined / Error | 0 / 2380 / 0 / 0 |
+| 已发布精选 | 642 |
+| 期刊全量导出 | 2380 |
 
-已核对的期刊中，本地有 1175 个 DOI，Crossref 返回 1208 个，双方匹配 1141 个。Crossref 返回的 DOI 中有 67 个在本地未匹配。
+已核对的期刊中，本地有 1178 个 DOI，Crossref 返回 1213 个，双方匹配 1144 个。Crossref 返回的 DOI 中有 69 个在本地未匹配。
 
 <!-- paper-hot:auto-stats:end -->
 

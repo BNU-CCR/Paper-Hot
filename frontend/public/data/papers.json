@@ -1,5 +1,40 @@
 [
   {
+    "id": 2380,
+    "title": "Framing the adversary: A mixed-methods approach to visual rhetoric in cartoons and memes on the Russo-Ukrainian war",
+    "title_zh": "塑造对手形象：以混合方法研究俄乌战争相关漫画与网络迷因中的视觉修辞",
+    "authors": [
+      "Орест Семотюк"
+    ],
+    "institutions": [
+      "Institute of Slavic Studies",
+      "Polish Academy of Sciences"
+    ],
+    "journal": "Visual Communication",
+    "published_date": "2026-12-22",
+    "relevance": "High",
+    "score": null,
+    "abstract": "This study develops a corpus-based mixed-methods framework integrating computer-aided visual content analysis with multimodal discourse analysis to examine a diverse dataset of political cartoons and internet memes. Addressing the tension between interpretive depth and dataset size, this research reveals macro-level rhetorical patterns in the context of the Russo-Ukrainian war that are invisible to small-sample studies while maintaining micro-level interpretive depth through the systematic integration of quantitative coding and qualitative interpretation (Convergent Parallel and Explanatory Sequential Designs). This methodology discloses that numerical imbalances in leader representation are grounded in historical and ideological contexts, showing how wartime humour utilises collective narratives to influence public perception of current events. The article contributes the following: (1) a replicable coding scheme translating interpretive categories into quantifiable variables, (2) empirical evidence of visual grammar’s cross-cultural applicability and constraints and (3) a methodological model for corpus-based research.",
+    "abstract_zh": "本研究构建了一种基于语料库的混合方法框架，将计算机辅助视觉内容分析与多模态话语分析相结合，用于考察由政治漫画和互联网迷因构成的多样化数据集。为解决阐释深度与数据集规模之间的张力，本研究揭示了俄乌战争背景下的小样本研究难以发现的宏观修辞模式，同时通过系统整合定量编码与定性阐释，保留了微观层面的阐释深度（Convergent Parallel and Explanatory Sequential Designs）。该方法表明，领导人形象呈现上的数量失衡根植于历史与意识形态背景，并展示了战时幽默如何运用集体叙事来影响公众对时事的认知。本文的贡献如下：（1）提出一套可复现的编码方案，将阐释性类别转化为可量化变量；（2）提供视觉语法跨文化适用性及其局限的实证证据；（3）构建一种基于语料库的研究方法模型。",
+    "summary": "研究构建混合方法框架，分析俄乌战争相关政治漫画与网络迷因，揭示领导人形象呈现及其背后的历史、意识形态与集体叙事，并提出可复用的语料分析方法。",
+    "reason": "结合计算机辅助视觉内容分析与多模态话语分析，系统分析战争漫画和网络迷因语料中的传播修辞。",
+    "tags": [
+      "视觉传播",
+      "网络迷因",
+      "计算机辅助内容分析",
+      "俄乌战争"
+    ],
+    "method": "计算传播学",
+    "doi": "10.1177/14703572261472099",
+    "source_url": "https://doi.org/10.1177/14703572261472099",
+    "detail_slug": "framing-the-adversary-a-mixed-methods-approach-to-visual-rhetoric-in-cartoons-and-memes-on-the-russo-ukrainian-war",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Visual Communication",
+    "volume": "",
+    "issue": ""
+  },
+  {
     "id": 2365,
     "title": "From platform governance to national security: political institutions, media translation, and the US regulation of TikTok",
     "title_zh": "从平台治理到国家安全：政治制度、媒体翻译与美国对 TikTok 的监管",

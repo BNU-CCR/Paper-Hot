@@ -1,24 +1,25 @@
 {
   "topic_id": "topic_964f5e57",
-  "label": "政治传播内容与用户参与",
-  "description": "考察政治人物的生活方式线索、政党社交媒体内容及互动指标如何影响选民支持和用户参与。",
-  "why_hot": "近30天日均发表速度约为此前150天的0.5倍，研究活动降温。",
-  "hot_score": 34,
-  "growth": -0.524,
-  "growth_rate": -0.524,
-  "recent_rate": 0.0667,
-  "baseline_rate": 0.14,
-  "recent_count": 2,
-  "baseline_count": 21,
-  "total_count": 23,
+  "label": "社交媒体政治表达与参与",
+  "description": "考察社交媒体上的政治表达、竞选传播与用户互动，并分析制度信任、政治内容特征和参与行为之间的关系。",
+  "why_hot": "近30天日均约0.13篇，低于此前150天的约0.15篇，研究活动略有降温。",
+  "hot_score": 54,
+  "growth": -0.13,
+  "growth_rate": -0.13,
+  "recent_rate": 0.1333,
+  "baseline_rate": 0.1533,
+  "recent_count": 4,
+  "baseline_count": 23,
+  "total_count": 27,
   "journal_count": 5,
   "lineage_status": "continued",
-  "status": "emerging",
+  "status": "hot",
   "keywords": [
-    "political communication",
-    "social media engagement",
-    "campaign posts",
-    "voter support"
+    "political expression",
+    "social media",
+    "political participation",
+    "campaign communication",
+    "institutional trust"
   ],
   "papers": [
     {
@@ -29,11 +30,39 @@
       "summary": "通过两项丹麦调查实验，考察政治人物在社交媒体发布生活方式内容对选民评价的影响，发现此类内容会降低能力感知，且未能提升好感或投票意愿。"
     },
     {
+      "id": 2352,
+      "title": "Democratic and undemocratic discourse in encrypted spaces: analyzing authentic WhatsApp messages and user behavior during the 2024 Sri Lankan presidential election",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-12-13",
+      "summary": "研究斯里兰卡 2024 年总统选举期间 WhatsApp 群组的民主与非民主话语及用户行为，分析群组特征与政治内容之间的关联。"
+    },
+    {
+      "id": 2306,
+      "title": "Online political expression and the relative configuration of institutional trust among Asian social media users",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-12-01",
+      "summary": "基于亚洲民主动态调查第四、五波数据，提出“信任倾斜”框架，检验亚洲社交媒体用户线上政治表达与政治机构、社会组织信任相对结构的关系，并考察国家互联网自由度的调节作用，发现表达者信任结构偏向社会组织，但主要源于对政治机构信任较低。"
+    },
+    {
       "id": 2285,
       "title": "From content to likes – how political parties’ campaign posts trigger user engagement across Facebook, Instagram and Twitter",
       "journal": "Journal of Information Technology & Politics",
       "published_date": "2026-11-27",
       "summary": "研究挪威2021年议会选举期间九個政党及领袖在Facebook、Instagram和Twitter上2197条帖子的内容特征（行动号召、政策议题、民粹风格）如何影响点赞数，发现平台间存在差异化效应。"
+    },
+    {
+      "id": 2223,
+      "title": "Beyond Digital Access: Social Resilience to Political Misinformation in Rural Indonesia",
+      "journal": "Political Communication",
+      "published_date": "2026-11-02",
+      "summary": "研究印尼农村低度数字化社区在2024年大选期间对选举虚假信息的反应，基于400份问卷、20次访谈与田野观察，发现居民虽依赖且不信任社交媒体，但极少转发或放大政治内容，提出社会资本、党派身份与双域规范三种机制形成社会韧性，并区分社会韧性与认知韧性。"
+    },
+    {
+      "id": 2188,
+      "title": "Projecting norms, protecting power: decoding state rhetoric and disinformation governance in India and Indonesia",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-10-23",
+      "summary": "论文比较印度与印尼在联合国论坛、区域准则和国内立法中的虚假信息治理话语，指出两国转向“数字主权”，将虚假信息视为国家安全威胁并加强内容控制，进而影响言论自由与全球合作。"
     },
     {
       "id": 2189,

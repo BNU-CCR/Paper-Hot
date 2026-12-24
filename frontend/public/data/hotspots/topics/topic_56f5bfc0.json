@@ -1,26 +1,41 @@
 {
   "topic_id": "topic_56f5bfc0",
-  "label": "危机中的政治传播与媒体话语",
-  "description": "关注危机情境下媒体监督、政治话语与数字平台治理，及阴谋叙事和数字威权的传播机制。",
-  "why_hot": "近30天日均发表速度较此前150天提升52%，研究活动明显升温。",
-  "hot_score": 82,
-  "growth": 0.515,
-  "growth_rate": 0.515,
-  "recent_rate": 0.3333,
-  "baseline_rate": 0.22,
-  "recent_count": 10,
-  "baseline_count": 33,
-  "total_count": 43,
-  "journal_count": 7,
+  "label": "危机传播与战争叙事",
+  "description": "关注媒体与社交平台如何通过视觉修辞、情绪表达和框架建构呈现冲突与危机，以及数字叙事在和平实践中的作用。",
+  "why_hot": "近30天日均约0.20篇，低于此前150天的0.24篇，研究活动略有降温。",
+  "hot_score": 60,
+  "growth": -0.167,
+  "growth_rate": -0.167,
+  "recent_rate": 0.2,
+  "baseline_rate": 0.24,
+  "recent_count": 6,
+  "baseline_count": 36,
+  "total_count": 42,
+  "journal_count": 10,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
-    "political communication",
-    "media discourse",
-    "platform governance",
-    "digital authoritarianism"
+    "crisis communication",
+    "war narratives",
+    "visual rhetoric",
+    "framing",
+    "peacebuilding"
   ],
   "papers": [
+    {
+      "id": 2380,
+      "title": "Framing the adversary: A mixed-methods approach to visual rhetoric in cartoons and memes on the Russo-Ukrainian war",
+      "journal": "Visual Communication",
+      "published_date": "2026-12-22",
+      "summary": "研究构建混合方法框架，分析俄乌战争相关政治漫画与网络迷因，揭示领导人形象呈现及其背后的历史、意识形态与集体叙事，并提出可复用的语料分析方法。"
+    },
+    {
+      "id": 2378,
+      "title": "Digital storytelling as peacebuilding practice in polarised social media",
+      "journal": "Information, Communication & Society",
+      "published_date": "2026-12-21",
+      "summary": "文章对TikTok和Instagram上106条短视频进行反思性主题分析，探讨创作者如何通过数字叙事表达共存、对话与和平建设，并分析平台基础设施对相关叙事可见性和传播的影响。"
+    },
     {
       "id": 2376,
       "title": "Do Watchdogs Become Tame During Crises? Media Coverage of the German Government Across the Refugee Crisis, the COVID-19 Pandemic, and the War in Ukraine",
@@ -36,20 +51,6 @@
       "summary": "文章基于克什米尔田野研究，探讨互联网关闭与行动受限如何损害日常生活、基本需求与个人能动性，并加剧不平等和身份相关的情绪冲突。"
     },
     {
-      "id": 2365,
-      "title": "From platform governance to national security: political institutions, media translation, and the US regulation of TikTok",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-12-14",
-      "summary": "研究美国政治机构如何将 TikTok 界定为国家安全问题，以及新闻媒体如何转译相关定义。分析官方文本和新闻标题，发现国家安全与外国控制框架传播最直接，治理议题则通过监管事件呈现。"
-    },
-    {
-      "id": 2352,
-      "title": "Democratic and undemocratic discourse in encrypted spaces: analyzing authentic WhatsApp messages and user behavior during the 2024 Sri Lankan presidential election",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-12-13",
-      "summary": "研究斯里兰卡 2024 年总统选举期间 WhatsApp 群组的民主与非民主话语及用户行为，分析群组特征与政治内容之间的关联。"
-    },
-    {
       "id": 2323,
       "title": "Emotive markers and emotive implicatures in Russian online media discourse: Balancing joy, fear and anger in war narratives",
       "journal": "Media War & Conflict",
@@ -57,25 +58,11 @@
       "summary": "结合AI辅助情绪识别与专家话语分析，考察俄罗斯网络媒体（Telegram）中关于俄乌战争的情感标记与情感隐含义，比较亲/反克里姆林宫话语如何通过喜、惧、怒等情绪调适公众舆论。"
     },
     {
-      "id": 2315,
-      "title": "Conspiracy Convergence? Tracing Characteristics and Dynamics of Conspiracy-Related Reporting in US Far-Right Hyperpartisan and Legacy Media",
-      "journal": "The International Journal of Press/Politics",
-      "published_date": "2026-12-03",
-      "summary": "比较 2011–2021 年美国极右翼党派媒体与传统媒体对“大替代”“新世界秩序”阴谋论的报道，用计算主题建模与 LLM 分类器揭示议题显著性、主题语境与呈现方式的趋同与差异。"
-    },
-    {
       "id": 2325,
       "title": "Uncertain loyalty in authoritarian media: Elite conflict and framing during Kazakhstan’s Qandy Qantar protests",
       "journal": "Media War & Conflict",
       "published_date": "2026-12-03",
       "summary": "论文提出“不确定忠诚”概念，分析2022年哈萨克斯坦一月抗议期间六家媒体495篇俄语报道，结合层次聚类、框架编码与时间分析，发现精英分裂期国家媒体在体制忠诚与回应民怨框架间摇摆，并以俄白案例佐证。"
-    },
-    {
-      "id": 2306,
-      "title": "Online political expression and the relative configuration of institutional trust among Asian social media users",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-12-01",
-      "summary": "基于亚洲民主动态调查第四、五波数据，提出“信任倾斜”框架，检验亚洲社交媒体用户线上政治表达与政治机构、社会组织信任相对结构的关系，并考察国家互联网自由度的调节作用，发现表达者信任结构偏向社会组织，但主要源于对政治机构信任较低。"
     },
     {
       "id": 2277,
@@ -97,13 +84,6 @@
       "journal": "Media War & Conflict",
       "published_date": "2026-11-20",
       "summary": "文章提出并扩展“压制—摧毁—引导”（SDD）框架，分析俄罗斯在瑞典加入北约过程中如何随“杠杆点”变化调整对抗性叙事策略，并归纳出“杠杆条件性叙事重校准”机制。"
-    },
-    {
-      "id": 2223,
-      "title": "Beyond Digital Access: Social Resilience to Political Misinformation in Rural Indonesia",
-      "journal": "Political Communication",
-      "published_date": "2026-11-02",
-      "summary": "研究印尼农村低度数字化社区在2024年大选期间对选举虚假信息的反应，基于400份问卷、20次访谈与田野观察，发现居民虽依赖且不信任社交媒体，但极少转发或放大政治内容，提出社会资本、党派身份与双域规范三种机制形成社会韧性，并区分社会韧性与认知韧性。"
     },
     {
       "id": 2227,
@@ -134,18 +114,18 @@
       "summary": "以美国陆军电竞队在Twitch直播被封禁事件为切入，将直播视频与聊天记录视为副文本，质性分析识别出游戏话语、直播话语与军队话语三种言说形式，揭示游戏文化参与规范与军方机构约束之间的结构性错配。"
     },
     {
-      "id": 2188,
-      "title": "Projecting norms, protecting power: decoding state rhetoric and disinformation governance in India and Indonesia",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-10-23",
-      "summary": "论文比较印度与印尼在联合国论坛、区域准则和国内立法中的虚假信息治理话语，指出两国转向“数字主权”，将虚假信息视为国家安全威胁并加强内容控制，进而影响言论自由与全球合作。"
-    },
-    {
       "id": 2163,
       "title": "Propaganda as infrastructure: reconceptualizing information operations through the Pravda network",
       "journal": "Journal of Information Technology & Politics",
       "published_date": "2026-10-18",
       "summary": "论文重新概念化信息行动为“宣传基础设施”，以Pravda网络文章及元数据为数据集，分析宣传网络的结构与运作机制。"
+    },
+    {
+      "id": 2156,
+      "title": "Evolution of Crisis Communication: Exploring Organizational Perceptions and Social Media Adoption in Vietnam’s Dynamic Digital Landscape",
+      "journal": "International Journal of Strategic Communication",
+      "published_date": "2026-10-13",
+      "summary": "论文比较2018与2023年越南公共关系从业者的访谈数据，探讨社交媒体在危机传播中角色的演变，结合创新扩散理论分析媒体特征与文化因素对社交媒体采纳的影响，聚焦非西方快速数字化转型情境。"
     },
     {
       "id": 2151,
@@ -167,20 +147,6 @@
       "journal": "Media War & Conflict",
       "published_date": "2026-09-25",
       "summary": "研究以色列的菲律宾住家看护在2023年10月7日哈马斯袭击及随后的战争期间如何使用Facebook。基于Facebook数字民族志，发现其帖文表达哀悼、赞颂英雄与团结，既强化菲社群内部的认同，又建构与以色列社会的联结，提出'数字表演性公民身份'概念，说明社交媒体可见性与联结性可供性如何让边缘移民在战时重构归属。"
-    },
-    {
-      "id": 2049,
-      "title": "Generational differences in responses to disinformation: from ‘vulnerability’ to interpretive strategies",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-09-19",
-      "summary": "论文考察不同代际群体对虚假信息的回应方式，主张从'易感性'视角转向'解释性策略'视角。因无摘要，具体方法与数据不详，推测基于访谈或定性受众分析。"
-    },
-    {
-      "id": 2052,
-      "title": "The few, the loud: platform-mediated articulation of conspiratorial discourse by political elites on X and Facebook",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-09-17",
-      "summary": "论文识别比利时、芬兰、波兰三国政治精英中的“阴谋论企业家”，基于 702 条人工标注帖文，用梯度阈值分析与逻辑回归考察其意识形态特征、跨平台差异及互动效果，发现阴谋论话语主要由少数极右政客驱动，Facebook 偏完整叙事、X 偏碎片化表达。"
     },
     {
       "id": 2033,
@@ -216,6 +182,13 @@
       "journal": "Media War & Conflict",
       "published_date": "2026-08-30",
       "summary": "研究国家与非国家冲突中数字外交与信息操作共生关系，提出平台操纵和话语捕获的共构模型，采用Botometer与网络分析等计算方法。"
+    },
+    {
+      "id": 1993,
+      "title": "Networked advocacy in sustainability governance: how NGOs adapt communication across stakeholder relationships on Twitter/X",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-08-28",
+      "summary": "研究NGO在土耳其可持续性话语中如何针对不同利益相关者调整传播，结合社交网络与情感分析8万余条推文。"
     },
     {
       "id": 2011,
@@ -260,6 +233,20 @@
       "summary": "通过分析2010-2020年CNN和福克斯新闻文本及全国调查实验，考察中国威胁叙事如何影响美国对华政策支持与反亚裔情绪，发现威胁叙事加剧鹰派态度和种族偏见，尤其在共和党人中。"
     },
     {
+      "id": 1933,
+      "title": "Entertainment as Trojan Horse: Voluntary Consumption of Propaganda in China",
+      "journal": "Political Communication",
+      "published_date": "2026-08-13",
+      "summary": "研究中国宣传电影中娱乐元素如何提升观众自愿消费和接受政治教化，采用观察数据与预注册调查实验。"
+    },
+    {
+      "id": 1901,
+      "title": "Replatformization and the expansion of the alt-tech ecosystem on kiwi farms",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-03",
+      "summary": "通过Kiwi Farms案例提出'replatformization'概念，分析另类平台如何在市场治理下通过社会、技术、组织策略规避去平台化，并揭示其扩展机制。"
+    },
+    {
       "id": 483,
       "title": "Weaponized narratives: A social psychological theory of story-based influence in cognitive warfare",
       "journal": "Media War & Conflict",
@@ -267,11 +254,25 @@
       "summary": "论文提出武器化叙事的四阶段心理影响模型，涵盖身份、威胁、道德和阴谋叙事策略，并以俄罗斯2014年克里米亚叙事行动为例，探讨AI在叙事扩散中的放大作用及反叙事策略。"
     },
     {
+      "id": 243,
+      "title": "Navigating the hybrid media landscape? Danish green NGOs’ use of digital platforms for internal and external communication",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-27",
+      "summary": "探讨20个丹麦绿色NGO在混合媒体环境中对数字平台的内外沟通使用，发现其平台偏好相似但策略不同，外部以受众为导向，内部采用工具拼凑，Facebook占据核心但存在依赖悖论。"
+    },
+    {
       "id": 244,
       "title": "From marginality to mobilization: the emergence of a pro-Russian digital community in the Spanish-speaking sphere",
       "journal": "Journal of Information Technology & Politics",
       "published_date": "2026-07-24",
       "summary": "探讨西班牙语圈亲俄数字社区如何从边缘走向动员，分析其形成机制与传播动态。"
+    },
+    {
+      "id": 246,
+      "title": "Digital transformation and contested sovereignty in humanitarian action",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-23",
+      "summary": "研究人道主义组织数字化转型对主权和治理的影响，通过内容分析和调查揭示数字效率话语与治理关切的张力。"
     },
     {
       "id": 207,
@@ -300,13 +301,6 @@
       "journal": "Journal of Information Technology & Politics",
       "published_date": "2026-07-06",
       "summary": "基于172国2003-2022年面板数据，发现数字压制能力与实际压制正相关，但强隐私保护和政治稳定削弱该关系，选举年无显著影响。"
-    },
-    {
-      "id": 251,
-      "title": "Disinformation, social inequalities and young people’s digital citizenship during conflict and crisis in Ethiopia",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-07-02",
-      "summary": "研究埃塞俄比亚冲突期间青年数字公民身份中的性别与地域不平等，探讨其如何影响虚假信息传播及政治参与。"
     },
     {
       "id": 490,

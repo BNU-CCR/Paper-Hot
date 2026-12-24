@@ -1,24 +1,25 @@
 {
   "topic_id": "topic_15d0f24a",
-  "label": "社交媒体暴露与群体行为",
-  "description": "考察信息接触、内容传播和平台环境如何影响集体行为、歧视态度、危机传播效果与媒介使用测量。",
-  "why_hot": "近30天日均发表速度较此前150天下降19%，研究活动有所降温。",
-  "hot_score": 52,
-  "growth": -0.194,
-  "growth_rate": -0.194,
-  "recent_rate": 0.1667,
-  "baseline_rate": 0.2067,
-  "recent_count": 5,
-  "baseline_count": 31,
-  "total_count": 36,
-  "journal_count": 12,
+  "label": "平台治理与数字媒介影响",
+  "description": "关注平台治理、媒介使用及信息暴露如何塑造群体行为、社会态度与青少年对歧视的认知。",
+  "why_hot": "近30天日均0.20篇，低于此前150天的0.22篇，研究活动略有降温。",
+  "hot_score": 62,
+  "growth": -0.091,
+  "growth_rate": -0.091,
+  "recent_rate": 0.2,
+  "baseline_rate": 0.22,
+  "recent_count": 6,
+  "baseline_count": 33,
+  "total_count": 39,
+  "journal_count": 10,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
+    "platform governance",
+    "media use",
     "information exposure",
     "collective behavior",
-    "social media effects",
-    "media use"
+    "adolescents"
   ],
   "papers": [
     {
@@ -29,11 +30,11 @@
       "summary": "论文扩展经典阈值模型，分析个体对潜在参与者规模的感知误差如何影响操作阈值分布、参与动态及集体参与均衡。"
     },
     {
-      "id": 2369,
-      "title": "When Virality Backfires: Effects of CSR Timing and Crowd Endorsement on Perceived Metric Trustworthiness and Consumer Responses in a Crisis",
-      "journal": "International Journal of Strategic Communication",
-      "published_date": "2026-12-15",
-      "summary": "研究危机情境下企业社会责任传播的时机与社交媒体群体背书线索如何影响受众对互动指标可信度的感知及其对企业的态度，发现高背书可能降低指标可信度，且效果因传播时机而异。"
+      "id": 2365,
+      "title": "From platform governance to national security: political institutions, media translation, and the US regulation of TikTok",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-12-14",
+      "summary": "研究美国政治机构如何将 TikTok 界定为国家安全问题，以及新闻媒体如何转译相关定义。分析官方文本和新闻标题，发现国家安全与外国控制框架传播最直接，治理议题则通过监管事件呈现。"
     },
     {
       "id": 2348,
@@ -48,6 +49,13 @@
       "journal": "Journal of Language and Social Psychology",
       "published_date": "2026-12-09",
       "summary": "对小红书美国TikTok难民帖子下571条评论进行内容分析，考察中国用户对美国人与美国社会的刻板印象类型及表达层次。"
+    },
+    {
+      "id": 2298,
+      "title": "Habit Transfer: How Social Media Habits Guide Behavior in Novel Online Environments",
+      "journal": "Communication Research",
+      "published_date": "2026-11-30",
+      "summary": "通过两项研究（N=2,996）让用户浏览模拟平台SocialPulse，检验既有Facebook、Twitter、Reddit使用习惯是否迁移到新在线环境中的点赞、点踩和推荐行为。"
     },
     {
       "id": 2284,
@@ -78,18 +86,18 @@
       "summary": "研究探讨新兴成年人对社交媒体使用时间的评价如何与身份发展差异及身份相关使用动机相关，基于纵向田野研究数据发现平衡感知取决于使用是否契合身份需求。"
     },
     {
-      "id": 2156,
-      "title": "Evolution of Crisis Communication: Exploring Organizational Perceptions and Social Media Adoption in Vietnam’s Dynamic Digital Landscape",
-      "journal": "International Journal of Strategic Communication",
-      "published_date": "2026-10-13",
-      "summary": "论文比较2018与2023年越南公共关系从业者的访谈数据，探讨社交媒体在危机传播中角色的演变，结合创新扩散理论分析媒体特征与文化因素对社交媒体采纳的影响，聚焦非西方快速数字化转型情境。"
-    },
-    {
       "id": 2115,
       "title": "Whose voices and which effects? A scoping review of migration and social media effects",
       "journal": "Information Communication & Society",
       "published_date": "2026-10-04",
       "summary": "该文对2020—2025年65项移民语境下社交媒体效果研究进行范围综述，基于差异易感性模型分析内容类型、样本特征、效果类型及中介调节因素，发现宿主群体量化研究与移民群体质性研究相互脱节，呼吁整合性研究。"
+    },
+    {
+      "id": 2153,
+      "title": "Algorithms of Injustice: An Ethnographic Content Analysis of Black Youth’s Experiences with Racial Trauma Online",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "研究以批判种族技术理论为框架，用民族志内容分析考察社交媒体上种族创伤性内容（黑人死亡、数字骚扰、深伪、战争内容）对黑人青少年心理的影响，指出算法放大此类内容并造成替代性创伤，同时平台也是行动主义与互助空间。"
     },
     {
       "id": 2167,
@@ -113,11 +121,18 @@
       "summary": "研究TikTok被禁后美国用户迁移至小红书，以#CatTax现象分析其跨文化适应策略，发现用户通过分享猫图、混合语言和文化符号融入社区并改变互动礼仪。"
     },
     {
-      "id": 2070,
-      "title": "Breeding conspiracy thinking? Investigating the longitudinal relationship between media use and conspiracy mindset",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-09-21",
-      "summary": "基于瑞典四波面板数据，考察社交媒体、主流新闻媒体与右翼替代媒体使用同阴谋论思维之间的纵向关系，发现右翼替代媒体与阴谋论思维存在双向关系，主流媒体或可缓解阴谋论思维。"
+      "id": 2099,
+      "title": "Writing the Situated Self: Intersectional and Geographic Patterning in College Admissions Essays",
+      "journal": "Journal of Language and Social Psychology",
+      "published_date": "2026-09-28",
+      "summary": "研究利用23万余篇大学申请文书及作者社会人口学与邮政编码元数据，通过机器阅读发现交叉性人口特征和地理社会经济指标显著塑造写作风格与内容，错误分类率亦随地区人口构成与社会资本变化，说明写作是社会与地理嵌入的过程。"
+    },
+    {
+      "id": 2049,
+      "title": "Generational differences in responses to disinformation: from ‘vulnerability’ to interpretive strategies",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-09-19",
+      "summary": "论文考察不同代际群体对虚假信息的回应方式，主张从'易感性'视角转向'解释性策略'视角。因无摘要，具体方法与数据不详，推测基于访谈或定性受众分析。"
     },
     {
       "id": 1985,
@@ -125,13 +140,6 @@
       "journal": "The International Journal of Press/Politics",
       "published_date": "2026-08-26",
       "summary": "研究探讨政治人物不文明话语受理性因素与个人特质影响，整合精英调查、个体特质测量及社交媒体沟通观察，在比利时进行检验。"
-    },
-    {
-      "id": 1983,
-      "title": "When politics shapes technology adoption: a cross-national study of chatbot acceptance",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-08-23",
-      "summary": "基于四国调查，研究政治价值观、国家来源等对聊天机器人接受度的影响，验证TAM/UTAUT模型并发现政治感知作用。"
     },
     {
       "id": 1961,
@@ -169,6 +177,20 @@
       "summary": "基于805名德国受访者11周的行为追踪数据，通过潜在类别分析识别出八种数字新闻媒体使用模式，并比较其话题、多样性等差异。"
     },
     {
+      "id": 1954,
+      "title": "Toward inclusive online safety: evaluating the role of intersectionality on online abuse in the United Kingdom",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-17",
+      "summary": "论文评估交叉性因素在英国在线滥用中的作用，旨在促进包容性在线安全，可能采用数据驱动方法分析网络言论。"
+    },
+    {
+      "id": 1898,
+      "title": "Corporate digital responsibility: what drives public expectations towards companies’ role in the digital society?",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-07",
+      "summary": "研究公众对企业数字责任角色的期望，探讨企业在数字社会中的责任认知，但缺乏具体方法与数据信息。"
+    },
+    {
       "id": 1903,
       "title": "The Knowledge Gap in a High-Choice Media Environment: Experimental Evidence from Online Search",
       "journal": "Political Communication",
@@ -176,25 +198,11 @@
       "summary": "通过在线搜索实验探究高选择媒体环境中的知识差距，属于政治传播与数字媒介交叉研究。"
     },
     {
-      "id": 14,
-      "title": "Feeling Informed and Feeling Heard: Recommender Systems Usage and Political Efficacy",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-07-29",
-      "summary": "基于荷兰样本（N=2930），分析推荐系统使用与政治内外部效能的关系，发现频繁使用通过感知信息接触和观点一致影响效能。"
-    },
-    {
       "id": 13,
       "title": "Social media, social identity, and the construction of perceived gender conflict: evidence from a national survey in South Korea",
       "journal": "Asian Journal of Communication",
       "published_date": "2026-07-27",
       "summary": "基于韩国社会融合调查数据，分析通讯应用、视频平台和SNS使用与感知性别冲突的关系，并考察年龄、教育和政治倾向的调节作用。"
-    },
-    {
-      "id": 15,
-      "title": "Inclusive Crisis Communication: Addressing Diverse Audiences in the Digital Age",
-      "journal": "International Journal of Strategic Communication",
-      "published_date": "2026-07-27",
-      "summary": "系统综述2020-2024年66篇文献，探讨数字化包容性危机传播的发展阶段、策略、平台效应与挑战，提出整合利益相关者理论与风险框架的四阶段模型。"
     },
     {
       "id": 56,
@@ -225,11 +233,11 @@
       "summary": "探讨国际用户从TikTok迁移至其他平台的动机及其政治相关因素，属于社交媒体平台与政治传播交叉研究。"
     },
     {
-      "id": 613,
-      "title": "Exploring the forces driving ChatGPT diffusion on X: An integrated theoretical perspective",
-      "journal": "Global Media and Communication",
+      "id": 251,
+      "title": "Disinformation, social inequalities and young people’s digital citizenship during conflict and crisis in Ethiopia",
+      "journal": "Journal of Information Technology & Politics",
       "published_date": "2026-07-02",
-      "summary": "该研究基于媒体效果与创新扩散理论，分析X平台上推动ChatGPT扩散的关键因素，发现感知有用性讨论多于政府监管，正面和中性情绪主导。"
+      "summary": "研究埃塞俄比亚冲突期间青年数字公民身份中的性别与地域不平等，探讨其如何影响虚假信息传播及政治参与。"
     },
     {
       "id": 282,
@@ -253,6 +261,13 @@
       "summary": "基于中国三波面板调查，检验社交媒体时代传播中介模型，发现媒体关注通过人际讨论影响气候错误信息纠正行为，且具有同时性。"
     },
     {
+      "id": 1908,
+      "title": "“Hearing My People, but Not Seeing My People”: Boundaries of Blackness on TikTok",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "研究黑人用户在TikTok上如何通过九种视频子类型维护群体边界，运用批判技术文化话语分析探讨新技术对种族化体验和身份形成的影响。"
+    },
+    {
       "id": 1994,
       "title": "“Fairness Labels” in Feeds: Process Disclosures, Provenance, and User Choice Among Short‑Video Creators in Mainland China",
       "journal": "Social Media + Society",
@@ -260,18 +275,25 @@
       "summary": "通过移动在线实验，研究面向中国短视频创作者的公平性披露对感知程序正义、分配公平及合法性的影响。"
     },
     {
+      "id": 1998,
+      "title": "“Turns Out My Paternal Grandmother has 16% Native Blood”: Racialized DNA, Race Destabilization, and Digital Race-(re)making on Social Media",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "研究Reddit r/23andMe用户如何结合基因检测结果进行数字种族重构，提出四阶段过程，分析话语策略与身份协商。"
+    },
+    {
+      "id": 2022,
+      "title": "Constructing Online Harms: How “Trust and Safety” Translates Safety Into Risk",
+      "journal": "Social Media + Society",
+      "published_date": "2026-07-01",
+      "summary": "通过对42位“信任与安全”从业者的访谈及行业论坛观察，作者揭示平台内部如何将用户伤害建构为可操作的公司风险（法律责任、声誉、营收），并描述其倡导者定位、风险转译与行业展演三重机制。"
+    },
+    {
       "id": 253,
       "title": "No time or tech for online news: How social and digital inequalities contribute to gender gaps in online news consumption",
       "journal": "Journal of Information Technology & Politics",
       "published_date": "2026-06-29",
       "summary": "研究结合英国和巴西的调查数据与浏览器/App被动跟踪数据，分析数字素养、技术问题、经济不安全感和照料时间等社会不平等指标如何中介性别与新闻消费的关系，发现女性新闻消费更少且选择性回避更多。"
-    },
-    {
-      "id": 254,
-      "title": "Trust in ChatGPT for political information consumption: the roles of use, perceived threat, and political ideology",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-06-26",
-      "summary": "探讨ChatGPT使用频率、对大语言模型的威胁感知及政治意识形态如何影响用户对ChatGPT用于政治信息消费的信任，发现使用与信任正相关，威胁感知负相关，且存在交互效应。"
     }
   ],
   "paper_edges": []
