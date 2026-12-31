@@ -1,25 +1,25 @@
 {
   "topic_id": "topic_101c253c",
-  "label": "数字性别与媒介不平等",
-  "description": "研究数字技术使用中的性别化暴力、女性对污名的回应，以及残障群体面临的互联网使用与转化差距。",
-  "why_hot": "近30天日均0.10篇，低于此前150天的0.18篇，研究活动明显降温。",
-  "hot_score": 41,
-  "growth": -0.444,
-  "growth_rate": -0.444,
+  "label": "数字性别与媒介包容",
+  "description": "考察数字技术中的性别暴力与污名抵抗，并关注残障群体的互联网使用和数字鸿沟。",
+  "why_hot": "近30天日均发表速度约为此前150天的0.7倍，研究活动有所降温。",
+  "hot_score": 46,
+  "growth": -0.318,
+  "growth_rate": -0.318,
   "recent_rate": 0.1,
-  "baseline_rate": 0.18,
+  "baseline_rate": 0.1467,
   "recent_count": 3,
-  "baseline_count": 27,
-  "total_count": 30,
-  "journal_count": 6,
+  "baseline_count": 22,
+  "total_count": 25,
+  "journal_count": 5,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
     "technology-facilitated violence",
     "gender",
     "stigma",
-    "digital divide",
-    "disability"
+    "disability",
+    "digital divide"
   ],
   "papers": [
     {
@@ -51,13 +51,6 @@
       "summary": "研究新加坡自动驾驶公共交通发展中的残障人士参与问题，通过对86篇新闻报道的质性内容分析与20名行动障碍者的线上焦点小组，发现残障者缺乏民主参与机会，且公共传播中残障议题被消隐。"
     },
     {
-      "id": 2213,
-      "title": "What counts as ‘good work’? Data-driven approaches and situated judgement in frontline eldercare",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-10-29",
-      "summary": "论文通过民族志研究瑞典市政非工作时间养老照护服务中拟议的LLM反馈系统，分析数据驱动治理逻辑与一线照护情境判断之间的张力，探讨照护质量如何被定义和认可。"
-    },
-    {
       "id": 2214,
       "title": "Synthetic humanitarianism and algorithmic witnessing: generative AI and the politics of humanitarian representation",
       "journal": "Information Communication & Society",
@@ -65,11 +58,11 @@
       "summary": "文章提出“合成人道主义”与“算法见证”概念，分析2022至2025年间13个生成式AI图像用于人道传播的案例，批判其延续殖民与提取逻辑并削弱受影响社群的表征参与。"
     },
     {
-      "id": 2182,
-      "title": "Data visualisation as an ‘emotional repository’",
+      "id": 2179,
+      "title": "Black technofeminism as critique of biological essentialism in AI anthropomorphization",
       "journal": "Information Communication & Society",
-      "published_date": "2026-10-21",
-      "summary": "论文提出“情感仓库”概念，基于34个半结构化访谈和13个随访访谈，分析社交媒体用户对气候数据可视化的情感反应，强调视觉、数据与社会政治语境共同塑造情感附着与意义生成。"
+      "published_date": "2026-10-22",
+      "summary": "文章以Black technofeminism批判AI拟人化中的种族化与性别化去人性化，质性审计YouTube搜索结果及Gemini、ChatGPT生成图像，揭示AI视觉文化默认白人化并扭曲黑人女性形象。"
     },
     {
       "id": 2121,
@@ -77,6 +70,20 @@
       "journal": "Information Communication & Society",
       "published_date": "2026-10-07",
       "summary": "文章扩展 Beer 的“数据凝视”概念，基于质性经验材料，考察青年在金融科技与修图应用中如何被算法分类、想象，又如何反向凝视，揭示数据产业凝视下的不平等与排斥再生产。"
+    },
+    {
+      "id": 2108,
+      "title": "Skewed toward uniformity? Investigating algorithmic stereotyping and amplification in AI-generated images",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-10-01",
+      "summary": "该研究以Draw-a-Scientist框架审计DALL·E 3生成的科学家图像，对比Google Images，通过16项刻板印象指标与潜类别分析识别六类刻板呈现模式，发现DALL·E强化了刻板印象并造成'认知窄化'，讨论算法可见性及缓解策略。"
+    },
+    {
+      "id": 2153,
+      "title": "Algorithms of Injustice: An Ethnographic Content Analysis of Black Youth’s Experiences with Racial Trauma Online",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "研究以批判种族技术理论为框架，用民族志内容分析考察社交媒体上种族创伤性内容（黑人死亡、数字骚扰、深伪、战争内容）对黑人青少年心理的影响，指出算法放大此类内容并造成替代性创伤，同时平台也是行动主义与互助空间。"
     },
     {
       "id": 2155,
@@ -93,18 +100,11 @@
       "summary": "研究将TikTok概念化为补充性信息基础设施，通过访谈14位发布灵活工作内容的女性创作者，分析其关系性信息实践、可信度维护、平台风险与职场监视，揭示性别化条件下的创作者劳动与信息正义的不均衡。"
     },
     {
-      "id": 2290,
-      "title": "Navigating Ecological Distress: A Multimodal Ethnography of #EcoAnxiety and #ClimateAnxiety on Instagram",
+      "id": 2276,
+      "title": "Managing Visibility in the Gray Zone: Quasi-Visibility and the Relational Practice of Algorithmic Resistance",
       "journal": "Social Media + Society",
       "published_date": "2026-10-01",
-      "summary": "论文以拼贴式数字（自我）民族志与多模态批评话语分析，考察 #EcoAnxiety 与 #ClimateAnxiety 标签下 Instagram 帖子如何建构、展演与争夺生态焦虑，归纳出情感自白、心理教育幻灯片与讥讽式环境帖三种视觉解释语库及其对应的主体位置。"
-    },
-    {
-      "id": 2354,
-      "title": "Grief as Influence: Everyday Mundanities, Collective Vernacular, and Commercial Branding of Grief on TikTok",
-      "journal": "Social Media + Society",
-      "published_date": "2026-10-01",
-      "summary": "通过分析 TikTok 创作者的 257 条帖子及受众评论，探讨哀伤表达如何转化为集体平台话语，并进一步成为商业品牌。"
+      "summary": "文章提出“准可见性”概念，基于2093条微博文本分析与“裸童”事件参与观察，探讨用户在灰色地带中通过空间、话语和关系实践管理算法可见性并展开抵抗。"
     },
     {
       "id": 2085,
@@ -114,11 +114,11 @@
       "summary": "研究基于深度访谈与观察，考察中国自闭症儿童家长在抖音上如何想象并实践与算法的关系，提出算法扮演法官、管家和工具三种角色。"
     },
     {
-      "id": 2028,
-      "title": "How Do Social Media Influencers Motivate Prosocial Intentions? The Interaction of SMI Gender and Expertise",
-      "journal": "International Journal of Strategic Communication",
-      "published_date": "2026-09-10",
-      "summary": "研究探讨社交媒体影响者的性别与专业度如何交互影响受众的亲社会行为意向，属战略传播领域的说服效果研究，采用实验或调查方法验证假设。"
+      "id": 2063,
+      "title": "Perceptions of artificial intelligence bias and gender inclusivity: toward a gendered divergence",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-09-22",
+      "summary": "论文考察公众对人工智能偏见的感知及其与性别包容性态度的关系，提出性别分化（gendered divergence）的分析视角，探讨不同性别群体在AI偏见认知上的差异及其传播意涵。"
     },
     {
       "id": 1979,
@@ -142,18 +142,18 @@
       "summary": "通过两年民族志田野调查，探讨算法招聘如何改变求职沟通条件，提出算法可读性概念，分析求职者被迫进行校准劳动以适配机器系统，重塑社会认可与公民参与。"
     },
     {
+      "id": 1954,
+      "title": "Toward inclusive online safety: evaluating the role of intersectionality on online abuse in the United Kingdom",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-17",
+      "summary": "论文评估交叉性因素在英国在线滥用中的作用，旨在促进包容性在线安全，可能采用数据驱动方法分析网络言论。"
+    },
+    {
       "id": 1928,
       "title": "Digital Footprint Capital: AI, identity, and the algorithmic governance of creative work",
       "journal": "Information Communication & Society",
       "published_date": "2026-08-13",
       "summary": "提出数字足迹资本概念，分析AI与算法如何影响创意工作者的身份、声誉和劳动，并讨论其不平等与脆弱性。"
-    },
-    {
-      "id": 15,
-      "title": "Inclusive Crisis Communication: Addressing Diverse Audiences in the Digital Age",
-      "journal": "International Journal of Strategic Communication",
-      "published_date": "2026-07-27",
-      "summary": "系统综述2020-2024年66篇文献，探讨数字化包容性危机传播的发展阶段、策略、平台效应与挑战，提出整合利益相关者理论与风险框架的四阶段模型。"
     },
     {
       "id": 57,
@@ -196,41 +196,6 @@
       "journal": "Communication Research",
       "published_date": "2026-07-10",
       "summary": "研究96名孤独大学生与Replika聊天机器人一周，发现聊天可降低孤独感，语言分析揭示积极/消极情绪镜像对幸福感的不同影响。"
-    },
-    {
-      "id": 285,
-      "title": "“You Might Like Each Other”: Mass Customization and the Structuring of Sociality Among Chinese Generation Z on the Soul App",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "通过参与观察和访谈，研究Soul app的算法匹配与标签系统如何重塑中国Z世代社交，既促进情感连接又强化文化经济分层。"
-    },
-    {
-      "id": 288,
-      "title": "Liminal Intelligibility Among Chinese Young Gay Men in an Algorithmic Age",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "通过65个访谈，探讨中国年轻男同性恋者在算法环境下如何协商（不）智能性，提出“liminal intelligibility”概念，强调人机交互与人人交互的交叉。"
-    },
-    {
-      "id": 1942,
-      "title": "Negotiating the Influencer Imaginary: How Everyday Professionals Construct Legitimacy on Social Media",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "通过20次访谈，研究日常专业人士如何利用影响者工具箱建立职业合法性，提出“影响者想象”框架，揭示其协商的三重路径。"
-    },
-    {
-      "id": 2087,
-      "title": "Wise Empathy Improves Well-Being on Instagram",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "通过生态瞬时干预训练260名被试在Instagram上运用明智共情，结合5,902次经验取样追踪其共情与幸福感，发现干预提升在线明智共情并改善幸福感，共情变化起中介作用。"
-    },
-    {
-      "id": 72,
-      "title": "The digital health capital framework: cross-cutting digital health inequality and smart-aging in post-COVID Hong Kong",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-06-29",
-      "summary": "提出数字健康资本框架，基于混合模式调查数据，分析后疫情香港的数字健康不平等，发现社会经济地位影响多维健康资本，且中年夹心层易被忽视。"
     }
   ],
   "paper_edges": []

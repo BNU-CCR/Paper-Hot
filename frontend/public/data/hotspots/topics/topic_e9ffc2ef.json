@@ -1,0 +1,174 @@
+{
+  "topic_id": "topic_e9ffc2ef",
+  "label": "数字媒介、平台治理与民主",
+  "description": "研究数字媒介和平台治理如何影响民主参与、政治话语、国家安全及阴谋论传播。",
+  "why_hot": "近30天日均发表速度约为此前150天的1.6倍，研究活动明显升温。",
+  "hot_score": 76,
+  "growth": 0.562,
+  "growth_rate": 0.562,
+  "recent_rate": 0.1667,
+  "baseline_rate": 0.1067,
+  "recent_count": 5,
+  "baseline_count": 16,
+  "total_count": 21,
+  "journal_count": 8,
+  "lineage_status": "new",
+  "status": "hot",
+  "keywords": [
+    "platform governance",
+    "digital media",
+    "democracy",
+    "political discourse",
+    "conspiracy theories"
+  ],
+  "papers": [
+    {
+      "id": 2395,
+      "title": "Digital integration, political interest, and satisfaction with democracy in a mature digital environment: evidence from Italy",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-12-29",
+      "summary": "基于欧洲社会调查第11轮意大利样本，考察数字融入与民主满意度的关联。结果显示，控制政治兴趣及人口特征后，数字融入不再具有独立关联。"
+    },
+    {
+      "id": 2372,
+      "title": "Digital Authoritarianism as Structural Violence: A Study of Everyday Life in Jammu and Kashmir",
+      "journal": "Communication and the Public",
+      "published_date": "2026-12-15",
+      "summary": "文章基于克什米尔田野研究，探讨互联网关闭与行动受限如何损害日常生活、基本需求与个人能动性，并加剧不平等和身份相关的情绪冲突。"
+    },
+    {
+      "id": 2365,
+      "title": "From platform governance to national security: political institutions, media translation, and the US regulation of TikTok",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-12-14",
+      "summary": "研究美国政治机构如何将 TikTok 界定为国家安全问题，以及新闻媒体如何转译相关定义。分析官方文本和新闻标题，发现国家安全与外国控制框架传播最直接，治理议题则通过监管事件呈现。"
+    },
+    {
+      "id": 2352,
+      "title": "Democratic and undemocratic discourse in encrypted spaces: analyzing authentic WhatsApp messages and user behavior during the 2024 Sri Lankan presidential election",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-12-13",
+      "summary": "研究斯里兰卡 2024 年总统选举期间 WhatsApp 群组的民主与非民主话语及用户行为，分析群组特征与政治内容之间的关联。"
+    },
+    {
+      "id": 2315,
+      "title": "Conspiracy Convergence? Tracing Characteristics and Dynamics of Conspiracy-Related Reporting in US Far-Right Hyperpartisan and Legacy Media",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-12-03",
+      "summary": "比较 2011–2021 年美国极右翼党派媒体与传统媒体对“大替代”“新世界秩序”阴谋论的报道，用计算主题建模与 LLM 分类器揭示议题显著性、主题语境与呈现方式的趋同与差异。"
+    },
+    {
+      "id": 2306,
+      "title": "Online political expression and the relative configuration of institutional trust among Asian social media users",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-12-01",
+      "summary": "基于亚洲民主动态调查第四、五波数据，提出“信任倾斜”框架，检验亚洲社交媒体用户线上政治表达与政治机构、社会组织信任相对结构的关系，并考察国家互联网自由度的调节作用，发现表达者信任结构偏向社会组织，但主要源于对政治机构信任较低。"
+    },
+    {
+      "id": 2279,
+      "title": "Epistemic mimicry in wartime: How Russia’s state-aligned media makes disinformation appear credible",
+      "journal": "Media War & Conflict",
+      "published_date": "2026-11-23",
+      "summary": "文章提出“认知模仿”概念，分析 2022-2024 年 Izvestia、RT 与索洛维约夫 Telegram 共 11,868 条涉德、捷报道，结合结构主题模型与 286 篇质性编码，识别出省略、专家操纵、反建制框架、敌化、点名五种可信度建构策略。"
+    },
+    {
+      "id": 2223,
+      "title": "Beyond Digital Access: Social Resilience to Political Misinformation in Rural Indonesia",
+      "journal": "Political Communication",
+      "published_date": "2026-11-02",
+      "summary": "研究印尼农村低度数字化社区在2024年大选期间对选举虚假信息的反应，基于400份问卷、20次访谈与田野观察，发现居民虽依赖且不信任社交媒体，但极少转发或放大政治内容，提出社会资本、党派身份与双域规范三种机制形成社会韧性，并区分社会韧性与认知韧性。"
+    },
+    {
+      "id": 2200,
+      "title": "Deceit between Falshoods and Morality: Unpacking Audience Engagement with Disinformation",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-10-27",
+      "summary": "研究在波兰、罗马尼亚和塞尔维亚开展18个焦点小组，考察受众对涉俄乌战争与LGBTQ+议题的亲俄虚假信息的解读，发现受众判断不仅基于可信度，也基于道德正当性与争议边界。"
+    },
+    {
+      "id": 2188,
+      "title": "Projecting norms, protecting power: decoding state rhetoric and disinformation governance in India and Indonesia",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-10-23",
+      "summary": "论文比较印度与印尼在联合国论坛、区域准则和国内立法中的虚假信息治理话语，指出两国转向“数字主权”，将虚假信息视为国家安全威胁并加强内容控制，进而影响言论自由与全球合作。"
+    },
+    {
+      "id": 2111,
+      "title": "When Populism? Consistent and Opportunistic Populist Communication in the 2022 Brazilian Presidential Elections",
+      "journal": "Political Communication",
+      "published_date": "2026-10-01",
+      "summary": "基于2022年巴西大选九名候选人11,885条推文，用微调BERT分类器测量民粹主义话语与政策领域，发现民粹传播因候选人策略和议题而异，提出机会型与一致型民粹主义者类型学。"
+    },
+    {
+      "id": 2288,
+      "title": "Digital Migration and Cross-Cultural Adaptation: #CatTax Culture as a Bridge for TikTok Refugees on Rednote",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "研究TikTok被禁后美国用户迁移至小红书，以#CatTax现象分析其跨文化适应策略，发现用户通过分享猫图、混合语言和文化符号融入社区并改变互动礼仪。"
+    },
+    {
+      "id": 2052,
+      "title": "The few, the loud: platform-mediated articulation of conspiratorial discourse by political elites on X and Facebook",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-09-17",
+      "summary": "论文识别比利时、芬兰、波兰三国政治精英中的“阴谋论企业家”，基于 702 条人工标注帖文，用梯度阈值分析与逻辑回归考察其意识形态特征、跨平台差异及互动效果，发现阴谋论话语主要由少数极右政客驱动，Facebook 偏完整叙事、X 偏碎片化表达。"
+    },
+    {
+      "id": 2033,
+      "title": "Weapon and poison? Framing disinformation in European Commission Speeches, 2016–2024",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-09-16",
+      "summary": "分析2016至2024年欧盟委员会238篇演讲，运用主题模型、文本社群检测与质性内容分析，揭示其对虚假信息的自我免责与宿命论框架：将虚假信息自然化为技术必然，责任外化至敌对国家、坏行为者与平台，并以战争与传染隐喻推行平台治理、检测下架与媒介素养政策，2023-24年转向AI放大议题。"
+    },
+    {
+      "id": 2025,
+      "title": "The Language of Democratic Resilience and Decline: A Comparative Study of Politicians’ Communication on Facebook in Sweden and Hungary",
+      "journal": "Political Communication",
+      "published_date": "2026-09-11",
+      "summary": "比较瑞典与匈牙利政客在 Facebook 上的传播语言，探讨民主韧性与衰退的话语特征，属社交媒体政治传播的比较研究。"
+    },
+    {
+      "id": 2020,
+      "title": "The control of digital spaces in India, Pakistan, and Bangladesh: a comparative analysis",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-09-08",
+      "summary": "论文比较印度、巴基斯坦、孟加拉国对数字空间的控制，结合法律框架梳理与OONI、Internet Society网络干扰数据，分析各国审查与监控实践的差异及其成因，发现不同政权安全关切导致控制手段分化。"
+    },
+    {
+      "id": 1934,
+      "title": "Affective Legitimacy and Digital Populism: Evidence from Romania’s Annulled Presidential Elections",
+      "journal": "Political Communication",
+      "published_date": "2026-08-13",
+      "summary": "研究罗马尼亚总统选举被取消后公众对宪法法院决策合法性的感知，基于调查数据发现TikTok使用、负面情绪和政治不信任增加非法性认知，并以媒体标题分析为补充。"
+    },
+    {
+      "id": 207,
+      "title": "Studying Propaganda as a Social Process",
+      "journal": "Political Communication",
+      "published_date": "2026-07-22",
+      "summary": "论文主张将虚假信息置于更广泛的宣传社会过程中研究，提出关注宣传的反民主目标，并勾勒未来研究议程，属理论性干预文章。"
+    },
+    {
+      "id": 395,
+      "title": "Tactics of the Weak: Digital Resistance and Identity Reconstruction of TikTok Refugees on RedNote",
+      "journal": "Journal of Broadcasting & Electronic Media",
+      "published_date": "2026-07-19",
+      "summary": "研究美国TikTok用户迁移至RedNote后的数字抵抗策略，基于de Certeau理论分析426个视频，总结情感动员、狂欢表演和基础设施抵抗三种战术。"
+    },
+    {
+      "id": 248,
+      "title": "“TikTok refugees”: motivations and political correlates of international platform migration",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-13",
+      "summary": "探讨国际用户从TikTok迁移至其他平台的动机及其政治相关因素，属于社交媒体平台与政治传播交叉研究。"
+    },
+    {
+      "id": 249,
+      "title": "Factors that influence a country to exercise its capacity for digital repression",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-06",
+      "summary": "基于172国2003-2022年面板数据，发现数字压制能力与实际压制正相关，但强隐私保护和政治稳定削弱该关系，选举年无显著影响。"
+    }
+  ],
+  "paper_edges": []
+}

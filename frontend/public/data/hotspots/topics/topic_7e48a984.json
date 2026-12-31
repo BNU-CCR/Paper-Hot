@@ -1,0 +1,61 @@
+{
+  "topic_id": "topic_7e48a984",
+  "label": "新闻浪潮的时间序列建模",
+  "description": "关注媒体报道随时间变化的长期记忆、负面性与持续性，并开发自动识别新闻浪潮的方法。",
+  "why_hot": "近30天日均发表速度约为此前150天的3.3倍，研究活动明显升温。",
+  "hot_score": 65,
+  "growth": 2.333,
+  "growth_rate": 2.333,
+  "recent_rate": 0.0667,
+  "baseline_rate": 0.02,
+  "recent_count": 2,
+  "baseline_count": 3,
+  "total_count": 5,
+  "journal_count": 3,
+  "lineage_status": "continued",
+  "status": "emerging",
+  "keywords": [
+    "media series",
+    "long memory",
+    "news waves",
+    "automated detection"
+  ],
+  "papers": [
+    {
+      "id": 2387,
+      "title": "Modeling Time in Media Series: Long Memory, Negativity, and Persistence",
+      "journal": "Communication Research",
+      "published_date": "2026-12-29",
+      "summary": "论文指出媒体时间序列具有长记忆特征，并以负面性和连续性解释其持续性差异；重新分析既有研究，展示建模媒体持续性对结论的影响。"
+    },
+    {
+      "id": 2304,
+      "title": "Automated detection and labelling of news waves (AutoWave): demonstration and validation for news coverage about crises between 1785 and 2020",
+      "journal": "Communication Methods and Measures",
+      "published_date": "2026-12-02",
+      "summary": "该研究提出 AutoWave 文本预处理与挖掘流程，通过主题模型、时间序列峰值检测和特征词标注，自动识别新闻浪潮及关键事件，并用《泰晤士报》1785—2020 年危机报道进行验证，误报率与漏报率均较低、表面效度较高。"
+    },
+    {
+      "id": 1939,
+      "title": "Can Large language models serve as voting advice applications? An empirical test using Turkish lifestyle typologies",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-08-13",
+      "summary": "测试五个LLM平台能否基于土耳其生活方式类型学提供投票建议，发现模型间校准差异大，序数准确度尚可，基数准确度不足，当前不能替代传统VAA。"
+    },
+    {
+      "id": 247,
+      "title": "An experiment in forecasting out-of-sample coup events with artificial intelligence",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-18",
+      "summary": "实验测试ChatGPT-4在不同提示词、参数和语言条件下对撒哈拉以南非洲政变的样本外预测能力，发现AI作为政治预测工具有显著但非决定性潜力。"
+    },
+    {
+      "id": 198,
+      "title": "Introducing HALC: a general pipeline for the systematic and reliable construction of prompts for automated coding with LLMs in the computational social sciences",
+      "journal": "Communication Methods and Measures",
+      "published_date": "2026-07-07",
+      "summary": "提出HALC流程，系统构建LLM提示词以可靠完成内容分析编码，基于大量请求验证其适用性，并讨论局限与发展。"
+    }
+  ],
+  "paper_edges": []
+}

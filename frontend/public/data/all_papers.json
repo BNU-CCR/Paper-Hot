@@ -1,5 +1,645 @@
 [
   {
+    "id": 2395,
+    "title": "Digital integration, political interest, and satisfaction with democracy in a mature digital environment: evidence from Italy",
+    "title_zh": "成熟数字环境中的数字化融合、政治兴趣与民主满意度：来自意大利的证据",
+    "authors": [
+      "Aurelia Zucaro"
+    ],
+    "institutions": [
+      "University of Teramo",
+      "University of Calabria"
+    ],
+    "journal": "Journal of Information Technology & Politics",
+    "published_date": "2026-12-29",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "This article examines whether digital integration is independently associated with citizens’ satisfaction with democracy (SWD) in highly connected contexts. While research on digital inequalities often assumes that disparities in access, skills, and online activity translate into unequal political outcomes, this study questions whether such differences operate as autonomous predictors of democratic evaluations. Using data from the European Social Survey Round 11, we construct a Digital Integration Index combining frequency and intensity of internet use among Italian respondents, a mature digital environment where first-level divides have narrowed, and assess its association with SWD. The findings show that digital integration is positively associated with democratic satisfaction in baseline models, but the estimate falls to approximately zero and is no longer statistically distinguishable from zero once political interest and socio-demographic characteristics are taken into account. Supplementary analyses show that digital integration is strongly associated with political interest, consistent with the bivariate association reflecting shared antecedents rather than an independent association with digital connectivity. At least in the Italian case, the political implications of digital integration thus appear more limited and conditional than often assumed. The results call for attention to motivational and attitudinal factors when assessing the democratic consequences of digital inequalities.",
+    "abstract_zh": "本文考察在高度互联的环境中，数字融入是否与公民的民主满意度（SWD）存在独立关联。关于数字不平等的研究往往假定，接入、技能和网络活动方面的差异会转化为不平等的政治结果；本研究则质疑，这些差异是否会作为民主评价的独立预测因素发挥作用。我们使用欧洲社会调查第11轮的数据，构建数字融入指数，综合衡量意大利受访者使用互联网的频率和强度。意大利的数字环境较为成熟，第一层次数字鸿沟已逐渐缩小。我们据此评估数字融入与SWD之间的关联。结果显示，在基准模型中，数字融入与民主满意度呈正相关；但纳入政治兴趣和社会人口特征后，该估计值降至约零，且在统计上不再显著异于零。补充分析表明，数字融入与政治兴趣存在强相关，这与双变量关联反映共同前因、而非数字连接本身的独立关联这一解释相符。至少在意大利这一案例中，数字融入的政治影响似乎比通常假设的更有限，也更具条件性。评估数字不平等的民主后果时，应关注动机和态度因素。",
+    "summary": "基于欧洲社会调查第11轮意大利样本，考察数字融入与民主满意度的关联。结果显示，控制政治兴趣及人口特征后，数字融入不再具有独立关联。",
+    "reason": "研究数字融入与民主满意度的关系，议题相关，但使用传统调查数据与统计模型，未采用计算方法。",
+    "tags": [
+      "数字融入",
+      "数字不平等",
+      "政治兴趣",
+      "民主满意度",
+      "意大利"
+    ],
+    "method": "量化分析",
+    "doi": "10.1080/19331681.2026.2782885",
+    "source_url": "https://doi.org/10.1080/19331681.2026.2782885",
+    "detail_slug": "digital-integration-political-interest-and-satisfaction-with-democracy-in-a-mature-digital-environment-evidence-from-italy",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Journal of Information Technology & Politics",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2394,
+    "title": "How Americans Defend Political Falsehoods: The Influence of Ideology, Information Environment, and Epistemic Beliefs",
+    "title_zh": "美国人如何为政治谎言辩护：意识形态、信息环境与认识论信念的影响",
+    "authors": [
+      "Kara S. Fort",
+      "Robert M. Bond",
+      "Erik C. Nisbet",
+      "R. Garrett"
+    ],
+    "institutions": [
+      "The Ohio State University",
+      "Northwestern University"
+    ],
+    "journal": "Political Communication",
+    "published_date": "2026-12-29",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "Political misperceptions are common, yet little is known about how people justify them when confronted with experts’ conclusions. This study introduces a tripartite framework to explain these justifications, integrating (1) an identity account, examining how ideological identity fosters rejection of expertise; (2) an informational account, considering the influence of the political slant of the false claims; and (3) a cognitive-style account, focusing on epistemic beliefs. We analyze data from an eight‑wave U.S. panel study during the 2024 election period (N = 1,415) in which participants evaluated 48 false political claims and justified their belief in those described as literally true. Conservatives were more likely than liberals to justify misperceptions by disputing experts, whereas liberals more often cited lack of awareness. In‑party‑beneficial falsehoods and more frequent corrections also amplified expert disagreement. Attitudes toward empirical evidence and rational assessments are also associated. These findings offer insight into how Americans communicate about truth and expertise.",
+    "abstract_zh": "政治误解十分常见，但当人们面对专家结论时如何为其辩护，仍鲜为人知。本研究提出一个三分框架来解释这类辩护，整合了：（1）身份路径，考察意识形态身份如何促使人们拒绝专家意见；（2）信息路径，考察虚假主张的政治倾向所产生的影响；以及（3）认知风格路径，聚焦于认识论信念。我们分析了2024年选举期间一项美国八波次面板研究的数据（N = 1,415）。研究参与者评估了48条虚假政治主张，并为自己相信其中被描述为字面意义上真实的主张作出辩护。相较于自由派，保守派更可能通过质疑专家来为政治误解辩护；自由派则更常以不了解相关信息为由。对所属政党有利的虚假信息，以及更频繁的纠正，也会加剧人们对专家意见的质疑。对经验性证据和理性评估的态度也与此相关。这些发现有助于深入了解美国人如何讨论真相与专业知识。",
+    "summary": "基于2024年美国大选期间的八波面板数据，分析意识形态、虚假信息党派属性、纠错经历及认知信念如何影响人们为政治错误认知辩护。",
+    "reason": "研究政治错误信息与真相沟通，但采用面板调查和量化分析，未使用计算方法。",
+    "tags": [
+      "政治错误信息",
+      "政治传播",
+      "面板调查",
+      "意识形态"
+    ],
+    "method": "量化分析",
+    "doi": "10.1080/10584609.2026.2784763",
+    "source_url": "https://doi.org/10.1080/10584609.2026.2784763",
+    "detail_slug": "how-americans-defend-political-falsehoods-the-influence-of-ideology-information-environment-and-epistemic-beliefs",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Political Communication",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2392,
+    "title": "Eruptive Versus Cool-Headed Voices: Explaining Anger-Driven Political Engagement on Social Media",
+    "title_zh": "爆发式与冷静型声音：解释社交媒体上由愤怒驱动的政治参与",
+    "authors": [
+      "Márton Bene",
+      "Gabriella Szabó"
+    ],
+    "institutions": [
+      "Eötvös Loránd University",
+      "ELTE Centre for Social Sciences"
+    ],
+    "journal": "The International Journal of Press/Politics",
+    "published_date": "2026-12-29",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "This study examines why some citizens engage in anger-driven political expression on social media, while others engage in non-anger-driven forms of political expression. The study argues that these modes of engagement may be shaped by three sets of factors: state-based conditions, including political and personal grievances; trait-based predispositions, including partisan attachment and personality; and perceptions of the communicative environment, including conflict norms and audience-related risks. The hypotheses are tested with data from a nationally representative face-to-face survey conducted in Hungary, focusing on Facebook users. The findings show that anger-driven engagement is not primarily rooted in personal hardship, social isolation, economic deprivation, political distrust, or opposition status. Instead, it is most strongly associated with positive political attachments: higher political trust and stronger partisan identification increase the likelihood of anger-driven expression. Personality traits play only a limited role, mainly distinguishing active from passive users rather than anger-driven from nonanger-driven participants. The strongest predictor is the perceived communicative environment: users who see Facebook as a conflictual political arena are substantially more likely to engage in an anger-driven way. The study concludes that online political anger-driven expressions should be understood less as a direct product of grievance or aggressive personality and more as a political phenomenon shaped by partisanship and perceived platform norms.",
+    "abstract_zh": "本研究探讨为何一些公民会在社交媒体上进行由愤怒驱动的政治表达，而另一些公民则采取非愤怒驱动的政治表达方式。研究认为，这些参与方式可能受到三类因素的影响：状态因素，包括政治和个人层面的不满；特质倾向，包括党派依附和人格；以及对传播环境的感知，包括冲突规范和与受众相关的风险。研究使用在匈牙利开展的一项全国代表性面对面调查数据，对相关假设进行检验，重点关注 Facebook 用户。研究结果表明，由愤怒驱动的参与并非主要源于个人困境、社会孤立、经济匮乏、政治不信任或反对派身份。相反，它与积极的政治依附关系最为密切：较高的政治信任和较强的党派认同会提高愤怒驱动表达的可能性。人格特质的作用有限，主要用于区分主动用户和被动用户，而非区分愤怒驱动与非愤怒驱动的参与者。最强的预测因素是对传播环境的感知：认为 Facebook 是一个充满冲突的政治舞台的用户，更有可能以愤怒驱动的方式参与。研究得出结论，网络政治中的愤怒驱动表达，与其说是个人不满或攻击性人格的直接产物，不如说是一种受党派倾向和平台规范感知塑造的政治现象。",
+    "summary": "基于匈牙利 Facebook 用户的全国代表性调查，分析政治信任、党派认同、人格特征及平台沟通环境如何影响愤怒驱动的政治表达。研究发现，党派认同和对平台冲突氛围的感知是重要因素。",
+    "reason": "研究社交媒体上的政治表达，但采用传统代表性面对面问卷，未使用计算方法。",
+    "tags": [
+      "社交媒体",
+      "政治参与",
+      "政治表达",
+      "愤怒表达"
+    ],
+    "method": "量化分析",
+    "doi": "10.1177/19401612261516951",
+    "source_url": "https://doi.org/10.1177/19401612261516951",
+    "detail_slug": "eruptive-versus-cool-headed-voices-explaining-anger-driven-political-engagement-on-social-media",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "The International Journal of Press/Politics",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2391,
+    "title": "Mobilizing AI Imaginaries: Class Differences in AI Beliefs and Political Engagement",
+    "title_zh": "动员人工智能想象：人工智能信念与政治参与中的阶级差异",
+    "authors": [
+      "Marco Lünich",
+      "Frank Marcinkowski"
+    ],
+    "institutions": [
+      "Heinrich Heine University Düsseldorf"
+    ],
+    "journal": "The International Journal of Press/Politics",
+    "published_date": "2026-12-29",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "The rapid diffusion of artificial intelligence (AI) is often framed as inevitable and beneficial. We examine how AI inevitability and techno-fix narratives vary across occupational classes and relate to citizens’ intended political engagement with AI. Conceptually, we treat AI determinism and AI solutionism as related narrative devices: determinism presents AI development as unavoidable, whereas solutionism frames AI as the best or only way to address complex social problems. Empirically, we use a standardized survey of a nationally representative probability-based online sample of adults in Germany (n = 2,647), fielded in May and June 2025. We measure determinism, solutionism, and depoliticization with multi-item scales and estimate nested integrated multigroup structural equation models across occupational classes based on the International Standard Classification of Occupations. Results reject preregistered depoliticization expectations. AI determinism is unrelated to depoliticization, suggesting that inevitability beliefs do not reduce intended political engagement. AI solutionism is associated with lower, not higher, depoliticization. Class differences are limited but theoretically relevant: determinism is higher in the new middle class than in the old middle class, and solutionism, although lower overall, is also stronger among new middle class respondents. These findings complicate the depoliticization thesis by showing that class location only weakly structures AI-related attitudes without supporting a simple account of pro-AI mobilization among advantaged class fractions. AI politics in Germany appears less marked by resignation than by selective activation.",
+    "abstract_zh": "人工智能（AI）的快速普及常被描述为不可避免且有益的。我们考察人工智能不可避免论和技术修复式叙事如何因职业阶层而异，以及它们与公民有意参与人工智能相关政治活动的意愿有何关联。在概念层面，我们将人工智能决定论和人工智能解决主义视为彼此相关的叙事手段：决定论将人工智能的发展描述为不可避免，而解决主义则将人工智能框定为应对复杂社会问题的最佳或唯一途径。在实证层面，我们使用了2025年5月和6月开展的一项标准化调查，调查对象为德国具有全国代表性的基于概率抽样的成年人在线样本（n = 2,647）。我们通过多题项量表测量决定论、解决主义和去政治化，并基于《国际职业分类标准》，针对不同职业阶层估计嵌套式整合多群组结构方程模型。研究结果不支持预注册的去政治化预期。人工智能决定论与去政治化无关，这表明，对人工智能发展不可避免的信念不会降低人们有意参与政治活动的意愿。人工智能解决主义与较低而非较高的去政治化相关。阶层差异有限，但在理论上具有重要意义：新中产阶级的决定论程度高于老中产阶级；解决主义虽总体上较弱，但在新中产阶级受访者中也更为突出。这些发现使去政治化论点变得更为复杂：阶层位置对人工智能相关态度的塑造作用有限，也不支持一种简单的解释，即优势阶层群体会动员起来支持人工智能。德国的人工智能政治似乎较少表现为听天由命，而更多体现为选择性激活。",
+    "summary": "基于德国代表性在线调查，分析不同职业阶层的 AI 决定论、技术解决主义与政治参与意向之间的关系，发现阶层差异有限，且结果不支持简单的去政治化论断。",
+    "reason": "研究 AI 信念与政治参与，主题相关；但采用传统问卷和结构方程模型，未使用计算方法。",
+    "tags": [
+      "人工智能",
+      "政治参与",
+      "阶层差异",
+      "调查研究"
+    ],
+    "method": "量化分析",
+    "doi": "10.1177/19401612261517021",
+    "source_url": "https://doi.org/10.1177/19401612261517021",
+    "detail_slug": "mobilizing-ai-imaginaries-class-differences-in-ai-beliefs-and-political-engagement",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "The International Journal of Press/Politics",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2390,
+    "title": "Managing Cancer: A Communication Accommodation Perspective",
+    "title_zh": "癌症管理：一种传播调适视角",
+    "authors": [
+      "Suzanna Apostolovski",
+      "Howard Giles"
+    ],
+    "institutions": [
+      "University of Toronto",
+      "University of California, Santa Barbara"
+    ],
+    "journal": "Journal of Language and Social Psychology",
+    "published_date": "2026-12-29",
+    "relevance": "Low",
+    "score": null,
+    "abstract": "Communication during cancer management involved changing informational, emotional, and relational needs. Communication accommodation theory (CAT) offers a framework for examining how patients with cancer and physicians adjust their verbal and nonverbal communication, interpret one another's intentions, and negotiate personal and professional identities. This conceptual synthesis brings established CAT processes into dialogue with cancer communication scholarship and proposes a cancer-focused, intervention-oriented process model. We distinguished CAT concepts from proposed applications concerning communication across the cancer trajectory, mutual accommodation, and discrepancies between communicative intent and patient experience. We then consider implications for communication training and identify questions for empirical testing. The model is a theoretical proposal, not an empirically validated intervention, and potential longer-term health effects remain to be established.",
+    "abstract_zh": "癌症管理过程中的沟通需求会随信息、情感和关系需求的变化而改变。传播调适理论（CAT）为考察癌症患者与医生如何调整言语和非言语沟通、解读彼此意图，以及协商个人与职业身份，提供了一个分析框架。本文通过概念综合，将既有的 CAT 过程与癌症沟通研究相结合，并提出一个聚焦癌症、以干预为导向的过程模型。我们区分了 CAT 概念与关于癌症历程中的沟通、相互调适以及沟通意图与患者体验之间差异的拟议应用。随后，我们探讨其对沟通培训的启示，并提出有待实证检验的问题。该模型是一项理论提案，并非经过实证验证的干预措施；其潜在的长期健康影响仍有待确立。",
+    "summary": "论文将传播适应理论与癌症沟通研究结合，提出面向癌症治疗过程的干预导向模型，并讨论培训意义与后续实证研究问题。",
+    "reason": "论文是癌症沟通领域的理论综合与模型提案，无计算方法或经验数据。",
+    "tags": [
+      "癌症沟通",
+      "传播适应理论",
+      "理论模型"
+    ],
+    "method": "理论分析",
+    "doi": "10.1177/0261927x261516466",
+    "source_url": "https://doi.org/10.1177/0261927x261516466",
+    "detail_slug": "managing-cancer-a-communication-accommodation-perspective",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Journal of Language and Social Psychology",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2387,
+    "title": "Modeling Time in Media Series: Long Memory, Negativity, and Persistence",
+    "title_zh": "媒体剧集中时间的建模：长记忆、负面性与持续性",
+    "authors": [
+      "Nicola Nones"
+    ],
+    "institutions": [
+      "University of Toronto"
+    ],
+    "journal": "Communication Research",
+    "published_date": "2026-12-29",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "Communication research typically models media series as if shocks either fade quickly or persist indefinitely. I show that neither is the case. Across measures, estimators, and specifications, media series display long memory, persisting beyond what short-memory models allow while still reverting to their mean. This is theoretically grounded in the interaction of two news values, negativity and continuity, which produces news stories of heterogeneous duration. Re-analyses of four published studies of media and the economy show what is at stake: once persistence is modeled, some findings are confirmed with qualifications, others are revised, and others turn out to be unstable. A secondary, substantive contribution follows: because the order of fractional integration is itself estimable, it can be compared across series, and it varies as existing theory would predict across outlet types, partisan networks, and the valence of language. I also offer practical guidance for researchers working with media time series.",
+    "abstract_zh": "传播学研究通常将媒体序列建模为：冲击要么迅速消退，要么无限期持续。我表明，实际情况并非如此。无论采用何种测量指标、估计方法和模型设定，媒体序列都呈现长记忆：其持续性超出短记忆模型所允许的范围，但仍会回归均值。从理论上看，这是由两种新闻价值——负面性与连续性——的相互作用所致，这种作用会产生持续时间各异的新闻报道。对四项已发表的媒体与经济研究进行重新分析，揭示了问题的关键所在：一旦对持续性进行建模，部分研究发现得到确认，但需要附加限定；另一些则需修正；还有一些则被证明并不稳定。本文还作出了一项次要的实质性贡献：由于分数积分阶数本身可以估计，因此可在不同序列之间进行比较；其变化也符合现有理论的预测，体现在媒体机构类型、党派网络和语言效价等方面。我还为使用媒体时间序列开展研究的学者提供了实用建议。",
+    "summary": "论文指出媒体时间序列具有长记忆特征，并以负面性和连续性解释其持续性差异；重新分析既有研究，展示建模媒体持续性对结论的影响。",
+    "reason": "研究媒体时间序列并采用分数积分等统计建模，但未体现大规模数字数据或计算方法。",
+    "tags": [
+      "媒体时间序列",
+      "长记忆",
+      "时间序列分析",
+      "新闻价值"
+    ],
+    "method": "量化分析",
+    "doi": "10.1177/00936502261511110",
+    "source_url": "https://doi.org/10.1177/00936502261511110",
+    "detail_slug": "modeling-time-in-media-series-long-memory-negativity-and-persistence",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Communication Research",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2398,
+    "title": "A heuristic-inspired optimal key-based hybrid encryption for identity-based public auditing protocol in cloud data storage",
+    "title_zh": "一种面向云数据存储中基于身份的公共审计协议的启发式最优密钥混合加密方案",
+    "authors": [
+      "Vidhya Lakshmi Krishnamoorthy",
+      "Thanga Ramya Shanmugavel"
+    ],
+    "institutions": [],
+    "journal": "International Journal of Mobile Communications",
+    "published_date": "2026-12-28",
+    "relevance": "Low",
+    "score": null,
+    "abstract": "",
+    "abstract_zh": "",
+    "summary": "论文提出用于云数据存储身份审计协议的启发式最优密钥混合加密方案；无摘要，无法进一步判断研究细节。",
+    "reason": "研究云存储身份认证与混合加密协议，属于密码学与信息安全，不涉及传播议题。",
+    "tags": [
+      "云计算",
+      "混合加密",
+      "信息安全"
+    ],
+    "method": "量化分析",
+    "doi": "10.1504/ijmc.2028.10083079",
+    "source_url": "https://doi.org/10.1504/ijmc.2028.10083079",
+    "detail_slug": "a-heuristic-inspired-optimal-key-based-hybrid-encryption-for-identity-based-public-auditing-protocol-in-cloud-data-storage",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "International Journal of Mobile Communications",
+    "volume": "1",
+    "issue": "1"
+  },
+  {
+    "id": 2397,
+    "title": "Palestinian war storytellers in Gaza: Navigating professionalism, trauma and death from the ground up",
+    "title_zh": "加沙的巴勒斯坦战争讲述者：从基层应对专业主义、创伤与死亡",
+    "authors": [
+      "Nevfel Boz",
+      "Dina Matar",
+      "NESMA Y. k. ALSHAIKHALI"
+    ],
+    "institutions": [
+      "Ankara Sosyal Bilimler Üniversitesi",
+      "SOAS University of London"
+    ],
+    "journal": "Media War & Conflict",
+    "published_date": "2026-12-28",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "Israel’s livestreamed genocide in Gaza has posed significant challenges to the dynamics of local on-the-ground reporting and witnessing of wars, mainly because of its restrictive informational, digital and material controls on the Gaza Strip, its targeted killing of Palestinian journalists and its ban on the entry of international journalists. In response to these conditions, a distinct breed of what we call non-organised Palestinian ‘war storytellers’ has emerged from the battlefield, leveraging social media tools to fill the informational gap created by Israel’s material controls and suppression of the Palestinian narrative and to document the lived realities of the war. Drawing on semi-structured interviews with 18 Palestinian storytellers in Gaza, we discuss their emergence and role. We examine how and why they use social media tools to document extreme destruction and death, how they negotiate the dual algorithmic censorship they face and how they navigate the personal and collective trauma they experience as both witnesses and victims of the war.",
+    "abstract_zh": "以色列在加沙直播的种族灭绝，给战时地方实地报道与见证的运作方式带来了重大挑战，主要原因在于以色列对加沙地带实施严格的信息、数字和物资管控，蓄意杀害巴勒斯坦记者，并禁止国际记者入境。面对这些情况，一种独特的群体——我们称之为非组织化巴勒斯坦“战争讲述者”——从战场中涌现出来。他们借助社交媒体工具，填补以色列物资管控和压制巴勒斯坦叙事所造成的信息空白，并记录战争中的真实生活。本文基于对加沙18名巴勒斯坦讲述者的半结构式访谈，探讨他们的兴起及其作用。我们考察他们如何以及为何使用社交媒体工具记录极端破坏与死亡，如何应对面临的双重算法审查，以及作为战争的见证者和受害者，他们如何应对自身经历的个人与集体创伤。",
+    "summary": "通过对18名加沙巴勒斯坦战争讲述者的半结构式访谈，探讨其利用社交媒体记录战争、应对算法审查及承受创伤的经历。",
+    "reason": "研究涉及社交媒体及算法审查，但采用半结构式访谈，未使用计算方法。",
+    "tags": [
+      "社交媒体",
+      "算法审查",
+      "战争报道",
+      "巴勒斯坦记者"
+    ],
+    "method": "质性分析",
+    "doi": "10.1177/17506352261512644",
+    "source_url": "https://doi.org/10.1177/17506352261512644",
+    "detail_slug": "palestinian-war-storytellers-in-gaza-navigating-professionalism-trauma-and-death-from-the-ground-up",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Media, War & Conflict",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2396,
+    "title": "Familiar Faces or Novel Personas? Mechanisms of AI News Anchors’ Influence on Users’ Continuous Use Intention in the Chinese Context",
+    "title_zh": "熟悉的面孔还是新颖的人设？中国语境下 AI 新闻主播影响用户持续使用意愿的机制",
+    "authors": [
+      "Xiaoyu Liu",
+      "Xiaobing Chen",
+      "Xue Li",
+      "Peng Ji"
+    ],
+    "institutions": [
+      "Communication University of Zhejiang",
+      "Shanxi College of Applied Science and Technology"
+    ],
+    "journal": "Journal of Broadcasting & Electronic Media",
+    "published_date": "2026-12-28",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "As artificial intelligence becomes increasingly integrated into the media industry, AI news anchors are playing an important role in news production. This study compares digital twin (DT) and virtual native (VN) AI news anchors and examines how anchor type shapes users’ continuous use intention. Across four online experiments and one field experiment, users report stronger continuous use intention for DT than VN anchors. Social presence and trust mediate this effect, while news content type and platform attribute moderate the proposed relationships. The findings advance research on AI news anchor acceptance and offer practical guidance for media organizations deploying these anchors.",
+    "abstract_zh": "随着人工智能日益融入媒体行业，AI新闻主播在新闻制作中发挥着重要作用。本研究对比数字孪生（DT）与虚拟原生（VN）AI新闻主播，并考察主播类型如何影响用户的持续使用意愿。通过四项在线实验和一项实地实验，研究发现，相较于VN主播，用户对DT主播表现出更强的持续使用意愿。社会临场感和信任在其中发挥中介作用，而新闻内容类型和平台属性则调节了所提出的关系。本研究拓展了关于AI新闻主播接受度的研究，并为媒体机构部署此类主播提供实践指导。",
+    "summary": "通过四项在线实验和一项现场实验，比较数字孪生与虚拟原生 AI 新闻主播对用户持续使用意愿的影响，并考察社会临场感、信任及内容类型和平台属性的作用。",
+    "reason": "研究 AI 新闻主播的用户持续使用意愿，主题相关，但采用实验而非计算方法。",
+    "tags": [
+      "人工智能",
+      "AI新闻主播",
+      "用户接受",
+      "实验研究"
+    ],
+    "method": "量化分析",
+    "doi": "10.1080/08838151.2026.2784211",
+    "source_url": "https://doi.org/10.1080/08838151.2026.2784211",
+    "detail_slug": "familiar-faces-or-novel-personas-mechanisms-of-ai-news-anchors-influence-on-users-continuous-use-intention-in-the-chinese-context",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Journal of Broadcasting & Electronic Media",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2393,
+    "title": "La brecha de género en el cine español: representación de los personajes en la ficción cinematográfica",
+    "title_zh": "西班牙电影中的性别差距：电影虚构作品中的人物呈现",
+    "authors": [
+      "María Marcos Ramos",
+      "Teresa Martín‐García",
+      "Pablo Calvo de Castro"
+    ],
+    "institutions": [
+      "Universidad de Salamanca"
+    ],
+    "journal": "Revista ICONO14",
+    "published_date": "2026-12-28",
+    "relevance": "Low",
+    "score": null,
+    "abstract": "Purpose: The gender gap in Spanish cinema continues to be a reality and this is demonstrated by the latest studies developed by institutions such as CIMA. Despite some progress having been made, these differences based on gender are reflected at all levels: from direction and production to the construction of the characters themselves. To delve deeper into this reality, this research has explored the possible differences in the representation of characters depending on the genre of film direction. Methodology: To do this, a content analysis of 3029 characters from 129 Spanish films of the 21st century has been carried out. Results: With this work it has been confirmed that there is a lower presence of female characters than male characters and that their narrative objectives are less developed. Likewise, women are sexualized more frequently, while men are mainly associated with violent behavior. The research has also been able to confirm that gender differences are smaller in films directed by women, including more women and reflecting greater diversity in the characters, in terms of age, gender identity, socioeconomic level, studies or ethnicity. Conclusions: For their part, female characters in films directed by women are less sexualized and the differences with male characters decrease in all aspects.",
+    "abstract_zh": "目的：西班牙电影中的性别差距仍然存在，CIMA 等机构开展的最新研究证明了这一点。尽管已有一些进展，但性别差异体现在各个层面：从导演和制片，到人物本身的塑造。为深入探究这一现状，本研究考察了不同导演性别的电影在人物呈现方面可能存在的差异。方法：本研究对 21 世纪 129 部西班牙电影中的 3029 个人物进行了内容分析。结果：研究证实，女性人物的数量少于男性人物，其叙事目标的刻画也较不充分。同样，女性更常被性化，而男性则主要与暴力行为相关联。研究还证实，女性导演的电影中性别差异较小：此类电影中的女性人物更多，人物在年龄、性别认同、社会经济地位、受教育程度或族裔等方面也呈现出更大的多样性。结论：此外，女性导演电影中的女性人物较少被性化，与男性人物之间的各方面差异也都有所缩小。",
+    "summary": "分析129部西班牙电影中的3029个角色，比较不同导演性别影片的角色数量、叙事目标及性别刻板呈现差异。",
+    "reason": "研究电影中的性别呈现，采用传统内容分析，未涉及数字平台或计算方法。",
+    "tags": [
+      "性别呈现",
+      "西班牙电影",
+      "内容分析"
+    ],
+    "method": "量化分析",
+    "doi": "10.7195/ri14.v24i1.2272",
+    "source_url": "https://doi.org/10.7195/ri14.v24i1.2272",
+    "detail_slug": "la-brecha-de-g-nero-en-el-cine-espa-ol-representaci-n-de-los-personajes-en-la-ficci-n-cinematogr-fica",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Revista Icono 14-Revista Cientifica de Comunicacion y Tecnologias",
+    "volume": "24",
+    "issue": "1"
+  },
+  {
+    "id": 2389,
+    "title": "What counter-speech strategies reduce toxicity in online conversations?",
+    "title_zh": "哪些反击言论策略能够降低网络对话中的毒性？",
+    "authors": [
+      "Yue Jia",
+      "Kirstine Hansen",
+      "Tiago Garrido Marques",
+      "Sandy Schumann",
+      "Zoe Wei"
+    ],
+    "institutions": [
+      "University College London"
+    ],
+    "journal": "Information, Communication & Society",
+    "published_date": "2026-12-28",
+    "relevance": "High",
+    "score": null,
+    "abstract": "Hate speech flourishes online and creates a toxic climate for deliberation. Counter-speech (CS) might have the potential to reduce (the intensity of) expressions of intolerance, incivility, or threats in online conversations. To date, however, it remains unclear what CS strategies are most effective in achieving this aim. Advancing the literature, we conducted a content analysis of N = 3907 hate speech posts on X/Twitter, which targeted different outgroups, and N = 5428 subsequent comments in the same threads, including counter-speech and reactions by those who had posted hate. First, we observed what CS strategies users on X employed and determined their relative prevalence. Second, we explored which counter-speech strategy predicts less (intense) hateful posts by those who had initially shared hate speech, in the same conversation. Findings showed that about half of the extracted hate speech received no responses. When hate speech was commented on, almost half of the reactions endorsed hate. Off-topic/neutral CS was the most common, and empathetic counter-speech was the least frequent strategy. Further replies by those who posted hate speech were rare, regardless of the CS. Ten per cent of responses to CS continued to express hate at the same intensity, and 21 per cent conveyed a less hateful tone. The likelihood of the latter was highest when CS displayed empathy. Given how rare this strategy was, the high rate of non-responses, and the low proportion of explained variance in the models, we conclude only cautiously that empathetic CS can reduce toxicity in online conversations.",
+    "abstract_zh": "仇恨言论在网上泛滥，营造出一种不利于审议的有害氛围。反制言论（counter-speech，CS）或许有助于降低网络对话中不宽容、不文明或威胁性表达的（强度）。然而，迄今尚不清楚哪些 CS 策略最能实现这一目标。为推进相关研究，我们对 X/Twitter 上针对不同外群体的 N = 3907 条仇恨言论帖文，以及同一讨论串中随后出现的 N = 5428 条评论进行了内容分析，其中包括反制言论，以及先前发布仇恨言论者作出的回应。首先，我们考察了 X 用户采用的 CS 策略，并确定了各策略的相对普遍程度。其次，我们探究了哪种反制言论策略能够预测最初发布仇恨言论者在同一对话中后续发布的仇恨帖文较少（或强度较低）。研究发现，约有一半被提取的仇恨言论没有收到任何回应。对于有人评论的仇恨言论，近一半回应认同仇恨。偏离主题／中立型 CS 最常见，共情型反制言论则最少见。无论采用何种 CS，仇恨言论发布者后续回复的情况都很少见。对 CS 的回应中，10% 继续以相同强度表达仇恨，21% 则语气不那么仇恨。当 CS 展现出共情时，后一种情况发生的可能性最高。鉴于这种策略十分少见、无回应率很高，且模型所解释的方差比例较低，我们只能谨慎地得出结论：共情型 CS 可能降低网络对话中的有害程度。",
+    "summary": "基于 X/Twitter 上 3907 条仇恨言论及 5428 条后续评论，比较不同反言论策略的使用情况及其与仇恨表达变化的关系。研究发现，共情式反言论最可能伴随较低毒性，但总体效果有限。",
+    "reason": "分析 X/Twitter 上大量仇恨言论及后续评论，运用内容分析和模型检验反言论策略与毒性变化。",
+    "tags": [
+      "社交媒体",
+      "仇恨言论",
+      "反言论",
+      "内容分析",
+      "计算传播"
+    ],
+    "method": "计算传播学",
+    "doi": "10.1080/1369118x.2026.2781263",
+    "source_url": "https://doi.org/10.1080/1369118x.2026.2781263",
+    "detail_slug": "what-counter-speech-strategies-reduce-toxicity-in-online-conversations",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Information, Communication & Society",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2388,
+    "title": "Exploring the Impact of Narrative Framing on Intergroup Attitudes and Prosocial Behavior Through Immigrants’ Testimonial Narratives",
+    "title_zh": "通过移民的亲述叙事探讨叙事框架对群际态度与亲社会行为的影响",
+    "authors": [
+      "José J. Pizarro Carrasco",
+      "Juan-José Igartua",
+      "Verónica Benet‐Martínez"
+    ],
+    "institutions": [
+      "University of the Basque Country",
+      "Universidad Católica del Norte",
+      "Universidad de Salamanca",
+      "Institució Catalana de Recerca i Estudis Avançats",
+      "Universitat Pompeu Fabra"
+    ],
+    "journal": "Communication Research",
+    "published_date": "2026-12-27",
+    "relevance": "Low",
+    "score": null,
+    "abstract": "Narratives are central to human life, yet their influence on social psychological outcomes requires further systematic investigation. This study examined testimonial narratives about work-related immigration in two large pre-registered online experiments conducted in Spain (N = 1,502) and Hungary (N = 960) and tested the effects of narrative frame (immigrant as freeloader, victim, or hero), immigrant origin stigma (high vs. low), and narrative voice (first- vs. third-person) on participants’ attitudes and helping intentions toward immigrants. Framing immigrants as victims or heroes—compared to freeloaders—enhanced positive attitudes and prosocial intentions through a sequential process: it increased psychological identification with the protagonist, which in turn fostered meaningful affect, deeper cognitive elaboration, and reduced counterarguing. Unexpectedly, neither stigma nor narrative voice moderated these results. These findings from two distinct cultural and political contexts contribute to models of narrative persuasion and highlight the potential of testimonial messages to address key intergroup issues.",
+    "abstract_zh": "叙事在人类生活中居于核心地位，但其对社会心理结果的影响仍有待进一步系统研究。本研究在西班牙（N = 1,502）和匈牙利（N = 960）开展了两项大型预注册在线实验，考察了关于劳务移民的见证叙事，并检验叙事框架（将移民描绘成不劳而获者、受害者或英雄）、移民来源污名（高或低）以及叙事视角（第一人称或第三人称）对参与者移民态度和助人意向的影响。与将移民描绘成不劳而获者相比，将其描绘成受害者或英雄能够提升积极态度和亲社会意向，这一作用通过一个连续过程实现：首先增强参与者对主人公的心理认同，继而促进有意义的情感体验和更深入的认知加工，并减少反驳。出乎意料的是，污名和叙事视角均未对这些结果产生调节作用。这些来自两种不同文化和政治背景的发现，有助于完善叙事说服模型，并凸显见证类信息在应对关键群际议题方面的潜力。",
+    "summary": "西班牙和匈牙利的两项实验检验移民证言叙事的框架、污名程度与叙述视角对受众态度及助人意愿的影响，并分析心理认同等中介机制。",
+    "reason": "采用预注册在线实验研究叙事框架对移民态度与助人意愿的影响，未涉及计算方法或计算传播核心议题。",
+    "tags": [
+      "叙事说服",
+      "群际态度",
+      "在线实验"
+    ],
+    "method": "量化分析",
+    "doi": "10.1177/00936502261514513",
+    "source_url": "https://doi.org/10.1177/00936502261514513",
+    "detail_slug": "exploring-the-impact-of-narrative-framing-on-intergroup-attitudes-and-prosocial-behavior-through-immigrants-testimonial-narratives",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Communication Research",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2384,
+    "title": "A new front in the battle for the hearts and minds: Islamists on TikTok",
+    "title_zh": "争夺人心与思想之战的新战线：TikTok 上的伊斯兰主义者",
+    "authors": [
+      "Lea Brost"
+    ],
+    "institutions": [
+      "Royal Holloway University of London"
+    ],
+    "journal": "Media War & Conflict",
+    "published_date": "2026-12-26",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "Islamists have repeatedly used social media platforms for recruitment purposes and have embraced popular culture as a tool to be more appealing to their audiences, for instance, by using popular memes and producing high-quality videos. With TikTok now being a popular platform for youths, Islamists use it to mobilise young people, making Islamist ideas and narratives more accessible and interesting to younger audiences that Islamists might not reach on other platforms. This article demonstrates how Islamists have adapted their content to emulate trends and formats on TikTok to appeal to youths. It shows that Islamists conceal their extremist narratives and their intentions within seemingly harmless content about everyday life and experiences of discrimination. This makes it difficult for youths to differentiate between general information about Islam and extremist content. It also makes the Islamist creators seem relatable and viewers can identify with the content. Moreover, by reframing current events, Islamists create emotionalised narratives provoking strong reactions which can additionally aid their viewers’ radicalisation.",
+    "abstract_zh": "伊斯兰主义者反复利用社交媒体平台招募成员，并将流行文化作为吸引受众的工具，例如使用流行迷因、制作高质量视频。如今，TikTok 已成为年轻人常用的平台，伊斯兰主义者借此动员青年，使伊斯兰主义思想和叙事更容易触达年轻受众，也更能引起他们的兴趣；而这些受众在其他平台上或许并非伊斯兰主义者能够触及的对象。本文阐述了伊斯兰主义者如何调整内容，模仿 TikTok 上的流行趋势和形式，以吸引年轻人。文章指出，伊斯兰主义者将极端主义叙事及其意图隐藏在看似无害的日常生活内容和歧视经历之中。这使年轻人难以区分有关伊斯兰教的一般信息与极端主义内容，也让伊斯兰主义内容创作者显得平易近人，使观众产生共鸣。此外，伊斯兰主义者通过重新诠释时事，构建能够激起强烈反应的情绪化叙事，进一步助长观众激进化。",
+    "summary": "分析伊斯兰主义者如何借助 TikTok 流行形式包装极端叙事、吸引青年，并通过情绪化叙事推动受众激进化。",
+    "reason": "研究聚焦 TikTok 上的伊斯兰主义传播，但摘要未体现计算方法。",
+    "tags": [
+      "TikTok",
+      "社交媒体",
+      "极端主义传播",
+      "激进化"
+    ],
+    "method": "质性分析",
+    "doi": "10.1177/17506352261517339",
+    "source_url": "https://doi.org/10.1177/17506352261517339",
+    "detail_slug": "a-new-front-in-the-battle-for-the-hearts-and-minds-islamists-on-tiktok",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Media, War & Conflict",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2383,
+    "title": "Wartime meme communication about Vladimir Putin in Slovak Memes",
+    "title_zh": "斯洛伐克网络迷因中关于弗拉基米尔·普京的战时迷因传播",
+    "authors": [
+      "Hedviga Tkáčová"
+    ],
+    "institutions": [
+      "Catholic University in Ruzomberok"
+    ],
+    "journal": "Media War & Conflict",
+    "published_date": "2026-12-26",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "This study examines wartime memes about Vladimir Putin as a form of participatory humor and wartime communication during the first year following Russia’s full-scale invasion of Ukraine in February 2022. By focusing on Slovakia, the study extends research on wartime meme communication to a neighboring society directly exposed to the humanitarian, political, and social consequences of the conflict. A qualitative thematic analysis of 78 memes examines representations of Vladimir Putin alongside the humor strategies, emotional patterns, fantasy themes, and symbolic cues through which wartime developments were interpreted. The findings indicate that irony and parody were the dominant humor strategies, while hyperbole, black humor, and absurd humor appeared less frequently across the corpus. More broadly, the findings show how memes provided a participatory form of communication in which wartime events and political actors were interpreted through humor, emotion, and recurring symbolic references.",
+    "abstract_zh": "本研究考察了俄罗斯于2022年2月全面入侵乌克兰后的第一年中，围绕弗拉基米尔·普京创作的战时迷因，将其视为一种参与式幽默和战时传播形式。通过聚焦斯洛伐克，本研究将战时迷因传播研究拓展至一个邻近社会；该社会直接受到这场冲突在人道、政治和社会层面所造成后果的影响。本研究对78个迷因进行了定性主题分析，考察了弗拉基米尔·普京的形象呈现，以及人们借以解读战时事态发展的幽默策略、情感模式、幻想主题和象征性线索。研究结果表明，反讽和戏仿是占主导地位的幽默策略，而夸张、黑色幽默和荒诞幽默在语料中出现得较少。更广泛而言，研究结果显示，迷因构成了一种参与式传播形式，人们通过幽默、情感和反复出现的象征性指涉来解读战时事件与政治人物。",
+    "summary": "研究分析俄乌战争首年斯洛伐克语境中有关普京的78个迷因，探讨其幽默策略、情绪模式与象征线索，指出反讽和戏仿占主导。",
+    "reason": "研究涉及战争时期的网络迷因传播，但采用对78个迷因的质性主题分析，未使用计算方法。",
+    "tags": [
+      "网络迷因",
+      "战争传播",
+      "政治传播",
+      "质性主题分析"
+    ],
+    "method": "质性分析",
+    "doi": "10.1177/17506352261517329",
+    "source_url": "https://doi.org/10.1177/17506352261517329",
+    "detail_slug": "wartime-meme-communication-about-vladimir-putin-in-slovak-memes",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Media, War & Conflict",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2386,
+    "title": "How AI-feedback shapes user engagement with ChatGPT: the dual roles of trust and perceived competence",
+    "title_zh": "AI反馈如何塑造用户与ChatGPT的互动：信任与感知能力的双重作用",
+    "authors": [
+      "Daniel Amori Molina",
+      "Vladimir Kharlov",
+      "Ja Shen Chen"
+    ],
+    "institutions": [],
+    "journal": "International Journal of Mobile Communications",
+    "published_date": "2026-12-24",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "",
+    "abstract_zh": "",
+    "summary": "论文探讨 AI 反馈如何影响用户与 ChatGPT 的互动参与，并关注信任和感知能力的作用。",
+    "reason": "研究 ChatGPT 使用与用户参与，符合 AI 社会影响议题；但未提供摘要，无法确认是否采用计算方法。",
+    "tags": [
+      "ChatGPT",
+      "人工智能",
+      "用户参与",
+      "信任"
+    ],
+    "method": "量化分析",
+    "doi": "10.1504/ijmc.2027.10083028",
+    "source_url": "https://doi.org/10.1504/ijmc.2027.10083028",
+    "detail_slug": "how-ai-feedback-shapes-user-engagement-with-chatgpt-the-dual-roles-of-trust-and-perceived-competence",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "International Journal of Mobile Communications",
+    "volume": "1",
+    "issue": "1"
+  },
+  {
+    "id": 2385,
+    "title": "Indonesian consumers' purchase intention by QRIS mobile payment",
+    "title_zh": "印度尼西亚消费者通过 QRIS 移动支付的购买意愿",
+    "authors": [
+      "Jui Lung Chen",
+      "Hao Fan Chumg",
+      "Vanessa Yolania"
+    ],
+    "institutions": [],
+    "journal": "International Journal of Mobile Communications",
+    "published_date": "2026-12-24",
+    "relevance": "Low",
+    "score": null,
+    "abstract": "",
+    "abstract_zh": "",
+    "summary": "论文题目显示其关注印度尼西亚消费者使用 QRIS 移动支付的购买意愿；无摘要，无法进一步判断研究设计。",
+    "reason": "研究主题为消费者对移动支付的购买意愿，未体现计算传播议题或计算方法。",
+    "tags": [
+      "移动支付",
+      "消费者行为"
+    ],
+    "method": "量化分析",
+    "doi": "10.1504/ijmc.2027.10083019",
+    "source_url": "https://doi.org/10.1504/ijmc.2027.10083019",
+    "detail_slug": "indonesian-consumers-purchase-intention-by-qris-mobile-payment",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "International Journal of Mobile Communications",
+    "volume": "30",
+    "issue": "2"
+  },
+  {
+    "id": 2381,
+    "title": "Estrategias comunicacionales diferenciadas en crisis intermésticas: un análisis del discurso gubernamental en Colombia a nivel local y nacional ante las políticas de Trump en 2025",
+    "title_zh": "跨国内政危机中的差异化传播策略：对2025年特朗普政策面前哥伦比亚地方与国家层级政府话语的分析",
+    "authors": [
+      "Luciana Carla Manfredi",
+      "Esteban Robles",
+      "Adolfo A. Abadía"
+    ],
+    "institutions": [
+      "Tecnológico de Monterrey",
+      "Universidad Icesi"
+    ],
+    "journal": "Revista ICONO14",
+    "published_date": "2026-12-24",
+    "relevance": "High",
+    "score": null,
+    "abstract": "Purpose: This study analyzes the differentiated communication strategies adopted by the national and local governments in Colombia during the 2025 intermestic crisis triggered by the Trump administration's deportation and tariff policies. It explores how this episode exposed internal political divisions and empowered local leaders. Methodology: A quantitative design combining natural language processing and text mining was applied to 3,867 posts on X published during the first 100 days of the Trump administration. The dataset comprised 10 accounts (President, Presidency, and mayoral offices of Bogotá, Medellín, Cali, and Barranquilla). Analysis included engagement metrics, lexical frequency analysis, lexicon-based sentiment and emotion analysis using the NRC Emotion Lexicon. Results: The findings reveal a clear functional division in communication strategies. The national government prioritized an ideological and confrontational narrative representing 62% of its agenda and characterized by high emotional volatility and abstract language. Local governments adopted a more pragmatic approach, devoting 24%–60% of their agendas to governance and security issues. Strong personalization was identified with personal accounts generating up to 137 times more engagement than institutional accounts. Trust emerged as the dominant emotion. Conclusions: This study offers a multilevel perspective on political communication during an intermestic crisis, demonstrating how subnational actors use digital paradiplomacy to protect local interests. It also validates the integration of international relations theory with computational sentiment analysis as a governance tool.",
+    "abstract_zh": "目的：本研究分析了哥伦比亚国家和地方政府在2025年特朗普政府的驱逐出境和关税政策引发的国际国内危机期间所采取的差异化传播策略。研究探讨了这一事件如何暴露内部政治分歧并增强地方领导人的影响力。方法：研究采用定量设计，结合自然语言处理和文本挖掘，对特朗普政府执政首个100天内发布于X平台的3,867条帖子进行分析。数据集包含10个账号（总统府、总统，以及波哥大、麦德林、卡利和巴兰基亚的市长办公室）。分析内容包括互动指标、词频分析，以及基于词典、使用NRC情绪词典进行的情感与情绪分析。结果：研究发现，传播策略存在明显的功能分化。国家政府优先采用意识形态化、对抗性的叙事，占其议程的62%，且情绪波动剧烈、语言抽象。地方政府则采取更务实的方式，将议程的24%–60%用于治理和安全议题。研究发现，传播呈现出显著的个人化特征：个人账号产生的互动量最高可达机构账号的137倍。信任是最主要的情绪。结论：本研究从多层级视角探讨了国际国内危机期间的政治传播，表明次国家行为体如何运用数字地方外交维护地方利益。研究还验证了将国际关系理论与计算情感分析相结合，可作为一种治理工具。",
+    "summary": "分析特朗普政策引发的危机中，哥伦比亚国家与地方政府在X平台上的传播策略差异，基于3,867条帖子比较议题、情绪、互动及账号个性化。",
+    "reason": "研究政治传播议题，使用NLP、文本挖掘及情感分析处理X平台大规模帖子数据。",
+    "tags": [
+      "社交媒体",
+      "政治传播",
+      "自然语言处理",
+      "文本挖掘",
+      "情感分析"
+    ],
+    "method": "计算传播学",
+    "doi": "10.7195/ri14.v24i1.2386",
+    "source_url": "https://doi.org/10.7195/ri14.v24i1.2386",
+    "detail_slug": "estrategias-comunicacionales-diferenciadas-en-crisis-interm-sticas-un-an-lisis-del-discurso-gubernamental-en-colombia-a-nivel-local-y-nacional-ante-las-pol-ticas-de-trump-en-2025",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Revista Icono 14-Revista Cientifica de Comunicacion y Tecnologias",
+    "volume": "24",
+    "issue": "1"
+  },
+  {
+    "id": 2382,
+    "title": "Living Up to Your Reputation: What Voters Expect from Democracy-Eroding Politicians and Why It Matters",
+    "title_zh": "不负盛名：选民对侵蚀民主的政治人物有何期待，以及这为何重要",
+    "authors": [
+      "Kristian Vrede Skaaning Frederiksen"
+    ],
+    "institutions": [
+      "Aarhus University"
+    ],
+    "journal": "Political Communication",
+    "published_date": "2026-12-23",
+    "relevance": "Medium",
+    "score": null,
+    "abstract": "Can real-world political leaders who regularly violate democratic norms deviate from style without voter backlash? I explore the possibility that democratic norm violations induce expectations of further violations. Leveraging original surveys fielded before and after the 2023 Polish parliamentary election and the 2024 American presidential election (N = 17,739) – two pathbreaking moments pausing and preceding severe democratic backsliding – I introduce the study of expectations of norm-violating leaders. Focusing on the two core violations of denying election losses and attacking democratic institutions once in power, I study expectations of Jarosław Kaczyński and Donald Trump versus their adversaries, Donald Tusk and Kamala Harris. Further, I use post-election survey experiments exploiting ambiguous commitment to democratic norms from Kaczyński and Trump to connect these expectations to reactions to norm-violating rhetoric. The results show that voters generally do not expect their favored leaders to behave undemocratically, but expectation of norm violation may be induced in extreme instances such as Trump’s relation to election denialism. I find that nearly every other Trump voter expected him to not concede another loss in 2024, and thus cast their vote for a norm-violating leader with open eyes. The experiments show that norm-violating leaders can deviate from their reputation without severe voter backlash – Donald Trump is even rewarded slightly for deviating from his norm-violating path. These findings reveal a double-edged sword: voters do not punish norm-violating leaders for deviating from style but may knowingly vote for them.",
+    "abstract_zh": "现实中的政治领导人如果经常违反民主规范，能否偏离其一贯风格而不引发选民反弹？我探讨民主规范违规是否会使人们预期领导人将进一步违规。借助在2023年波兰议会选举和2024年美国总统选举前后开展的原创调查（N = 17,739）——这两个具有开创性意义的时刻分别暂缓了严重的民主倒退，并为其后续发展埋下伏笔——我引入对违反规范的领导人的预期这一研究主题。我聚焦于两项核心违规行为：否认选举失利，以及掌权后攻击民主制度；考察人们对Jarosław Kaczyński和Donald Trump及其对手Donald Tusk和Kamala Harris的预期。此外，我利用选后调查实验，借助Kaczyński和Trump对民主规范作出的含糊承诺，将这些预期与人们对违反规范言论的反应联系起来。结果显示，选民通常不会预期自己支持的领导人会有悖民主行事，但在极端情况下，例如Trump与否认选举结果论的关系，选民可能会形成领导人将违反规范的预期。我发现，2024年几乎每两名Trump选民中就有一人预期他不会承认再次败选，因此他们是在明知其可能违反规范的情况下投票支持这位领导人的。实验表明，违反规范的领导人可以偏离自身声誉而不招致选民强烈反弹——Donald Trump甚至因偏离其一贯的违规路线而略获奖励。这些发现揭示了一把双刃剑：选民不会因违反规范的领导人偏离其一贯风格而惩罚他们，但也可能在明知情形下投票支持他们。",
+    "summary": "基于波兰与美国选举前后的调查及实验，考察选民对违反民主规范的政治人物行为预期，以及这些预期如何影响其对相关言论的反应。",
+    "reason": "研究政治传播议题并使用大规模调查与实验，但未涉及计算方法或数字数据分析。",
+    "tags": [
+      "政治传播",
+      "民主规范",
+      "选民预期",
+      "调查实验"
+    ],
+    "method": "量化分析",
+    "doi": "10.1080/10584609.2026.2778477",
+    "source_url": "https://doi.org/10.1080/10584609.2026.2778477",
+    "detail_slug": "living-up-to-your-reputation-what-voters-expect-from-democracy-eroding-politicians-and-why-it-matters",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Political Communication",
+    "volume": "",
+    "issue": ""
+  },
+  {
     "id": 2380,
     "title": "Framing the adversary: A mixed-methods approach to visual rhetoric in cartoons and memes on the Russo-Ukrainian war",
     "title_zh": "塑造对手形象：以混合方法研究俄乌战争相关漫画与网络迷因中的视觉修辞",
@@ -317,8 +957,8 @@
     "source_type": "openalex",
     "screening_status": "screened",
     "tracked_journal": "Asian Journal of Communication",
-    "volume": "",
-    "issue": ""
+    "volume": "36",
+    "issue": "5"
   },
   {
     "id": 2361,
@@ -1476,8 +2116,8 @@
     "source_type": "openalex",
     "screening_status": "screened",
     "tracked_journal": "Asian Journal of Communication",
-    "volume": "",
-    "issue": ""
+    "volume": "36",
+    "issue": "5"
   },
   {
     "id": 2313,
@@ -15650,8 +16290,8 @@
     "source_type": "openalex",
     "screening_status": "screened",
     "tracked_journal": "Asian Journal of Communication",
-    "volume": "",
-    "issue": ""
+    "volume": "36",
+    "issue": "5"
   },
   {
     "id": 15,
@@ -25140,8 +25780,8 @@
     "source_type": "openalex",
     "screening_status": "screened",
     "tracked_journal": "Asian Journal of Communication",
-    "volume": "",
-    "issue": ""
+    "volume": "36",
+    "issue": "5"
   },
   {
     "id": 448,

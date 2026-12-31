@@ -1,0 +1,132 @@
+{
+  "topic_id": "topic_81f5e828",
+  "label": "危机传播与平台声誉评价",
+  "description": "研究危机情境下传播时机、群体背书和互动指标如何影响受众对组织传播及平台内容的评价。",
+  "why_hot": "近30天日均发表速度约为此前150天的0.8倍，研究活动有所降温。",
+  "hot_score": 45,
+  "growth": -0.231,
+  "growth_rate": -0.231,
+  "recent_rate": 0.0667,
+  "baseline_rate": 0.0867,
+  "recent_count": 2,
+  "baseline_count": 13,
+  "total_count": 15,
+  "journal_count": 7,
+  "lineage_status": "drifted",
+  "status": "emerging",
+  "keywords": [
+    "crisis communication",
+    "virality",
+    "crowd endorsement",
+    "metric trustworthiness",
+    "consumer responses"
+  ],
+  "papers": [
+    {
+      "id": 2369,
+      "title": "When Virality Backfires: Effects of CSR Timing and Crowd Endorsement on Perceived Metric Trustworthiness and Consumer Responses in a Crisis",
+      "journal": "International Journal of Strategic Communication",
+      "published_date": "2026-12-15",
+      "summary": "研究危机情境下企业社会责任传播的时机与社交媒体群体背书线索如何影响受众对互动指标可信度的感知及其对企业的态度，发现高背书可能降低指标可信度，且效果因传播时机而异。"
+    },
+    {
+      "id": 2339,
+      "title": "Stereotypes of Americans and American Society on Chinese Social Media: A Content Analysis of RedNote Users’ Posts",
+      "journal": "Journal of Language and Social Psychology",
+      "published_date": "2026-12-09",
+      "summary": "对小红书美国TikTok难民帖子下571条评论进行内容分析，考察中国用户对美国人与美国社会的刻板印象类型及表达层次。"
+    },
+    {
+      "id": 2297,
+      "title": "Platform ownership change and the heterogeneous responses of peer production contributors with different orientations",
+      "journal": "Human Communication Research",
+      "published_date": "2026-12-01",
+      "summary": "以微软收购GitHub为准实验，追踪超12万活跃用户和2亿活动，发现平台所有权变更降低用户参与，且内在导向贡献者下降更明显，外在导向者反应较弱。"
+    },
+    {
+      "id": 2156,
+      "title": "Evolution of Crisis Communication: Exploring Organizational Perceptions and Social Media Adoption in Vietnam’s Dynamic Digital Landscape",
+      "journal": "International Journal of Strategic Communication",
+      "published_date": "2026-10-13",
+      "summary": "论文比较2018与2023年越南公共关系从业者的访谈数据，探讨社交媒体在危机传播中角色的演变，结合创新扩散理论分析媒体特征与文化因素对社交媒体采纳的影响，聚焦非西方快速数字化转型情境。"
+    },
+    {
+      "id": 2151,
+      "title": "The Threads that Fray: Wedge strategies and Chinese influence operations in the Indo-Pacific",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-10-12",
+      "summary": "论文考察中国在西方社交媒体平台上的影响力行动，结合楔子战略与网络颠覆，评估其对美国在印太（重点为澳大利亚与菲律宾）安全架构的挑战，包括正面宣传、削弱对美信任及干预他国国内政治。"
+    },
+    {
+      "id": 2028,
+      "title": "How Do Social Media Influencers Motivate Prosocial Intentions? The Interaction of SMI Gender and Expertise",
+      "journal": "International Journal of Strategic Communication",
+      "published_date": "2026-09-10",
+      "summary": "研究探讨社交媒体影响者的性别与专业度如何交互影响受众的亲社会行为意向，属战略传播领域的说服效果研究，采用实验或调查方法验证假设。"
+    },
+    {
+      "id": 2010,
+      "title": "The co-constitution of digital diplomacy and information operations in conflict-driven platformised statecraft",
+      "journal": "Media War & Conflict",
+      "published_date": "2026-08-30",
+      "summary": "研究国家与非国家冲突中数字外交与信息操作共生关系，提出平台操纵和话语捕获的共构模型，采用Botometer与网络分析等计算方法。"
+    },
+    {
+      "id": 1993,
+      "title": "Networked advocacy in sustainability governance: how NGOs adapt communication across stakeholder relationships on Twitter/X",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-08-28",
+      "summary": "研究NGO在土耳其可持续性话语中如何针对不同利益相关者调整传播，结合社交网络与情感分析8万余条推文。"
+    },
+    {
+      "id": 1949,
+      "title": "Influence operations 2.0: the evolution of social media manipulation in Southeast Asia",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-21",
+      "summary": "通过访谈分析泰国、印尼、菲律宾国内在线影响行动的演变，识别客户、外包、账号策略、内容与传播方式的五个转变。"
+    },
+    {
+      "id": 1964,
+      "title": "Enemies Abroad, Animosity at Home: Media Influence on U.S.-China Policy and Anti-Asian Sentiment",
+      "journal": "Political Communication",
+      "published_date": "2026-08-16",
+      "summary": "通过分析2010-2020年CNN和福克斯新闻文本及全国调查实验，考察中国威胁叙事如何影响美国对华政策支持与反亚裔情绪，发现威胁叙事加剧鹰派态度和种族偏见，尤其在共和党人中。"
+    },
+    {
+      "id": 1898,
+      "title": "Corporate digital responsibility: what drives public expectations towards companies’ role in the digital society?",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-07",
+      "summary": "研究公众对企业数字责任角色的期望，探讨企业在数字社会中的责任认知，但缺乏具体方法与数据信息。"
+    },
+    {
+      "id": 1901,
+      "title": "Replatformization and the expansion of the alt-tech ecosystem on kiwi farms",
+      "journal": "Information Communication & Society",
+      "published_date": "2026-08-03",
+      "summary": "通过Kiwi Farms案例提出'replatformization'概念，分析另类平台如何在市场治理下通过社会、技术、组织策略规避去平台化，并揭示其扩展机制。"
+    },
+    {
+      "id": 15,
+      "title": "Inclusive Crisis Communication: Addressing Diverse Audiences in the Digital Age",
+      "journal": "International Journal of Strategic Communication",
+      "published_date": "2026-07-27",
+      "summary": "系统综述2020-2024年66篇文献，探讨数字化包容性危机传播的发展阶段、策略、平台效应与挑战，提出整合利益相关者理论与风险框架的四阶段模型。"
+    },
+    {
+      "id": 243,
+      "title": "Navigating the hybrid media landscape? Danish green NGOs’ use of digital platforms for internal and external communication",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-27",
+      "summary": "探讨20个丹麦绿色NGO在混合媒体环境中对数字平台的内外沟通使用，发现其平台偏好相似但策略不同，外部以受众为导向，内部采用工具拼凑，Facebook占据核心但存在依赖悖论。"
+    },
+    {
+      "id": 246,
+      "title": "Digital transformation and contested sovereignty in humanitarian action",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-07-23",
+      "summary": "研究人道主义组织数字化转型对主权和治理的影响，通过内容分析和调查揭示数字效率话语与治理关切的张力。"
+    }
+  ],
+  "paper_edges": []
+}

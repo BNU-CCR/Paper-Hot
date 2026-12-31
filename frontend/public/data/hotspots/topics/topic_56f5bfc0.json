@@ -1,27 +1,41 @@
 {
   "topic_id": "topic_56f5bfc0",
-  "label": "危机传播与战争叙事",
-  "description": "关注媒体与社交平台如何通过视觉修辞、情绪表达和框架建构呈现冲突与危机，以及数字叙事在和平实践中的作用。",
-  "why_hot": "近30天日均约0.20篇，低于此前150天的0.24篇，研究活动略有降温。",
-  "hot_score": 60,
-  "growth": -0.167,
-  "growth_rate": -0.167,
-  "recent_rate": 0.2,
-  "baseline_rate": 0.24,
-  "recent_count": 6,
-  "baseline_count": 36,
-  "total_count": 42,
-  "journal_count": 10,
+  "label": "战争传播与危机叙事",
+  "description": "关注战争与危机中的新闻报道、视觉修辞、网络迷因和数字故事讲述，以及传播者的职业实践与情绪表达。",
+  "why_hot": "近30天日均发表速度约为此前150天的1.7倍，研究活动明显升温。",
+  "hot_score": 85,
+  "growth": 0.667,
+  "growth_rate": 0.667,
+  "recent_rate": 0.2333,
+  "baseline_rate": 0.14,
+  "recent_count": 7,
+  "baseline_count": 21,
+  "total_count": 28,
+  "journal_count": 9,
   "lineage_status": "continued",
   "status": "hot",
   "keywords": [
-    "crisis communication",
-    "war narratives",
+    "war communication",
+    "crisis reporting",
     "visual rhetoric",
-    "framing",
-    "peacebuilding"
+    "memes",
+    "digital storytelling"
   ],
   "papers": [
+    {
+      "id": 2397,
+      "title": "Palestinian war storytellers in Gaza: Navigating professionalism, trauma and death from the ground up",
+      "journal": "Media War & Conflict",
+      "published_date": "2026-12-28",
+      "summary": "通过对18名加沙巴勒斯坦战争讲述者的半结构式访谈，探讨其利用社交媒体记录战争、应对算法审查及承受创伤的经历。"
+    },
+    {
+      "id": 2383,
+      "title": "Wartime meme communication about Vladimir Putin in Slovak Memes",
+      "journal": "Media War & Conflict",
+      "published_date": "2026-12-26",
+      "summary": "研究分析俄乌战争首年斯洛伐克语境中有关普京的78个迷因，探讨其幽默策略、情绪模式与象征线索，指出反讽和戏仿占主导。"
+    },
     {
       "id": 2380,
       "title": "Framing the adversary: A mixed-methods approach to visual rhetoric in cartoons and memes on the Russo-Ukrainian war",
@@ -42,13 +56,6 @@
       "journal": "The International Journal of Press/Politics",
       "published_date": "2026-12-20",
       "summary": "基于德国媒体逾1.1万条新闻的人工内容分析，比较难民危机、新冠疫情、乌克兰战争及常规时期政府曝光度与评价，发现危机期间政府更受关注且评价较少负面。"
-    },
-    {
-      "id": 2372,
-      "title": "Digital Authoritarianism as Structural Violence: A Study of Everyday Life in Jammu and Kashmir",
-      "journal": "Communication and the Public",
-      "published_date": "2026-12-15",
-      "summary": "文章基于克什米尔田野研究，探讨互联网关闭与行动受限如何损害日常生活、基本需求与个人能动性，并加剧不平等和身份相关的情绪冲突。"
     },
     {
       "id": 2323,
@@ -72,11 +79,11 @@
       "summary": "研究以埃及成年用户为对象，通过在线问卷调查以色列—加沙战争期间社交媒体新闻回避行为的成因，发现新闻过载、新闻疲劳、分析瘫痪与情感负荷显著相关，人口学变量无显著影响。"
     },
     {
-      "id": 2279,
-      "title": "Epistemic mimicry in wartime: How Russia’s state-aligned media makes disinformation appear credible",
-      "journal": "Media War & Conflict",
-      "published_date": "2026-11-23",
-      "summary": "文章提出“认知模仿”概念，分析 2022-2024 年 Izvestia、RT 与索洛维约夫 Telegram 共 11,868 条涉德、捷报道，结合结构主题模型与 286 篇质性编码，识别出省略、专家操纵、反建制框架、敌化、点名五种可信度建构策略。"
+      "id": 2261,
+      "title": "The Hype Versus the Reality of Generative AI in Elections: The Case of the 2024 Indian Elections",
+      "journal": "The International Journal of Press/Politics",
+      "published_date": "2026-11-20",
+      "summary": "研究采集印度6000余个WhatsApp群组超550万条消息，检测生成式AI内容占比并分类，发现AI主要用于礼仪性图像生产而非深度伪造欺骗，挑战AI威胁选举的炒作。"
     },
     {
       "id": 2269,
@@ -91,13 +98,6 @@
       "journal": "Media War & Conflict",
       "published_date": "2026-11-01",
       "summary": "论文分析2022至2026年中欧八家在线新闻媒体对俄乌战争的报道，考察战争显著性及官僚、国防、经济、人道四维度随时间变化，并检验国家语境与政治倾向的影响。"
-    },
-    {
-      "id": 2200,
-      "title": "Deceit between Falshoods and Morality: Unpacking Audience Engagement with Disinformation",
-      "journal": "The International Journal of Press/Politics",
-      "published_date": "2026-10-27",
-      "summary": "研究在波兰、罗马尼亚和塞尔维亚开展18个焦点小组，考察受众对涉俄乌战争与LGBTQ+议题的亲俄虚假信息的解读，发现受众判断不仅基于可信度，也基于道德正当性与争议边界。"
     },
     {
       "id": 2204,
@@ -121,18 +121,11 @@
       "summary": "论文重新概念化信息行动为“宣传基础设施”，以Pravda网络文章及元数据为数据集，分析宣传网络的结构与运作机制。"
     },
     {
-      "id": 2156,
-      "title": "Evolution of Crisis Communication: Exploring Organizational Perceptions and Social Media Adoption in Vietnam’s Dynamic Digital Landscape",
-      "journal": "International Journal of Strategic Communication",
-      "published_date": "2026-10-13",
-      "summary": "论文比较2018与2023年越南公共关系从业者的访谈数据，探讨社交媒体在危机传播中角色的演变，结合创新扩散理论分析媒体特征与文化因素对社交媒体采纳的影响，聚焦非西方快速数字化转型情境。"
-    },
-    {
-      "id": 2151,
-      "title": "The Threads that Fray: Wedge strategies and Chinese influence operations in the Indo-Pacific",
+      "id": 2164,
+      "title": "Real versus AI-generated war videos: comparative effects on viewer attitudes, emotional arousal, and behavioral intentions",
       "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-10-12",
-      "summary": "论文考察中国在西方社交媒体平台上的影响力行动，结合楔子战略与网络颠覆，评估其对美国在印太（重点为澳大利亚与菲律宾）安全架构的挑战，包括正面宣传、削弱对美信任及干预他国国内政治。"
+      "published_date": "2026-10-14",
+      "summary": "研究通过随机实验比较真实与AI生成战争视频对社交媒体用户感知真实性、信任、情绪唤醒、态度及行为意向的影响。"
     },
     {
       "id": 2119,
@@ -142,25 +135,18 @@
       "summary": "研究比较俄乌战争期间两国政治精英在 Telegram 上的传播策略，基于 2019—2024 年帖文数据，分析发文量、主题内容与行为体参与度变化，发现乌克兰精英侧重战争动员而俄罗斯精英采用转移注意力的策略，且传播模式因政党规模而异。"
     },
     {
+      "id": 2129,
+      "title": "Seeing Is Believing? Most People Struggle to Detect AI-Generated Images",
+      "journal": "Social Media + Society",
+      "published_date": "2026-10-01",
+      "summary": "通过预注册调查实验，检验人们辨别AI生成图像与真实照片的能力。发现人们平均仅相当于随机猜测，仅25岁以下年轻人、分析型思维者及AI熟练用户表现较好，且图像情境不影响辨别信心。"
+    },
+    {
       "id": 2092,
       "title": "Filipino migrant workers navigating war online: Digital performative citizenship and the construction of belonging during the Israel–Hamas war",
       "journal": "Media War & Conflict",
       "published_date": "2026-09-25",
       "summary": "研究以色列的菲律宾住家看护在2023年10月7日哈马斯袭击及随后的战争期间如何使用Facebook。基于Facebook数字民族志，发现其帖文表达哀悼、赞颂英雄与团结，既强化菲社群内部的认同，又建构与以色列社会的联结，提出'数字表演性公民身份'概念，说明社交媒体可见性与联结性可供性如何让边缘移民在战时重构归属。"
-    },
-    {
-      "id": 2033,
-      "title": "Weapon and poison? Framing disinformation in European Commission Speeches, 2016–2024",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-09-16",
-      "summary": "分析2016至2024年欧盟委员会238篇演讲，运用主题模型、文本社群检测与质性内容分析，揭示其对虚假信息的自我免责与宿命论框架：将虚假信息自然化为技术必然，责任外化至敌对国家、坏行为者与平台，并以战争与传染隐喻推行平台治理、检测下架与媒介素养政策，2023-24年转向AI放大议题。"
-    },
-    {
-      "id": 2020,
-      "title": "The control of digital spaces in India, Pakistan, and Bangladesh: a comparative analysis",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-09-08",
-      "summary": "论文比较印度、巴基斯坦、孟加拉国对数字空间的控制，结合法律框架梳理与OONI、Internet Society网络干扰数据，分析各国审查与监控实践的差异及其成因，发现不同政权安全关切导致控制手段分化。"
     },
     {
       "id": 1975,
@@ -175,20 +161,6 @@
       "journal": "Media War & Conflict",
       "published_date": "2026-09-03",
       "summary": "通过比较36家乌克兰军事与民间媒体的平台可见性和参与度指标，分析战时混合数字媒体系统中两类媒体的功能分化。"
-    },
-    {
-      "id": 2010,
-      "title": "The co-constitution of digital diplomacy and information operations in conflict-driven platformised statecraft",
-      "journal": "Media War & Conflict",
-      "published_date": "2026-08-30",
-      "summary": "研究国家与非国家冲突中数字外交与信息操作共生关系，提出平台操纵和话语捕获的共构模型，采用Botometer与网络分析等计算方法。"
-    },
-    {
-      "id": 1993,
-      "title": "Networked advocacy in sustainability governance: how NGOs adapt communication across stakeholder relationships on Twitter/X",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-08-28",
-      "summary": "研究NGO在土耳其可持续性话语中如何针对不同利益相关者调整传播，结合社交网络与情感分析8万余条推文。"
     },
     {
       "id": 2011,
@@ -219,34 +191,6 @@
       "summary": "论文提出“创伤自拍”概念，分析2023年10月7日音乐节袭击中约300个受害者生成视频，构建动机与美学类型学，探讨当代战争中手机拍摄的见证形式及“主动受害者”身份的政治意涵。"
     },
     {
-      "id": 1949,
-      "title": "Influence operations 2.0: the evolution of social media manipulation in Southeast Asia",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-08-21",
-      "summary": "通过访谈分析泰国、印尼、菲律宾国内在线影响行动的演变，识别客户、外包、账号策略、内容与传播方式的五个转变。"
-    },
-    {
-      "id": 1964,
-      "title": "Enemies Abroad, Animosity at Home: Media Influence on U.S.-China Policy and Anti-Asian Sentiment",
-      "journal": "Political Communication",
-      "published_date": "2026-08-16",
-      "summary": "通过分析2010-2020年CNN和福克斯新闻文本及全国调查实验，考察中国威胁叙事如何影响美国对华政策支持与反亚裔情绪，发现威胁叙事加剧鹰派态度和种族偏见，尤其在共和党人中。"
-    },
-    {
-      "id": 1933,
-      "title": "Entertainment as Trojan Horse: Voluntary Consumption of Propaganda in China",
-      "journal": "Political Communication",
-      "published_date": "2026-08-13",
-      "summary": "研究中国宣传电影中娱乐元素如何提升观众自愿消费和接受政治教化，采用观察数据与预注册调查实验。"
-    },
-    {
-      "id": 1901,
-      "title": "Replatformization and the expansion of the alt-tech ecosystem on kiwi farms",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-08-03",
-      "summary": "通过Kiwi Farms案例提出'replatformization'概念，分析另类平台如何在市场治理下通过社会、技术、组织策略规避去平台化，并揭示其扩展机制。"
-    },
-    {
       "id": 483,
       "title": "Weaponized narratives: A social psychological theory of story-based influence in cognitive warfare",
       "journal": "Media War & Conflict",
@@ -254,32 +198,11 @@
       "summary": "论文提出武器化叙事的四阶段心理影响模型，涵盖身份、威胁、道德和阴谋叙事策略，并以俄罗斯2014年克里米亚叙事行动为例，探讨AI在叙事扩散中的放大作用及反叙事策略。"
     },
     {
-      "id": 243,
-      "title": "Navigating the hybrid media landscape? Danish green NGOs’ use of digital platforms for internal and external communication",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-07-27",
-      "summary": "探讨20个丹麦绿色NGO在混合媒体环境中对数字平台的内外沟通使用，发现其平台偏好相似但策略不同，外部以受众为导向，内部采用工具拼凑，Facebook占据核心但存在依赖悖论。"
-    },
-    {
       "id": 244,
       "title": "From marginality to mobilization: the emergence of a pro-Russian digital community in the Spanish-speaking sphere",
       "journal": "Journal of Information Technology & Politics",
       "published_date": "2026-07-24",
       "summary": "探讨西班牙语圈亲俄数字社区如何从边缘走向动员，分析其形成机制与传播动态。"
-    },
-    {
-      "id": 246,
-      "title": "Digital transformation and contested sovereignty in humanitarian action",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-07-23",
-      "summary": "研究人道主义组织数字化转型对主权和治理的影响，通过内容分析和调查揭示数字效率话语与治理关切的张力。"
-    },
-    {
-      "id": 207,
-      "title": "Studying Propaganda as a Social Process",
-      "journal": "Political Communication",
-      "published_date": "2026-07-22",
-      "summary": "论文主张将虚假信息置于更广泛的宣传社会过程中研究，提出关注宣传的反民主目标，并勾勒未来研究议程，属理论性干预文章。"
     },
     {
       "id": 210,
@@ -294,27 +217,6 @@
       "journal": "Media War & Conflict",
       "published_date": "2026-07-13",
       "summary": "论文通过多方法分析（NLP、社交网络分析）研究Mare Aperto 2025军事演习中封闭社交媒体平台的互动，探讨战略模糊如何影响注意力和归因，并促进冲突升级。"
-    },
-    {
-      "id": 249,
-      "title": "Factors that influence a country to exercise its capacity for digital repression",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-07-06",
-      "summary": "基于172国2003-2022年面板数据，发现数字压制能力与实际压制正相关，但强隐私保护和政治稳定削弱该关系，选举年无显著影响。"
-    },
-    {
-      "id": 490,
-      "title": "Billboard murals as adversarial public diplomacy: Remediation and sacred typology in Iran’s “True Promise” campaigns",
-      "journal": "Media War & Conflict",
-      "published_date": "2026-07-02",
-      "summary": "分析伊朗2024-2025年对以军事冲突中的广告牌壁画与数字图像，探讨其作为对抗性公共外交的多语言、危机同步与跨平台修复机制，属于定性视觉传播研究。"
-    },
-    {
-      "id": 252,
-      "title": "Hybrid conflict in the Afghanistan – Pakistan context: digital war mechanisms, media geopolitics, and the dynamics of online radicalization",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-07-01",
-      "summary": "研究阿富汗-巴基斯坦背景下的混合冲突，分析四平台2400条帖文的虚假信息传播与反国家叙事，结合300人调查，发现数字冲突加剧。"
     }
   ],
   "paper_edges": []

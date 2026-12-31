@@ -1,41 +1,27 @@
 {
   "topic_id": "topic_15d0f24a",
-  "label": "平台治理与数字媒介影响",
-  "description": "关注平台治理、媒介使用及信息暴露如何塑造群体行为、社会态度与青少年对歧视的认知。",
-  "why_hot": "近30天日均0.20篇，低于此前150天的0.22篇，研究活动略有降温。",
-  "hot_score": 62,
-  "growth": -0.091,
-  "growth_rate": -0.091,
-  "recent_rate": 0.2,
-  "baseline_rate": 0.22,
-  "recent_count": 6,
-  "baseline_count": 33,
-  "total_count": 39,
-  "journal_count": 10,
+  "label": "社交媒体歧视与性别暴力",
+  "description": "研究平台与内容如何影响青少年对歧视的接受，并关注网络针对女性的政治暴力及其民主后果。",
+  "why_hot": "近30天日均发表速度约为此前150天的0.4倍，研究活动明显降温。",
+  "hot_score": 35,
+  "growth": -0.6,
+  "growth_rate": -0.6,
+  "recent_rate": 0.0667,
+  "baseline_rate": 0.1667,
+  "recent_count": 2,
+  "baseline_count": 25,
+  "total_count": 27,
+  "journal_count": 9,
   "lineage_status": "continued",
-  "status": "hot",
+  "status": "emerging",
   "keywords": [
-    "platform governance",
-    "media use",
-    "information exposure",
-    "collective behavior",
-    "adolescents"
+    "social media",
+    "discrimination",
+    "adolescents",
+    "violence against women",
+    "democratic erosion"
   ],
   "papers": [
-    {
-      "id": 2364,
-      "title": "Collective behavior under heterogeneous information exposure",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-12-15",
-      "summary": "论文扩展经典阈值模型，分析个体对潜在参与者规模的感知误差如何影响操作阈值分布、参与动态及集体参与均衡。"
-    },
-    {
-      "id": 2365,
-      "title": "From platform governance to national security: political institutions, media translation, and the US regulation of TikTok",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-12-14",
-      "summary": "研究美国政治机构如何将 TikTok 界定为国家安全问题，以及新闻媒体如何转译相关定义。分析官方文本和新闻标题，发现国家安全与外国控制框架传播最直接，治理议题则通过监管事件呈现。"
-    },
     {
       "id": 2348,
       "title": "Platforms or content? How social media shapes adolescents’ acceptance of discrimination",
@@ -44,11 +30,11 @@
       "summary": "论文探讨社交媒体平台或内容如何影响青少年对歧视的接受度，属于社交媒体效果研究，但缺少摘要与方法信息。"
     },
     {
-      "id": 2339,
-      "title": "Stereotypes of Americans and American Society on Chinese Social Media: A Content Analysis of RedNote Users’ Posts",
-      "journal": "Journal of Language and Social Psychology",
-      "published_date": "2026-12-09",
-      "summary": "对小红书美国TikTok难民帖子下571条评论进行内容分析，考察中国用户对美国人与美国社会的刻板印象类型及表达层次。"
+      "id": 2351,
+      "title": "Political Violence Against Women on X and Democratic Erosion: Mexico’s 2024 Presidential Election",
+      "journal": "Political Communication",
+      "published_date": "2026-12-10",
+      "summary": "基于墨西哥2024年总统选举期间 X 平台逾142万条回复，分析针对女性候选人的话语暴力，揭示性别、种族与阶级歧视如何削弱政治平等与民主规范。"
     },
     {
       "id": 2298,
@@ -86,18 +72,18 @@
       "summary": "研究探讨新兴成年人对社交媒体使用时间的评价如何与身份发展差异及身份相关使用动机相关，基于纵向田野研究数据发现平衡感知取决于使用是否契合身份需求。"
     },
     {
+      "id": 2122,
+      "title": "ChangeMyView: Unpacking the Complex Emotional, Cognitive, and Communicator-Related Processes Underlying Persuasion",
+      "journal": "Journal of Language and Social Psychology",
+      "published_date": "2026-10-09",
+      "summary": "基于r/ChangeMyView约6万帖子，用LIWC、主成分分析和多层逻辑回归，检验认知推理、情感表达与真实沟通风格对说服成功的影响。"
+    },
+    {
       "id": 2115,
       "title": "Whose voices and which effects? A scoping review of migration and social media effects",
       "journal": "Information Communication & Society",
       "published_date": "2026-10-04",
       "summary": "该文对2020—2025年65项移民语境下社交媒体效果研究进行范围综述，基于差异易感性模型分析内容类型、样本特征、效果类型及中介调节因素，发现宿主群体量化研究与移民群体质性研究相互脱节，呼吁整合性研究。"
-    },
-    {
-      "id": 2153,
-      "title": "Algorithms of Injustice: An Ethnographic Content Analysis of Black Youth’s Experiences with Racial Trauma Online",
-      "journal": "Social Media + Society",
-      "published_date": "2026-10-01",
-      "summary": "研究以批判种族技术理论为框架，用民族志内容分析考察社交媒体上种族创伤性内容（黑人死亡、数字骚扰、深伪、战争内容）对黑人青少年心理的影响，指出算法放大此类内容并造成替代性创伤，同时平台也是行动主义与互助空间。"
     },
     {
       "id": 2167,
@@ -107,25 +93,18 @@
       "summary": "研究对1457名意大利成年人进行6周手机与电脑被动计量，量化Facebook、Instagram、TikTok、YouTube、Twitter/X的使用时间及社会人口差异。发现Facebook与YouTube占近四分之三使用时长，超90%为App端使用，年龄是最强预测因素。"
     },
     {
-      "id": 2276,
-      "title": "Managing Visibility in the Gray Zone: Quasi-Visibility and the Relational Practice of Algorithmic Resistance",
+      "id": 2202,
+      "title": "Exploring the Predictors and Outcomes of Perceived Algorithm Responsiveness in Social Media Feeds: Combining Longitudinal and Computational Methods",
       "journal": "Social Media + Society",
       "published_date": "2026-10-01",
-      "summary": "文章提出“准可见性”概念，基于2093条微博文本分析与“裸童”事件参与观察，探讨用户在灰色地带中通过空间、话语和关系实践管理算法可见性并展开抵抗。"
+      "summary": "论文结合7天日记调查与Twitter计算痕迹，分析算法策展信息线索如何影响感知算法响应性及其社交连接结果。"
     },
     {
-      "id": 2288,
-      "title": "Digital Migration and Cross-Cultural Adaptation: #CatTax Culture as a Bridge for TikTok Refugees on Rednote",
-      "journal": "Social Media + Society",
-      "published_date": "2026-10-01",
-      "summary": "研究TikTok被禁后美国用户迁移至小红书，以#CatTax现象分析其跨文化适应策略，发现用户通过分享猫图、混合语言和文化符号融入社区并改变互动礼仪。"
-    },
-    {
-      "id": 2099,
-      "title": "Writing the Situated Self: Intersectional and Geographic Patterning in College Admissions Essays",
-      "journal": "Journal of Language and Social Psychology",
-      "published_date": "2026-09-28",
-      "summary": "研究利用23万余篇大学申请文书及作者社会人口学与邮政编码元数据，通过机器阅读发现交叉性人口特征和地理社会经济指标显著塑造写作风格与内容，错误分类率亦随地区人口构成与社会资本变化，说明写作是社会与地理嵌入的过程。"
+      "id": 2070,
+      "title": "Breeding conspiracy thinking? Investigating the longitudinal relationship between media use and conspiracy mindset",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-09-21",
+      "summary": "基于瑞典四波面板数据，考察社交媒体、主流新闻媒体与右翼替代媒体使用同阴谋论思维之间的纵向关系，发现右翼替代媒体与阴谋论思维存在双向关系，主流媒体或可缓解阴谋论思维。"
     },
     {
       "id": 2049,
@@ -133,6 +112,20 @@
       "journal": "Information Communication & Society",
       "published_date": "2026-09-19",
       "summary": "论文考察不同代际群体对虚假信息的回应方式，主张从'易感性'视角转向'解释性策略'视角。因无摘要，具体方法与数据不详，推测基于访谈或定性受众分析。"
+    },
+    {
+      "id": 2054,
+      "title": "Does Office Type Determine Gendered Campaign Messages?",
+      "journal": "Political Communication",
+      "published_date": "2026-09-18",
+      "summary": "研究考察候选人性别如何影响不同机构与层级下的竞选信息。基于2000-2022年韩国17次全国与地方选举中46,966份官方竞选手册，以关系性语言和女性相关政策词汇测量性别化信息。发现女性候选人更强调关系身份与女性政策议题，且性别差异在立法选举中大于行政选举，并随选举层级下沉而扩大。"
+    },
+    {
+      "id": 1992,
+      "title": "Defining political influencers: a scoping review and young adults’ perspectives",
+      "journal": "Journal of Information Technology & Politics",
+      "published_date": "2026-09-03",
+      "summary": "通过范围综述和定性调查，提出政治影响者的定义及分类框架，基于内容频率和政治聚焦与触达水平两个维度。"
     },
     {
       "id": 1985,
@@ -156,13 +149,6 @@
       "summary": "利用美国全国调查数据（n=1,221），检验社交媒体使用与代际态度关联，发现总体关联微弱，平台特异性影响有限，讨论极端话语的可见性机制。"
     },
     {
-      "id": 1966,
-      "title": "Hierarchical barriers: how media-flow networks reproduce inequality on X",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-08-20",
-      "summary": "研究通过分析X上223家媒体及15613个账户的互动网络，运用ERGM揭示媒体间关系性可见性在国家地位层级间的等级性障碍，探讨平台化数字不平等。"
-    },
-    {
       "id": 1957,
       "title": "Internalized Cultural Heuristics of Warmth and Competence in Identity Labels: The Indirect Indexicality of Stereotype and Emotional Reaction Activation as a Function of Social Media Exposure",
       "journal": "Journal of Language and Social Psychology",
@@ -177,18 +163,11 @@
       "summary": "基于805名德国受访者11周的行为追踪数据，通过潜在类别分析识别出八种数字新闻媒体使用模式，并比较其话题、多样性等差异。"
     },
     {
-      "id": 1954,
-      "title": "Toward inclusive online safety: evaluating the role of intersectionality on online abuse in the United Kingdom",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-08-17",
-      "summary": "论文评估交叉性因素在英国在线滥用中的作用，旨在促进包容性在线安全，可能采用数据驱动方法分析网络言论。"
-    },
-    {
-      "id": 1898,
-      "title": "Corporate digital responsibility: what drives public expectations towards companies’ role in the digital society?",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-08-07",
-      "summary": "研究公众对企业数字责任角色的期望，探讨企业在数字社会中的责任认知，但缺乏具体方法与数据信息。"
+      "id": 1938,
+      "title": "Trending Topics, Growing Knowledge? How Curating Actors’ Political Social Media Content Affects Youth’s Political Knowledge",
+      "journal": "Political Communication",
+      "published_date": "2026-08-10",
+      "summary": "通过三波面板调查，研究16-30岁青年接触各类社交媒体主体政治内容对时事知识的影响，及感知意见领袖满足感的中介作用。"
     },
     {
       "id": 1903,
@@ -198,25 +177,25 @@
       "summary": "通过在线搜索实验探究高选择媒体环境中的知识差距，属于政治传播与数字媒介交叉研究。"
     },
     {
+      "id": 1897,
+      "title": "Twitter Conversations: Gendered Issue Publics Among Women",
+      "journal": "Communication Research",
+      "published_date": "2026-08-03",
+      "summary": "利用2020和2022选举期间Twitter数据，分析性别与党派如何影响女性政治议题讨论，发现精英与非精英用户差异。"
+    },
+    {
+      "id": 8,
+      "title": "Happiness in Political Communication by Men and Women Members of the US Congress",
+      "journal": "Political Communication",
+      "published_date": "2026-07-29",
+      "summary": "研究美国国会男女议员政治传播中的幸福感差异，可能基于文本分析，但具体方法未明示。"
+    },
+    {
       "id": 13,
       "title": "Social media, social identity, and the construction of perceived gender conflict: evidence from a national survey in South Korea",
       "journal": "Asian Journal of Communication",
       "published_date": "2026-07-27",
       "summary": "基于韩国社会融合调查数据，分析通讯应用、视频平台和SNS使用与感知性别冲突的关系，并考察年龄、教育和政治倾向的调节作用。"
-    },
-    {
-      "id": 56,
-      "title": "The echoes from social media: modeling how filter bubbles and network structure shape echo chamber emergence",
-      "journal": "Information Communication & Society",
-      "published_date": "2026-07-27",
-      "summary": "通过agent-based模型整合社交网络与意见动态，模拟不同同质性和选择性暴露条件下回音室的形成，发现信息暴露显著影响回音室涌现，而算法过滤不一定保证其持续。"
-    },
-    {
-      "id": 395,
-      "title": "Tactics of the Weak: Digital Resistance and Identity Reconstruction of TikTok Refugees on RedNote",
-      "journal": "Journal of Broadcasting & Electronic Media",
-      "published_date": "2026-07-19",
-      "summary": "研究美国TikTok用户迁移至RedNote后的数字抵抗策略，基于de Certeau理论分析426个视频，总结情感动员、狂欢表演和基础设施抵抗三种战术。"
     },
     {
       "id": 61,
@@ -226,74 +205,11 @@
       "summary": "论文通过纵向数据分析媒体使用与错误认知的关系，探讨媒体效应与选择效应，但未说明计算方法。"
     },
     {
-      "id": 248,
-      "title": "“TikTok refugees”: motivations and political correlates of international platform migration",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-07-13",
-      "summary": "探讨国际用户从TikTok迁移至其他平台的动机及其政治相关因素，属于社交媒体平台与政治传播交叉研究。"
-    },
-    {
-      "id": 251,
-      "title": "Disinformation, social inequalities and young people’s digital citizenship during conflict and crisis in Ethiopia",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-07-02",
-      "summary": "研究埃塞俄比亚冲突期间青年数字公民身份中的性别与地域不平等，探讨其如何影响虚假信息传播及政治参与。"
-    },
-    {
-      "id": 282,
-      "title": "Navigating, Selecting, and Engaging: A Multi-Method Study of Social Media Information Use Practices Among Older Adults",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "通过观察和访谈研究60岁以上德国老年人如何使用Facebook和Instagram进行信息导航、选择与参与，发现其信息实践多样且存在被动倾向，受媒体社会化影响。"
-    },
-    {
-      "id": 284,
-      "title": "When Herstory Goes Viral: Popular Resistance in the State-Platform Nexus in China",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "论文基于对抖音的数字化田野调查，提出“流行抵抗”概念，分析女性主义内容在平台与国家的双重结构下如何获得可见性并受制于算法与政治商业逻辑。"
-    },
-    {
-      "id": 1904,
-      "title": "Revisiting the Communication Mediation Model in the Age of Social Media: Longitudinal Evidence From Climate Misinformation Responses in China",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "基于中国三波面板调查，检验社交媒体时代传播中介模型，发现媒体关注通过人际讨论影响气候错误信息纠正行为，且具有同时性。"
-    },
-    {
-      "id": 1908,
-      "title": "“Hearing My People, but Not Seeing My People”: Boundaries of Blackness on TikTok",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "研究黑人用户在TikTok上如何通过九种视频子类型维护群体边界，运用批判技术文化话语分析探讨新技术对种族化体验和身份形成的影响。"
-    },
-    {
-      "id": 1994,
-      "title": "“Fairness Labels” in Feeds: Process Disclosures, Provenance, and User Choice Among Short‑Video Creators in Mainland China",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "通过移动在线实验，研究面向中国短视频创作者的公平性披露对感知程序正义、分配公平及合法性的影响。"
-    },
-    {
-      "id": 1998,
-      "title": "“Turns Out My Paternal Grandmother has 16% Native Blood”: Racialized DNA, Race Destabilization, and Digital Race-(re)making on Social Media",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "研究Reddit r/23andMe用户如何结合基因检测结果进行数字种族重构，提出四阶段过程，分析话语策略与身份协商。"
-    },
-    {
-      "id": 2022,
-      "title": "Constructing Online Harms: How “Trust and Safety” Translates Safety Into Risk",
-      "journal": "Social Media + Society",
-      "published_date": "2026-07-01",
-      "summary": "通过对42位“信任与安全”从业者的访谈及行业论坛观察，作者揭示平台内部如何将用户伤害建构为可操作的公司风险（法律责任、声誉、营收），并描述其倡导者定位、风险转译与行业展演三重机制。"
-    },
-    {
-      "id": 253,
-      "title": "No time or tech for online news: How social and digital inequalities contribute to gender gaps in online news consumption",
-      "journal": "Journal of Information Technology & Politics",
-      "published_date": "2026-06-29",
-      "summary": "研究结合英国和巴西的调查数据与浏览器/App被动跟踪数据，分析数字素养、技术问题、经济不安全感和照料时间等社会不平等指标如何中介性别与新闻消费的关系，发现女性新闻消费更少且选择性回避更多。"
+      "id": 7,
+      "title": "Beyond apps: a method to model full distributions of screen content over time to study media effects",
+      "journal": "Communication Methods and Measures",
+      "published_date": "2026-07-10",
+      "summary": "提出用深度学习方法对智能手机屏幕内容进行分布建模，基于53名青少年六个月的屏幕数据，分析内容模式与心理健康的关系，超越传统屏幕时间测量。"
     }
   ],
   "paper_edges": []

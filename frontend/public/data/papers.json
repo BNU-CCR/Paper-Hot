@@ -1,5 +1,82 @@
 [
   {
+    "id": 2389,
+    "title": "What counter-speech strategies reduce toxicity in online conversations?",
+    "title_zh": "哪些反击言论策略能够降低网络对话中的毒性？",
+    "authors": [
+      "Yue Jia",
+      "Kirstine Hansen",
+      "Tiago Garrido Marques",
+      "Sandy Schumann",
+      "Zoe Wei"
+    ],
+    "institutions": [
+      "University College London"
+    ],
+    "journal": "Information, Communication & Society",
+    "published_date": "2026-12-28",
+    "relevance": "High",
+    "score": null,
+    "abstract": "Hate speech flourishes online and creates a toxic climate for deliberation. Counter-speech (CS) might have the potential to reduce (the intensity of) expressions of intolerance, incivility, or threats in online conversations. To date, however, it remains unclear what CS strategies are most effective in achieving this aim. Advancing the literature, we conducted a content analysis of N = 3907 hate speech posts on X/Twitter, which targeted different outgroups, and N = 5428 subsequent comments in the same threads, including counter-speech and reactions by those who had posted hate. First, we observed what CS strategies users on X employed and determined their relative prevalence. Second, we explored which counter-speech strategy predicts less (intense) hateful posts by those who had initially shared hate speech, in the same conversation. Findings showed that about half of the extracted hate speech received no responses. When hate speech was commented on, almost half of the reactions endorsed hate. Off-topic/neutral CS was the most common, and empathetic counter-speech was the least frequent strategy. Further replies by those who posted hate speech were rare, regardless of the CS. Ten per cent of responses to CS continued to express hate at the same intensity, and 21 per cent conveyed a less hateful tone. The likelihood of the latter was highest when CS displayed empathy. Given how rare this strategy was, the high rate of non-responses, and the low proportion of explained variance in the models, we conclude only cautiously that empathetic CS can reduce toxicity in online conversations.",
+    "abstract_zh": "仇恨言论在网上泛滥，营造出一种不利于审议的有害氛围。反制言论（counter-speech，CS）或许有助于降低网络对话中不宽容、不文明或威胁性表达的（强度）。然而，迄今尚不清楚哪些 CS 策略最能实现这一目标。为推进相关研究，我们对 X/Twitter 上针对不同外群体的 N = 3907 条仇恨言论帖文，以及同一讨论串中随后出现的 N = 5428 条评论进行了内容分析，其中包括反制言论，以及先前发布仇恨言论者作出的回应。首先，我们考察了 X 用户采用的 CS 策略，并确定了各策略的相对普遍程度。其次，我们探究了哪种反制言论策略能够预测最初发布仇恨言论者在同一对话中后续发布的仇恨帖文较少（或强度较低）。研究发现，约有一半被提取的仇恨言论没有收到任何回应。对于有人评论的仇恨言论，近一半回应认同仇恨。偏离主题／中立型 CS 最常见，共情型反制言论则最少见。无论采用何种 CS，仇恨言论发布者后续回复的情况都很少见。对 CS 的回应中，10% 继续以相同强度表达仇恨，21% 则语气不那么仇恨。当 CS 展现出共情时，后一种情况发生的可能性最高。鉴于这种策略十分少见、无回应率很高，且模型所解释的方差比例较低，我们只能谨慎地得出结论：共情型 CS 可能降低网络对话中的有害程度。",
+    "summary": "基于 X/Twitter 上 3907 条仇恨言论及 5428 条后续评论，比较不同反言论策略的使用情况及其与仇恨表达变化的关系。研究发现，共情式反言论最可能伴随较低毒性，但总体效果有限。",
+    "reason": "分析 X/Twitter 上大量仇恨言论及后续评论，运用内容分析和模型检验反言论策略与毒性变化。",
+    "tags": [
+      "社交媒体",
+      "仇恨言论",
+      "反言论",
+      "内容分析",
+      "计算传播"
+    ],
+    "method": "计算传播学",
+    "doi": "10.1080/1369118x.2026.2781263",
+    "source_url": "https://doi.org/10.1080/1369118x.2026.2781263",
+    "detail_slug": "what-counter-speech-strategies-reduce-toxicity-in-online-conversations",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Information, Communication & Society",
+    "volume": "",
+    "issue": ""
+  },
+  {
+    "id": 2381,
+    "title": "Estrategias comunicacionales diferenciadas en crisis intermésticas: un análisis del discurso gubernamental en Colombia a nivel local y nacional ante las políticas de Trump en 2025",
+    "title_zh": "跨国内政危机中的差异化传播策略：对2025年特朗普政策面前哥伦比亚地方与国家层级政府话语的分析",
+    "authors": [
+      "Luciana Carla Manfredi",
+      "Esteban Robles",
+      "Adolfo A. Abadía"
+    ],
+    "institutions": [
+      "Tecnológico de Monterrey",
+      "Universidad Icesi"
+    ],
+    "journal": "Revista ICONO14",
+    "published_date": "2026-12-24",
+    "relevance": "High",
+    "score": null,
+    "abstract": "Purpose: This study analyzes the differentiated communication strategies adopted by the national and local governments in Colombia during the 2025 intermestic crisis triggered by the Trump administration's deportation and tariff policies. It explores how this episode exposed internal political divisions and empowered local leaders. Methodology: A quantitative design combining natural language processing and text mining was applied to 3,867 posts on X published during the first 100 days of the Trump administration. The dataset comprised 10 accounts (President, Presidency, and mayoral offices of Bogotá, Medellín, Cali, and Barranquilla). Analysis included engagement metrics, lexical frequency analysis, lexicon-based sentiment and emotion analysis using the NRC Emotion Lexicon. Results: The findings reveal a clear functional division in communication strategies. The national government prioritized an ideological and confrontational narrative representing 62% of its agenda and characterized by high emotional volatility and abstract language. Local governments adopted a more pragmatic approach, devoting 24%–60% of their agendas to governance and security issues. Strong personalization was identified with personal accounts generating up to 137 times more engagement than institutional accounts. Trust emerged as the dominant emotion. Conclusions: This study offers a multilevel perspective on political communication during an intermestic crisis, demonstrating how subnational actors use digital paradiplomacy to protect local interests. It also validates the integration of international relations theory with computational sentiment analysis as a governance tool.",
+    "abstract_zh": "目的：本研究分析了哥伦比亚国家和地方政府在2025年特朗普政府的驱逐出境和关税政策引发的国际国内危机期间所采取的差异化传播策略。研究探讨了这一事件如何暴露内部政治分歧并增强地方领导人的影响力。方法：研究采用定量设计，结合自然语言处理和文本挖掘，对特朗普政府执政首个100天内发布于X平台的3,867条帖子进行分析。数据集包含10个账号（总统府、总统，以及波哥大、麦德林、卡利和巴兰基亚的市长办公室）。分析内容包括互动指标、词频分析，以及基于词典、使用NRC情绪词典进行的情感与情绪分析。结果：研究发现，传播策略存在明显的功能分化。国家政府优先采用意识形态化、对抗性的叙事，占其议程的62%，且情绪波动剧烈、语言抽象。地方政府则采取更务实的方式，将议程的24%–60%用于治理和安全议题。研究发现，传播呈现出显著的个人化特征：个人账号产生的互动量最高可达机构账号的137倍。信任是最主要的情绪。结论：本研究从多层级视角探讨了国际国内危机期间的政治传播，表明次国家行为体如何运用数字地方外交维护地方利益。研究还验证了将国际关系理论与计算情感分析相结合，可作为一种治理工具。",
+    "summary": "分析特朗普政策引发的危机中，哥伦比亚国家与地方政府在X平台上的传播策略差异，基于3,867条帖子比较议题、情绪、互动及账号个性化。",
+    "reason": "研究政治传播议题，使用NLP、文本挖掘及情感分析处理X平台大规模帖子数据。",
+    "tags": [
+      "社交媒体",
+      "政治传播",
+      "自然语言处理",
+      "文本挖掘",
+      "情感分析"
+    ],
+    "method": "计算传播学",
+    "doi": "10.7195/ri14.v24i1.2386",
+    "source_url": "https://doi.org/10.7195/ri14.v24i1.2386",
+    "detail_slug": "estrategias-comunicacionales-diferenciadas-en-crisis-interm-sticas-un-an-lisis-del-discurso-gubernamental-en-colombia-a-nivel-local-y-nacional-ante-las-pol-ticas-de-trump-en-2025",
+    "source_type": "openalex",
+    "screening_status": "screened",
+    "tracked_journal": "Revista Icono 14-Revista Cientifica de Comunicacion y Tecnologias",
+    "volume": "24",
+    "issue": "1"
+  },
+  {
     "id": 2380,
     "title": "Framing the adversary: A mixed-methods approach to visual rhetoric in cartoons and memes on the Russo-Ukrainian war",
     "title_zh": "塑造对手形象：以混合方法研究俄乌战争相关漫画与网络迷因中的视觉修辞",
